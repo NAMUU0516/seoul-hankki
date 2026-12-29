@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>국밥값 · 서울 한끼</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=JetBrains+Mono:wght@600;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper:#f3efe6; --slip:#fffdf8; --ink:#14120f; --muted:#5c564c;
+      --rule:#d8d0c0; --dash:#bdb29e; --short:#b42318; --short-bg:#fdeceb;
+      --warn:#8a4300; --warn-bg:#fff2dc; --rare:#066a47; --rare-bg:#e7f6ef;
+    }
+    * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+    html, body { margin:0; padding:0; width:100%; background:var(--paper); color:var(--ink); font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif; font-size:15px; line-height:1.45; }
+    .mono { font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace; font-variant-numeric:tabular-nums; }
+    .app { width:100%; max-width:960px; margin:0 auto; padding:18px 14px 64px; }
+    .receipt-head { background:var(--slip); border:1.5px solid var(--ink); border-radius:8px; padding:18px 16px 14px; margin-bottom:14px; }
+    .head-top { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; }
+    .title { font-family:"Black Han Sans",Pretendard,sans-serif; font-size:30px; font-weight:400; letter-spacing:-0.01em; line-height:1.05; margin:0; }
+    .count-pill { background:var(--ink); color:var(--slip); border-radius:999px; padding:4px 11px; font-size:12px; font-weight:800; white-space:nowrap; }
+    .tagline { font-size:13px; color:var(--muted); margin-top:7px; padding-bottom:12px; border-bottom:1.5px dashed var(--dash); }
+    .controls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:12px; }
+    .search-box { flex:1 1 200px; border:1.5px solid var(--ink); background:var(--paper); border-radius:6px; padding:9px 12px; font-size:14px; font-weight:700; color:var(--ink); outline:none; }
+    .search-box::placeholder { color:#847b6e; }
+    .chip-btn { border:1.5px solid var(--ink); background:var(--slip); color:var(--ink); border-radius:6px; padding:8px 12px; font-size:12px; font-weight:900; cursor:pointer; white-space:nowrap; }
+    .chip-btn.active { background:var(--ink); color:var(--slip); }
+    .chip-btn.rare.active { background:var(--rare); border-color:var(--rare); color:#fff; }
+    .districts { display:flex; gap:6px; overflow-x:auto; padding:12px 0 2px; scrollbar-width:none; }
+    .districts::-webkit-scrollbar { display:none; }
+    .d-btn { flex:0 0 auto; border:1px solid var(--rule); background:var(--paper); color:var(--muted); border-radius:5px; padding:6px 11px; font-size:12px; font-weight:800; cursor:pointer; }
+    .d-btn.active { background:var(--ink); border-color:var(--ink); color:var(--slip); }
+    .strip { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:12px; }
+    .strip-note { font-size:12px; font-weight:700; color:var(--muted); }
+    .day-btn { border:1.5px solid var(--ink); background:var(--slip); color:var(--ink); border-radius:6px; padding:7px 12px; font-size:12px; font-weight:900; cursor:pointer; white-space:nowrap; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+    @media (min-width:680px) { .grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; } }
+    @media (min-width:900px) { .grid { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+    .tile { min-width:0; width:100%; background:var(--slip); border:1.5px solid var(--ink); border-radius:7px; padding:13px 12px 11px; text-align:left; cursor:pointer; display:flex; flex-direction:column; justify-content:space-between; min-height:132px; box-shadow:2px 2px 0 rgba(20,18,15,0.12); transition:transform .08s ease; }
+    .tile:active { transform:translate(1px,1px); }
+    .tile.closed-today { background:#ebe6db; border-color:#9e9688; border-style:dashed; box-shadow:none; }
+    .tile.closed-today .tile-name { color:#6b6357; }
+    .gu-row { display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:4px; }
+    .gu-chip { display:inline-block; font-size:10px; font-weight:900; padding:2px 5px; border-radius:3px; background:#eae3d5; color:var(--ink); }
+    .price-main { font-size:21px; font-weight:900; letter-spacing:-0.02em; line-height:1.1; color:var(--ink); }
+    .price-unit { font-size:12px; font-weight:800; color:var(--muted); margin-left:1px; }
+    .tile-sub { font-size:11px; font-weight:700; color:var(--muted); margin-top:3px; }
+    .trap-pill { display:inline-block; margin-top:8px; font-size:11px; font-weight:800; line-height:1.25; padding:3px 6px; border-radius:4px; background:var(--warn-bg); color:var(--warn); border:1px solid #ecc68c; word-break:break-word; }
+    .trap-pill.closed { background:var(--short-bg); color:var(--short); border-color:#f3b5b0; }
+    .trap-pill.gap { background:#f2edff; color:#4c1d95; border-color:#cfc1fb; }
+    .tile-bottom { margin-top:10px; padding-top:7px; border-top:1px dashed var(--dash); }
+    .tile-name { font-size:13px; font-weight:900; color:var(--ink); line-height:1.2; word-break:break-word; }
+    .official-dot { display:inline-block; font-size:10px; font-weight:900; color:var(--rare); background:var(--rare-bg); border:1px solid #9fd7be; border-radius:3px; padding:1px 4px; }
+    .foot { margin-top:20px; background:var(--slip); border:1px dashed var(--dash); border-radius:8px; padding:13px 14px; font-size:12px; color:var(--muted); line-height:1.6; }
+    .backdrop { position:fixed; inset:0; background:rgba(20,18,15,0.52); display:none; align-items:flex-end; justify-content:center; z-index:50; }
+    @media (min-width:640px) { .backdrop { align-items:center; padding:16px; } .sheet { border-radius:14px !important; border:2px solid var(--ink) !important; } }
+    .backdrop.open { display:flex; }
+    .sheet { width:100%; max-width:540px; max-height:88vh; overflow-y:auto; background:var(--slip); border-top:2px solid var(--ink); border-radius:14px 14px 0 0; padding:18px 18px 26px; }
+    .sheet-head { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; padding-bottom:10px; border-bottom:1.5px dashed var(--dash); margin-bottom:12px; }
+    .sheet-title { font-size:21px; font-weight:900; margin:0; }
+    .sheet-sub { font-size:12px; color:var(--muted); margin-top:3px; }
+    .close-btn { border:1.5px solid var(--ink); background:var(--paper); color:var(--ink); width:34px; height:34px; border-radius:6px; font-size:19px; font-weight:700; cursor:pointer; flex:0 0 auto; }
+    .warn-hero { background:var(--short-bg); border:1.5px solid var(--short); border-radius:6px; padding:11px 12px; margin-bottom:10px; }
+    .warn-k { font-size:11px; font-weight:900; color:var(--short); }
+    .warn-v { font-size:14px; font-weight:800; color:#5f110b; margin-top:3px; line-height:1.45; word-break:keep-all; }
+    .ledger { border:1px solid var(--rule); background:var(--paper); border-radius:6px; padding:10px 12px; margin-bottom:12px; font-size:13px; }
+    .l-row { display:flex; justify-content:space-between; gap:10px; padding:5px 0; border-bottom:1px dashed var(--dash); }
+    .l-row:last-child { border-bottom:0; }
+    .l-k { color:var(--muted); font-weight:700; flex:0 0 auto; }
+    .l-v { font-weight:800; text-align:right; word-break:keep-all; }
+    .verify-row { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; margin-bottom:8px; }
+    .act-btn { display:flex; align-items:center; justify-content:center; text-decoration:none; border-radius:6px; padding:10px 6px; font-size:12px; font-weight:900; border:1.5px solid var(--ink); background:var(--paper); color:var(--ink); }
+    .act-btn.kakao { background:#fee500; }
+    .act-btn.naver { background:#03c75a; color:#fff; border-color:#029f48; }
+    .act-btn.off { opacity:0.45; }
+    .source-box { margin-top:12px; padding-top:10px; border-top:1px dashed var(--rule); text-align:center; }
+    .source-links { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:6px 10px; font-size:12px; font-weight:700; color:var(--muted); }
+    .source-label { font-size:11px; font-weight:800; color:var(--muted); }
+    .src-link { display:inline-block; color:var(--ink); text-decoration:none; border-bottom:1px solid var(--muted); padding-bottom:1px; }
+    .src-link.badge { background:#efeae0; border:1px solid var(--rule); border-radius:4px; padding:2px 6px; font-size:11px; font-weight:800; }
+    .polle-note { margin-top:6px; font-size:11px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <header class="receipt-head">
+      <div class="head-top">
+        <h1 class="title">국밥값 · 서울 한끼</h1>
+        <div class="count-pill mono" id="countPill">8개 구 · 80곳</div>
+      </div>
+      <div class="tagline">국밥값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.</div>
+      <div class="controls">
+        <input class="search-box" id="searchInput" type="search" placeholder="상호·동네·메뉴 검색 (예: 순대국, 종로, 설렁탕)" />
+        <button class="chip-btn rare" id="under10Btn" type="button">만원 아래만</button>
+        <button class="chip-btn" id="officialBtn" type="button">공식 지정만</button>
+      </div>
+      <nav class="districts" id="guNav" aria-label="자치구 선택"></nav>
+    </header>
+    <div class="strip">
+      <div class="strip-note" id="stripNote">싼 순서 정렬 · 휴무는 맨 아래</div>
+      <button class="day-btn" id="dayBtn" type="button">수</button>
+    </div>
+    <section class="grid" id="grid" aria-label="국밥 목록"></section>
+    <footer class="foot">
+      <b>기준 안내</b> · 첫 화면 배지는 휴무·영업시간·가격·온도차 등 객관적 사실만 표기하고, 주관적 호불호는 상세창 안에 호평과 함께 균형 있게 담았습니다.<br />
+      행안부 <b>착한가격업소</b> · 중기부 <b>백년가게</b> · 서울시 <b>서울미래유산</b> 전수 대조분을 순차 편입 중이며, 서울 25개 구 완성 후 오픈 직전 <b>피클☆</b> 핀셋 전화 확인이 추가됩니다.
+    </footer>
+  </main>
+  <div class="backdrop" id="backdrop" role="dialog" aria-modal="true"><div class="sheet" id="sheetBody"></div></div>
+  <script>
+    const DAYS = [{key:'mon',label:'월'},{key:'tue',label:'화'},{key:'wed',label:'수'},{key:'thu',label:'목'},{key:'fri',label:'금'},{key:'sat',label:'토'},{key:'sun',label:'일'}];
+    let ALL_SHOPS = [], activeGu = 'all', onlyUnder10 = false, onlyOfficial = false, query = '', dayIdx = 2;
+    try { const wd = new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',weekday:'short'}).format(new Date()); const m={Mon:0,Tue:1,Wed:2,Thu:3,Fri:4,Sat:5,Sun:6}; if(wd in m) dayIdx=m[wd]; } catch(_){}
+
+    const isOfficial = s => (s.sources||[]).some(x => /미쉐린|백반기행|착한가격|백년가게|미래유산/.test(x.label));
+
+    function buildGuNav() {
+      const gus = [...new Set(ALL_SHOPS.map(s => s.gu))];
+      const nav = document.getElementById('guNav');
+      nav.innerHTML = `<button class="d-btn active" data-gu="all" type="button">전체 · ${ALL_SHOPS.length}</button>` +
+        gus.map(g => `<button class="d-btn" data-gu="${g}" type="button">${g} · ${ALL_SHOPS.filter(x=>x.gu===g).length}</button>`).join('');
+      nav.querySelectorAll('.d-btn').forEach(b => b.addEventListener('click', () => {
+        nav.querySelectorAll('.d-btn').forEach(x=>x.classList.remove('active'));
+        b.classList.add('active');
+        activeGu = b.dataset.gu;
+        render();
+      }));
+    }
+
+    function render() {
+      const day = DAYS[dayIdx];
+      document.getElementById('dayBtn').textContent = day.label;
+      let list = ALL_SHOPS.filter(s => {
+        if (activeGu !== 'all' && s.gu !== activeGu) return false;
+        if (onlyUnder10 && !(s.price > 0 && s.price < 10000)) return false;
+        if (onlyOfficial && !isOfficial(s)) return false;
+        if (query) {
+          const hay = `${s.name} ${s.gu} ${s.dong} ${s.kind} ${s.menu} ${s.sub}`.toLowerCase();
+          if (!hay.includes(query)) return false;
+        }
+        return true;
+      });
+      list.sort((a,b) => ((a.closedDays.includes(day.key)?1:0)-(b.closedDays.includes(day.key)?1:0)) || ((a.price||999999)-(b.price||999999)));
+      document.getElementById('countPill').textContent = `${activeGu==='all' ? '서울 8개 구' : activeGu} · ${list.length}곳`;
+      document.getElementById('grid').innerHTML = list.map(p => {
+        const isClosed = p.closedDays.includes(day.key), isC = !isClosed && p.cautionDays.includes(day.key);
+        let b = p.badge, bc = p.badgeKind;
+        if (isClosed) { b = day.label + ' 휴무! 헛걸음'; bc = 'closed'; }
+        else if (isC) { b = day.label + ' 주의 · ' + p.badge; }
+        const off = isOfficial(p) ? '<span class="official-dot">공식</span>' : '';
+        return `<button class="tile ${isClosed?'closed-today':''}" type="button" data-id="${p.id}">
+          <div>
+            <div class="gu-row"><span class="gu-chip">${p.gu}</span>${off}</div>
+            <div class="price-main mono">${p.price.toLocaleString('ko-KR')}<span class="price-unit">원</span></div>
+            <div class="tile-sub">${p.kind} · ${p.dong}</div>
+            <div class="trap-pill ${bc}">${b}</div>
+          </div>
+          <div class="tile-bottom"><div class="tile-name">${p.name}</div></div>
+        </button>`;
+      }).join('') || '<div style="grid-column:1/-1;text-align:center;padding:36px 12px;color:#6b6357;font-weight:700;">조건에 맞는 국밥집이 없어요.</div>';
+      document.querySelectorAll('.tile').forEach(btn => btn.addEventListener('click', () => openDetail(btn.dataset.id)));
+    }
+
+    function openDetail(id) {
+      const p = ALL_SHOPS.find(x => x.id === id); if (!p) return;
+      const naverUrl = `https://map.naver.com/p/search/${encodeURIComponent(p.gu + ' ' + p.name)}`;
+      const gmapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.gu + ' ' + p.name)}`;
+      const srcHtml = (p.sources||[]).map((s,i) => `<a class="src-link ${i>0?'badge':''}" target="_blank" rel="noopener" href="${s.url}">${s.label}</a>`).join('');
+      const callBtn = p.tel ? `<a class="act-btn" href="tel:${p.tel}">전화</a>` : `<span class="act-btn off">전화 미등록</span>`;
+      document.getElementById('sheetBody').innerHTML = `
+        <div class="sheet-head">
+          <div><h2 class="sheet-title">${p.name}</h2><div class="sheet-sub">${p.gu} · ${p.sub}</div></div>
+          <button class="close-btn" type="button" id="closeSheet" aria-label="닫기">×</button>
+        </div>
+        <div class="warn-hero"><div class="warn-k">이 집의 배신 / 현실 포인트</div><div class="warn-v">${p.trap}</div></div>
+        <div class="ledger">
+          <div class="l-row"><span class="l-k">대표 가격</span><span class="l-v mono">${p.priceText}</span></div>
+          <div class="l-row"><span class="l-k">별점 온도차</span><span class="l-v">${p.rating}</span></div>
+          <div class="l-row"><span class="l-k">현실 반응</span><span class="l-v">${p.verdict}</span></div>
+          <div class="l-row"><span class="l-k">영업시간</span><span class="l-v">${p.hours}</span></div>
+          <div class="l-row"><span class="l-k">메뉴·참고</span><span class="l-v">${p.menu}</span></div>
+        </div>
+        <div class="verify-row">
+          <a class="act-btn kakao" target="_blank" rel="noopener" href="${p.mapUrl}">${p.mapLabel}</a>
+          <a class="act-btn naver" target="_blank" rel="noopener" href="${naverUrl}">네이버</a>
+          ${callBtn}
+        </div>
+        <div class="source-box">
+          <div class="source-links"><span class="source-label">출처</span>${srcHtml}<a class="src-link badge" target="_blank" rel="noopener" href="${gmapUrl}">구글맵 ↗</a></div>
+          <div class="polle-note">뽈레 앱이 없으면 웹에선 사진이 제한돼요</div>
+        </div>`;
+      document.getElementById('closeSheet').addEventListener('click', () => document.getElementById('backdrop').classList.remove('open'));
+      document.getElementById('backdrop').classList.add('open');
+    }
+
+    document.getElementById('searchInput').addEventListener('input', e => { query = e.target.value.trim().toLowerCase(); render(); });
+    document.getElementById('under10Btn').addEventListener('click', e => { onlyUnder10 = !onlyUnder10; e.target.classList.toggle('active', onlyUnder10); render(); });
+    document.getElementById('officialBtn').addEventListener('click', e => { onlyOfficial = !onlyOfficial; e.target.classList.toggle('active', onlyOfficial); render(); });
+    document.getElementById('dayBtn').addEventListener('click', () => { dayIdx = (dayIdx+1)%DAYS.length; render(); });
+    document.getElementById('backdrop').addEventListener('click', e => { if (e.target.id==='backdrop') document.getElementById('backdrop').classList.remove('open'); });
+
+    fetch('data.json').then(r => r.json()).then(d => { ALL_SHOPS = d; buildGuNav(); render(); });
+  </script>
+</body>
+</html>

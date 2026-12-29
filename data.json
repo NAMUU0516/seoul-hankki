@@ -1,0 +1,2481 @@
+[
+  {
+    "id": "somunnan",
+    "name": "소문난국밥전문",
+    "sub": "낙원동 · 서울 종로구 수표로 131",
+    "price": 3000,
+    "priceText": "3,000원 (계란후라이 2개 +2,000원)",
+    "trap": "초저가라 고기 듬뿍 기대 금물. 뽈레 기준 현금결제·청결도 호불호가 솔직하게 갈려요.",
+    "rating": "구글 4.0 (231) / 뽈레 3.8 (9)",
+    "verdict": "대부분 만족 · 9명 중 좋다 9명 (뽈레 집계)",
+    "hours": "매일 04:30~22:00",
+    "menu": "종로3가역 인근 · 우거지국밥 3,000원 단일 핵심. 낙원상가 앞 노포.",
+    "tel": "027421633",
+    "mapUrl": "https://place.map.kakao.com/21408033",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/5E2SMu",
+        "label": "뽈레 원문 ↗"
+      },
+      {
+        "url": "https://www.goodprice.go.kr/bssh/bsshInfo.do?bsshSn=19244",
+        "label": "착한가격업소 ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "현금 결제 · 매일 04:30~22",
+    "badgeKind": "warn",
+    "kind": "우거지국밥",
+    "dong": "낙원동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "donmatkkul",
+    "name": "돈맛꿀",
+    "sub": "낙원·종로3가 · 서울 종로구 수표로22길 2",
+    "price": 8000,
+    "priceText": "8,000원 (수육백반 11,000원)",
+    "trap": "월요일엔 무조건 헛걸음! 구글·카카오는 최상위지만 뽈레엔 “푸짐함·깍두기는 아쉽” 후기가 있어요.",
+    "rating": "구글 4.8 (133) / 카카오 4.6 · 뽈레 3.5",
+    "verdict": "대부분 만족 · 8명 중 좋다 7명 (뽈레 집계)",
+    "hours": "화~일 10:30~22:00 (화 ~22:30)",
+    "menu": "종로3가역 인근 · 돼지국밥 8,000원 · 수육백반 11,000원 · 수육 29,000원.",
+    "tel": "0261058989",
+    "mapUrl": "https://place.map.kakao.com/2118553572",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/1F7uII",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "월요일 휴무",
+    "badgeKind": "closed",
+    "kind": "돼지국밥",
+    "dong": "낙원·종로3가",
+    "closedDays": [
+      "mon"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "hapcheon",
+    "name": "합천돼지국밥",
+    "sub": "낙원동 · 서울 종로구 삼일대로 418-3",
+    "price": 8000,
+    "priceText": "8,000원 (특 10,000 · 정식 12,000)",
+    "trap": "특(1만)보다 보통(8천) 만족도가 더 높다는 평. 일요일 14~17시 쉬고 저녁엔 눈치 주는 분위기 후기도 있음.",
+    "rating": "구글 4.3 (173) / 카카오 3.9 · 뽈레 3.8",
+    "verdict": "호평 우세 · 11명 중 좋다 9명 (뽈레 집계)",
+    "hours": "월~금 10:30~21:00 / 토 ~22:00",
+    "menu": "종로3가역 인근 · 돼지국밥 8,000원 · 특 10,000원 · 수육정식 12,000원 (약 10석).",
+    "tel": "027424142",
+    "mapUrl": "https://place.map.kakao.com/1630483489",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/54VmtO",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "일 14~17시 브레이크",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "낙원동",
+    "closedDays": [],
+    "cautionDays": [
+      "sun"
+    ]
+  },
+  {
+    "id": "kyungsung",
+    "name": "경성한우국밥",
+    "sub": "경복궁·광화문 · 서울 종로구 새문안로5가길 32",
+    "price": 9500,
+    "priceText": "9,500원 (소머리 13,000원)",
+    "trap": "구글에 영업시간이 아예 비어 있어서 저녁·주말 방문 전 전화 확인 안 하면 헛걸음 위험!",
+    "rating": "구글 3.9 (27) / 네이버 4.14 (300)",
+    "verdict": "",
+    "hours": "구글 3.9 (27) / 네이버 4.14 (300)",
+    "menu": "경복궁역 도보 2분 · 한우국밥·설렁탕·차돌국밥 9,500원, 한우소머리국밥 13,000원.",
+    "tel": "027330427",
+    "mapUrl": "https://place.map.kakao.com/378534612",
+    "mapLabel": "카카오맵",
+    "sources": [],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "저녁 방문 전 전화 필수",
+    "badgeKind": "warn",
+    "kind": "한우국밥",
+    "dong": "경복궁·광화문",
+    "closedDays": [],
+    "cautionDays": [
+      "sat",
+      "sun"
+    ]
+  },
+  {
+    "id": "poongnyeon",
+    "name": "풍년옥",
+    "sub": "당주·광화문 · 서울 종로구 새문안로7길 26",
+    "price": 10000,
+    "priceText": "10,000원 (특설렁탕 12,000원)",
+    "trap": "일요일 휴무, 토요일은 19시 조기 마감. 진한 뽀얀 국물 기대하면 슴슴·맑게 느껴질 수 있어요.",
+    "rating": "구글 4.2 (369) / 뽈레 3.6 (21)",
+    "verdict": "대부분 만족 · 22명 중 좋다 19명 (뽈레 집계)",
+    "hours": "월~금 08:00~21:45 / 토 ~19:00",
+    "menu": "광화문역 인근 · 설렁탕 10,000원 · 특설렁탕 12,000원 · 모듬수육 20,000원.",
+    "tel": "027375157",
+    "mapUrl": "https://place.map.kakao.com/11422210",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/2aEiYe",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "일 휴무 · 토 19시 마감",
+    "badgeKind": "closed",
+    "kind": "설렁탕",
+    "dong": "당주·광화문",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [
+      "sat"
+    ]
+  },
+  {
+    "id": "hyehwa",
+    "name": "혜화가마솥소머리순대국밥",
+    "sub": "혜화동 · 서울 종로구 창경궁로35길 3",
+    "price": 10000,
+    "priceText": "10,000원 (소머리 고르면 14,000원)",
+    "trap": "기본 순대국은 1만 원인데 소머리로 바꾸면 1.4만 원! 구글·네이버 오픈시각 표기(06시 vs 08시)도 달라요.",
+    "rating": "구글 미표기 / 네이버 4.44 · 뽈레 3.1",
+    "verdict": "호불호 갈림 · 5명 중 좋다 3명 (뽈레 집계)",
+    "hours": "매일 06:00~21:00",
+    "menu": "혜화역 4번 출구 7분 · 순대국밥 10,000원(특 11,000) · 소머리국밥 14,000원(특 17,000).",
+    "tel": "027476550",
+    "mapUrl": "https://place.map.kakao.com/235165081",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/1ffayx",
+        "label": "뽈레 원문 ↗"
+      },
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/%EC%A2%85%EB%A1%9C%EA%B5%AC/",
+        "label": "착한가격업소 ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "소머리 +4,000원",
+    "badgeKind": "warn",
+    "kind": "순대·소머리",
+    "dong": "혜화동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "yukgyeol",
+    "name": "육결 종로본점",
+    "sub": "종각 · 서울 종로구 삼일대로15길 22",
+    "price": 11000,
+    "priceText": "11,000원 (항정 14,000 · 스지 16,000)",
+    "trap": "종로 최대 별점 온도차! 구글·네이버 4.9인데 뽈레는 3.1(“느끼·밍밍”). 평일 15~17시 브레이크타임도 있음.",
+    "rating": "구글 4.9 (97) / 네이버 4.9 vs 뽈레 3.1",
+    "verdict": "호불호 갈림 · 6명 중 좋다 3명 (뽈레 집계)",
+    "hours": "평일 11:00~22:00 / 일 ~21:00",
+    "menu": "종각역 4번 출구 5분 · 맑은·얼큰 돼지국밥/돈면 11,000원 · 항정 14,000원 · 스지 16,000원.",
+    "tel": "050713850682",
+    "mapUrl": "https://place.map.kakao.com/1186541336",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/2LltwF",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "온도차 1.8점! (4.9 vs 3.1)",
+    "badgeKind": "gap",
+    "kind": "돼지국밥",
+    "dong": "종각",
+    "closedDays": [],
+    "cautionDays": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+    ]
+  },
+  {
+    "id": "yukjeon",
+    "name": "육전국밥 대학로점",
+    "sub": "동숭동 · 서울 종로구 동숭길 117 3층",
+    "price": 11000,
+    "priceText": "11,000원 (들기름 막국수 10,000원)",
+    "trap": "구글 28건 vs 네이버 4,027건 격차는 영수증 이벤트 영향 감안. 3층 위치라 동선 체크 필요.",
+    "rating": "구글 4.6 (28) / 네이버 4.89 (4,027)",
+    "verdict": "",
+    "hours": "매일 11:00~23:30 (브레이크 X)",
+    "menu": "혜화역 1번 출구 3분 · 시그니처 육전국밥 11,000원. 3층 대형 120석.",
+    "tel": "027451005",
+    "mapUrl": "https://place.map.kakao.com/916837996",
+    "mapLabel": "카카오맵",
+    "sources": [],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "3층 대형 · 구글 4.6",
+    "badgeKind": "warn",
+    "kind": "육전국밥",
+    "dong": "동숭동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "geumchon",
+    "name": "금촌국밥",
+    "sub": "인사동 · 서울 종로구 인사동5길 20 1층",
+    "price": 12000,
+    "priceText": "12,000원 (돼지 13,000 · 고기밥 15,000)",
+    "trap": "1.2만 원 보고 들어갔다가 대표 메뉴 ‘고기밥(1.5만)’ 시키면 예산 +3,000원 튑니다.",
+    "rating": "구글 4.9 (294) / 네이버 4.85 · 뽈레 3.5",
+    "verdict": "표본 적음 주의 · 1명 중 좋다 1명 (뽈레 집계)",
+    "hours": "매일 10:00~22:00",
+    "menu": "구글 4.9 (294) / 네이버 4.85 · 뽈레 3.5",
+    "tel": "050714089355",
+    "mapUrl": "",
+    "mapLabel": "지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/18c1Ly",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "대표 고기밥은 1.5만원",
+    "badgeKind": "warn",
+    "kind": "섞어·고기밥",
+    "dong": "인사동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "umyongbaek",
+    "name": "엄용백 돼지국밥",
+    "sub": "인사동·종각 · 서울 종로구 인사동3길 20",
+    "price": 14000,
+    "priceText": "14,000원 (맑은 / 진한 선택)",
+    "trap": "종로 최고가 라인이고 성인 남성 기준 양이 적다는 평도 있어요. 월~수 15:30~17:00 브레이크타임!",
+    "rating": "구글 4.3 (641) / 네이버 4.31 · 뽈레 3.8",
+    "verdict": "대부분 만족 · 127명 중 좋다 111명 (뽈레 집계)",
+    "hours": "월~수 08:00~21:30 / 목~토 ~22:00",
+    "menu": "종각역 3번 출구 5분 · 맑은·진한 돼지국밥 각 14,000원 (부산식 프리미엄).",
+    "tel": "027228092",
+    "mapUrl": "https://place.map.kakao.com/416934208",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/2MICcG",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "종로 최고가 (8천의 1.75배)",
+    "badgeKind": "closed",
+    "kind": "돼지국밥",
+    "dong": "인사동·종각",
+    "closedDays": [],
+    "cautionDays": [
+      "mon",
+      "tue",
+      "wed"
+    ]
+  },
+  {
+    "id": "jeonjuok",
+    "name": "본가전주옥 신당역점",
+    "sub": "신당동 · 서울 중구 퇴계로 422-1",
+    "price": 5500,
+    "priceText": "5,500원 (김치콩나물 6,500 · 오징어 7,500)",
+    "trap": "구글 4.2(5건)와 달리 뽈레 2.8에 “서빙 누락·주방과 홀 실랑이” 최근 후기가 있어요. 가성비만 보고 가면 기분 상할 수 있음.",
+    "rating": "구글 4.2 (5) / 뽈레 2.8 (2)",
+    "verdict": "표본 적음 주의 · 2명 중 좋다 1명 (뽈레 집계)",
+    "hours": "매일 24시간 영업",
+    "menu": "신당역 인근 · 콩나물국밥 5,500원 · 굴국밥 8,000원. 24시간 영업 초저가.",
+    "tel": "050713026865",
+    "mapUrl": "https://place.map.kakao.com/1515206647",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/1K82Hs",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중구",
+    "guKey": "junggu",
+    "badge": "24시간 · 뽈레 2.8",
+    "badgeKind": "gap",
+    "kind": "콩나물국밥",
+    "dong": "신당동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "jinjujip",
+    "name": "진주집",
+    "sub": "남창·남대문 · 서울 중구 남대문시장길 22-2",
+    "price": 10000,
+    "priceText": "10,000원 (설렁탕 12,000 · 꼬리곰탕 29,000)",
+    "trap": "해장국은 1만 원인데 대표 꼬리곰탕은 2.9만 원! 남대문시장 특유의 다닥다닥 붙은 좌석·설렁탕 밥 양 아쉽다는 평도 있어요.",
+    "rating": "구글 4.0 (692) / 뽈레 4.0 (24)",
+    "verdict": "대부분 만족 · 49명 중 좋다 43명 (뽈레 집계)",
+    "hours": "매일 08:00~21:00",
+    "menu": "회현역 인근 · 해장국 10,000원 · 설렁탕 12,000원 · 꼬리곰탕 29,000원 · 꼬리토막 34,000원.",
+    "tel": "027539813",
+    "mapUrl": "",
+    "mapLabel": "지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3LPTY4",
+        "label": "뽈레 원문 ↗"
+      },
+      {
+        "url": "https://broadcast.tvchosun.com/broadcast/program/3/C201900033/bbs/8663/C201900033_7/439437.cstv",
+        "label": "백반기행 91회 ↗"
+      },
+      {
+        "url": "https://tteonago.kr/food-map/seoul/",
+        "label": "백년가게 ↗"
+      }
+    ],
+    "gu": "중구",
+    "guKey": "junggu",
+    "badge": "꼬리곰탕은 2.9만원",
+    "badgeKind": "warn",
+    "kind": "해장국·꼬리곰탕",
+    "dong": "남창·남대문",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "aeseong",
+    "name": "애성회관 한우곰탕",
+    "sub": "북창동 · 서울 중구 남대문로5길 23 1층",
+    "price": 10000,
+    "priceText": "10,000원 (특 12,000 · 비공식 특특)",
+    "trap": "일요일 휴무 + 매일 14:30~17:00 브레이크! 보통과 특의 고기 양 차이가 적다는 뽈레 후기가 많아요.",
+    "rating": "구글 4.4 (1,467) / 뽈레 4.3 (237)",
+    "verdict": "대부분 만족 · 394명 중 좋다 380명 (뽈레 집계)",
+    "hours": "월~토 10:00~14:30 / 17:00~21:00",
+    "menu": "시청역·을지로입구역 인근 · 한우곰탕 10,000원 · 한우특곰탕 12,000원 (맑은 나주식).",
+    "tel": "023520303",
+    "mapUrl": "https://place.map.kakao.com/15892869",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/1xuvrq",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중구",
+    "guKey": "junggu",
+    "badge": "일 휴무 · 14:30~17 브레이크",
+    "badgeKind": "closed",
+    "kind": "한우곰탕",
+    "dong": "북창동",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+    ]
+  },
+  {
+    "id": "mugyodong",
+    "name": "무교동북어국집",
+    "sub": "다동 · 서울 중구 을지로1길 38",
+    "price": 11000,
+    "priceText": "11,000원 (계란후라이 +500원)",
+    "trap": "월요일 휴무 + 토·일 오후 3시 조기 마감! 주말 아침에도 대기 30분 생기고 매장이 꽤 번잡해요.",
+    "rating": "구글 4.5 (4,034) / 뽈레 4.3 (136)",
+    "verdict": "대부분 만족 · 220명 중 좋다 213명 (뽈레 집계)",
+    "hours": "화~금 07:00~20:00 / 토·일 ~15:00",
+    "menu": "을지로입구역·시청역 인근 · 북어해장국 11,000원 단일 (밥·국 무료 리필, 오이지무침 인기).",
+    "tel": "027773891",
+    "mapUrl": "https://place.map.kakao.com/11064200",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/2zVQ0G",
+        "label": "뽈레 원문 ↗"
+      },
+      {
+        "url": "https://bapwalk.com/food/heritage?lang=ko",
+        "label": "서울미래유산 ↗"
+      }
+    ],
+    "gu": "중구",
+    "guKey": "junggu",
+    "badge": "월 휴무 · 주말 15시 마감",
+    "badgeKind": "closed",
+    "kind": "북어해장국",
+    "dong": "다동",
+    "closedDays": [
+      "mon"
+    ],
+    "cautionDays": [
+      "sat",
+      "sun"
+    ]
+  },
+  {
+    "id": "geumseong",
+    "name": "금성관 나주곰탕",
+    "sub": "남대문로3가 · 서울 중구 남대문로 29",
+    "price": 12000,
+    "priceText": "12,000원 (특곰탕 15,000원)",
+    "trap": "구글 4.4 vs 뽈레 3.8 온도차! 뽈레에 “양이 조금 적다”, “근처 애성회관보다 개성 약하다” 평이 있어요.",
+    "rating": "구글 4.4 (915) / 뽈레 3.8 (28)",
+    "verdict": "대부분 만족 · 46명 중 좋다 40명 (뽈레 집계)",
+    "hours": "평일 08:00~22:00 / 주말 ~21:00",
+    "menu": "회현역·시청역 인근 · 한우나주곰탕 12,000원 · 한우 특곰탕 15,000원 · 갈비탕 17,000원.",
+    "tel": "027537898",
+    "mapUrl": "https://place.map.kakao.com/20534938",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/1KVivM",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중구",
+    "guKey": "junggu",
+    "badge": "구글 4.4 vs 뽈레 3.8",
+    "badgeKind": "gap",
+    "kind": "나주곰탕",
+    "dong": "남대문로3가",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "eunho",
+    "name": "은호식당 본점",
+    "sub": "남창·남대문 · 서울 중구 남대문시장4길 28-4",
+    "price": 12000,
+    "priceText": "12,000원 (설렁탕 14,000 · 꼬리곰탕 33,000)",
+    "trap": "토·일 오후 4시 조기 마감! 대표 꼬리곰탕은 3.3만 원이라 해장국 보고 들어갔다간 예산 확 뜁니다.",
+    "rating": "구글 3.8 (446) / 뽈레 3.8 (15)",
+    "verdict": "대부분 만족 · 30명 중 좋다 27명 (뽈레 집계)",
+    "hours": "월~금 06:00~21:00 / 토·일 ~16:00",
+    "menu": "회현역 인근 · 해장국 12,000원 · 설렁탕/소머리 14,000원 · 꼬리곰탕 33,000원.",
+    "tel": "027533263",
+    "mapUrl": "https://place.map.kakao.com/12447970",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/2wDzWC",
+        "label": "뽈레 원문 ↗"
+      },
+      {
+        "url": "https://bapwalk.com/food/heritage?lang=ko",
+        "label": "서울미래유산 ↗"
+      }
+    ],
+    "gu": "중구",
+    "guKey": "junggu",
+    "badge": "주말 16시 마감 · 꼬리 3.3만",
+    "badgeKind": "warn",
+    "kind": "해장국·꼬리곰탕",
+    "dong": "남창·남대문",
+    "closedDays": [],
+    "cautionDays": [
+      "sat",
+      "sun"
+    ]
+  },
+  {
+    "id": "yaksu",
+    "name": "약수순대국",
+    "sub": "신당·약수 · 서울 중구 동호로7길 14",
+    "price": 12000,
+    "priceText": "12,000원 (특 14,000원)",
+    "trap": "일요일 휴무 + 저녁 8시 마감! 토렴식이라 팔팔 끓는 뚝배기 기대하면 미지근하게 느낄 수 있어요.",
+    "rating": "구글 4.1 (1,131) / 뽈레 3.9 (74)",
+    "verdict": "대부분 만족 · 113명 중 좋다 106명 (뽈레 집계)",
+    "hours": "월~토 10:00~20:00",
+    "menu": "약수역 7번 출구 앞 · 순대국 12,000원 · 특 14,000원 (토렴식, 찰순대·부속 듬뿍).",
+    "tel": "0222365926",
+    "mapUrl": "https://place.map.kakao.com/13499817",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/4nPnGZ",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중구",
+    "guKey": "junggu",
+    "badge": "일 휴무 · 월~토 10~20시",
+    "badgeKind": "closed",
+    "kind": "순대국",
+    "dong": "신당·약수",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "miseongok",
+    "name": "미성옥",
+    "sub": "명동1가 · 서울 중구 명동길 25-11",
+    "price": 13000,
+    "priceText": "13,000원 (특 15,000원)",
+    "trap": "명동 안쪽 골목에 숨어 있어 초행엔 찾기 어려움. 국물·김치가 달게 느껴진다는 뽈레 후기도 있어요.",
+    "rating": "구글 4.4 (1,573) / 뽈레 4.1 (106)",
+    "verdict": "대부분 만족 · 186명 중 좋다 174명 (뽈레 집계)",
+    "hours": "매일 06:00~21:00",
+    "menu": "을지로입구역·명동역 인근 · 설렁탕 13,000원 · 설렁탕 특 15,000원 (맑은 국물).",
+    "tel": "027768929",
+    "mapUrl": "https://place.map.kakao.com/19157171",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/4ymr71",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중구",
+    "guKey": "junggu",
+    "badge": "매일 06~21 · 골목 안쪽",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "명동1가",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "munhwaok",
+    "name": "문화옥",
+    "sub": "주교동·을지로4가 · 서울 중구 창경궁로 62-5",
+    "price": 15000,
+    "priceText": "15,000원 (특 18,000 · 갈비탕 18,000)",
+    "trap": "기본 1.5만 원으로 중구 설렁탕 상위 가격대. 맑고 깊은 국물이 강점이지만 고기 양은 적다는 평이 있어요.",
+    "rating": "구글 4.0 (600) / 뽈레 3.8 (11)",
+    "verdict": "대부분 만족 · 21명 중 좋다 19명 (뽈레 집계)",
+    "hours": "매일 06:00~21:00",
+    "menu": "을지로4가역 인근 · 설렁탕 15,000원 · 특 18,000원 · 도가니탕 20,000원 (1952년 노포).",
+    "tel": "0222650322",
+    "mapUrl": "",
+    "mapLabel": "지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/29eBq0",
+        "label": "뽈레 원문 ↗"
+      },
+      {
+        "url": "https://bapwalk.com/food/heritage?lang=ko",
+        "label": "서울미래유산 ↗"
+      }
+    ],
+    "gu": "중구",
+    "guKey": "junggu",
+    "badge": "매일 06~21 · 을지로 노포",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "주교동·을지로4가",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "hadongkwan",
+    "name": "하동관 명동본점",
+    "sub": "명동1가 · 서울 중구 명동9길 12",
+    "price": 19000,
+    "priceText": "19,000원 (25공 25,000 · 30공 30,000)",
+    "trap": "오후 4시 마감·일요일 휴무! 최근 뽈레 후기에 “기본 1.9만원 고기 적음, 선불 시 2.5만 추천” 불만 있어요.",
+    "rating": "구글 3.6 (2,200) / 뽈레 4.1 (110)",
+    "verdict": "대부분 만족 · 232명 중 좋다 205명 (뽈레 집계)",
+    "hours": "월~토 07:00~16:00",
+    "menu": "을지로입구역 인근 · 곰탕 일반 19,000원 · 25공 25,000원 · 30공 30,000원 (유기그릇).",
+    "tel": "027765656",
+    "mapUrl": "https://place.map.kakao.com/1822111964",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/15TVAR",
+        "label": "뽈레 원문 ↗"
+      },
+      {
+        "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/hadongkwan",
+        "label": "미쉐린 가이드 ↗"
+      }
+    ],
+    "gu": "중구",
+    "guKey": "junggu",
+    "badge": "일 휴무 · 16시 마감",
+    "badgeKind": "closed",
+    "kind": "곰탕",
+    "dong": "명동1가",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+    ]
+  },
+  {
+    "id": "donsoobaek",
+    "name": "돈수백 홍대직영점",
+    "sub": "홍대·서교동 · 서울 마포구 홍익로6길 74",
+    "price": 9000,
+    "priceText": "9,000원 (돈수백 정식 13,000원)",
+    "trap": "대표 ‘돈수백’은 1.3만 원(기본 국밥은 9천). 뽈레엔 “수육 위쪽이 차갑고 고기 질김” 솔직 평도 있어요.",
+    "rating": "구글 4.2 (1,736) / 뽈레 3.6 (27)",
+    "verdict": "호평 우세 · 51명 중 좋다 42명 (뽈레 집계)",
+    "hours": "화~토 24시간 / 월 11~24 / 일 ~21:00",
+    "menu": "홍대입구역 인근 · 돈탕반·섞어탕반 9,000원 · 돈수백(정식) 13,000원.",
+    "tel": "023243131",
+    "mapUrl": "https://place.map.kakao.com/8431668",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3jJotu",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "마포구",
+    "guKey": "mapo",
+    "badge": "일 21시 마감 · 정식 1.3만",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "홍대·서교동",
+    "closedDays": [],
+    "cautionDays": [
+      "sun"
+    ]
+  },
+  {
+    "id": "hwanggeumok",
+    "name": "황금옥 순대 전문",
+    "sub": "망원시장 · 서울 마포구 월드컵로25길 33",
+    "price": 9000,
+    "priceText": "9,000원 (특 10,000 · 수육 1인 9,000)",
+    "trap": "기본엔 머릿고기·순대만 나오니 내장은 따로 말해야 해요. “돼지향·맹탕” 호불호가 뚜렷한 하드코어 시장 노포.",
+    "rating": "구글 4.2 (131) / 뽈레 3.5 (16)",
+    "verdict": "대부분 만족 · 28명 중 좋다 25명 (뽈레 집계)",
+    "hours": "매일 10:30~23:00",
+    "menu": "망원시장 인근 · 순대국밥 9,000원 · 특 10,000원 · 1인 수육 9,000원.",
+    "tel": "023071061",
+    "mapUrl": "https://place.map.kakao.com/16443566",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/1FkgYP",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "마포구",
+    "guKey": "mapo",
+    "badge": "망원시장 · 내장 따로 요청",
+    "badgeKind": "warn",
+    "kind": "순대국밥",
+    "dong": "망원시장",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "sundaefirst",
+    "name": "순대일번지",
+    "sub": "망원동 · 서울 마포구 월드컵로 117",
+    "price": 10000,
+    "priceText": "10,000원 (특 11,000 · 편육 10,000)",
+    "trap": "방송 웨이팅 많음! 최근 뽈레에 “순대 냉동 공장제 전환” 및 “과거 김치 재사용 악명” 언급이 있으니 알고 가세요.",
+    "rating": "구글 4.1 (685) / 뽈레 4.1 (42)",
+    "verdict": "대부분 만족 · 90명 중 좋다 83명 (뽈레 집계)",
+    "hours": "매일 24시간 영업",
+    "menu": "망원역 인근 · 순대국 10,000원 · 특 11,000원 (깻순·피순대 스타일).",
+    "tel": "023349210",
+    "mapUrl": "https://place.map.kakao.com/16931682",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/5uIuWv",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "마포구",
+    "guKey": "mapo",
+    "badge": "24시간 · 구글 4.1",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "망원동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "honam",
+    "name": "호남식당",
+    "sub": "공덕동 · 서울 마포구 마포대로6길 10",
+    "price": 10000,
+    "priceText": "10,000원 (특 12,000 · 술국 18,000)",
+    "trap": "일요일 휴무! 맑은 국물 원해도 다대기가 이미 들어가 나오고, 점심엔 합석·돼지냄새 호불호 있어요.",
+    "rating": "구글 4.3 (298) / 뽈레 3.6 (17)",
+    "verdict": "대부분 만족 · 28명 중 좋다 24명 (뽈레 집계)",
+    "hours": "월~토 06:00~23:00",
+    "menu": "공덕역 인근 · 순대국 10,000원 · 특 12,000원 (깻잎향·맛보기 순대 제공).",
+    "tel": "0232737423",
+    "mapUrl": "https://place.map.kakao.com/2039472007",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/1oA7GA",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "마포구",
+    "guKey": "mapo",
+    "badge": "일 휴무 · 다대기 기본 투입",
+    "badgeKind": "closed",
+    "kind": "순대국",
+    "dong": "공덕동",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "seossine",
+    "name": "서씨네 해장국",
+    "sub": "용강동·마포 · 서울 마포구 토정로 290",
+    "price": 10000,
+    "priceText": "10,000원 (특·내장탕 12,000원)",
+    "trap": "구글 리뷰(59)·뽈레(4) 표본이 적어 평가 편차 주의. 단골들은 선지보다 내장탕(1.2만)을 더 쳐줍니다.",
+    "rating": "구글 4.2 (59) / 뽈레 3.7 (4)",
+    "verdict": "대부분 만족 · 5명 중 좋다 5명 (뽈레 집계)",
+    "hours": "매일 06:00~22:00",
+    "menu": "마포역 인근 · 선지해장국·북어콩나물 10,000원 · 내장탕·특 12,000원.",
+    "tel": "027126134",
+    "mapUrl": "https://place.map.kakao.com/13290723",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/1M8cRo",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "마포구",
+    "guKey": "mapo",
+    "badge": "단골은 내장탕(+2천) 추천",
+    "badgeKind": "warn",
+    "kind": "선지·내장탕",
+    "dong": "용강동·마포",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "oiso",
+    "name": "오이소 순대국 연남본점",
+    "sub": "연남동 · 서울 마포구 성미산로17길 105",
+    "price": 10000,
+    "priceText": "10,000원 (얼큰 11,000원)",
+    "trap": "일요일 휴무 + 구글 4.7 vs 뽈레 3.6 (1.1점 온도차!). 뽈레 평: “동네 무난 깔끔집, 멀리서 올 정돈 아님.”",
+    "rating": "구글 4.7 (73) / 뽈레 3.6 (19)",
+    "verdict": "호평 우세 · 29명 중 좋다 23명 (뽈레 집계)",
+    "hours": "월~토 10:00~22:00",
+    "menu": "홍대입구역·연남동 · 돼지국밥·순대국 각 10,000원 · 얼큰 11,000원.",
+    "tel": "07077150063",
+    "mapUrl": "",
+    "mapLabel": "지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3mjDau",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "마포구",
+    "guKey": "mapo",
+    "badge": "일 휴무 · 구글 4.7 vs 뽈레 3.6",
+    "badgeKind": "gap",
+    "kind": "순대·돼지국밥",
+    "dong": "연남동",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "hapjeong",
+    "name": "합정순대국",
+    "sub": "합정동 · 서울 마포구 양화로6길 14",
+    "price": 11000,
+    "priceText": "11,000원 (특 14,000 · 내장 12,000)",
+    "trap": "일요일 휴무! 뽈레에 “순대는 당면순대·국물은 맹맹, 수육이 더 낫다” 및 다닥다닥 소음 후기가 있어요.",
+    "rating": "구글 4.1 (348) / 뽈레 3.9 (29)",
+    "verdict": "대부분 만족 · 54명 중 좋다 50명 (뽈레 집계)",
+    "hours": "월~토 10:00~23:00",
+    "menu": "합정역 인근 · 순댓국 11,000원 · 특 14,000원 (숙주 고명 특징).",
+    "tel": "023253939",
+    "mapUrl": "https://place.map.kakao.com/16045153",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/5COKK0",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "마포구",
+    "guKey": "mapo",
+    "badge": "일 휴무 · 합정역 인근",
+    "badgeKind": "closed",
+    "kind": "순댓국",
+    "dong": "합정동",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "sinchon",
+    "name": "원조 신촌설렁탕",
+    "sub": "공덕동 · 서울 마포구 마포대로14길 16",
+    "price": 14000,
+    "priceText": "14,000원 (내장곰탕 16,000 · 특 19,000)",
+    "trap": "토·일요일 오후 3시 조기 마감! 뽈레 일부 후기와 달리 구글 영업시간 기준 주말 저녁엔 닫아요(헛걸음 주의).",
+    "rating": "구글 4.4 (279) / 뽈레 4.2 (35)",
+    "verdict": "대부분 만족 · 40명 중 좋다 38명 (뽈레 집계)",
+    "hours": "구글 4.4 (279) / 뽈레 4.2 (35)",
+    "menu": "공덕역·애오개역 인근 · 설렁탕 14,000원 · 내장곰탕 16,000원 · 특제 19,000원.",
+    "tel": "027123300",
+    "mapUrl": "https://place.map.kakao.com/16044683",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/2ovWz9",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "마포구",
+    "guKey": "mapo",
+    "badge": "주말 15시 조기 마감!",
+    "badgeKind": "closed",
+    "kind": "설렁탕",
+    "dong": "공덕동",
+    "closedDays": [],
+    "cautionDays": [
+      "sat",
+      "sun"
+    ]
+  },
+  {
+    "id": "yangji",
+    "name": "마포 양지 설렁탕",
+    "sub": "도화동·마포 · 서울 마포구 새창로 6",
+    "price": 14000,
+    "priceText": "14,000원 (특·내장탕 18,000원)",
+    "trap": "포장은 2인분 이상만 가능하고 밥·국수가 빠져요. 뽈레엔 “온장고 떡밥·기대만큼 최고는 아님” 평도 있어요.",
+    "rating": "구글 4.1 (1,987) / 뽈레 3.9 (30)",
+    "verdict": "대부분 만족 · 63명 중 좋다 57명 (뽈레 집계)",
+    "hours": "매일 07:00~20:50",
+    "menu": "마포역·공덕역 인근 · 설렁탕·내장탕 14,000원 · 특 18,000원 (파김치 인기).",
+    "tel": "027168616",
+    "mapUrl": "https://place.map.kakao.com/26973107",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/5oF6x7",
+        "label": "뽈레 원문 ↗"
+      },
+      {
+        "url": "https://guide.michelin.com/kr/ko/article/features/Seolloengtang",
+        "label": "미쉐린 선정기 ↗"
+      }
+    ],
+    "gu": "마포구",
+    "guKey": "mapo",
+    "badge": "포장 2인분↑ · 밥·국수 제외",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "도화동·마포",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "okdongsik",
+    "name": "옥동식 본점",
+    "sub": "합정·서교동 · 서울 마포구 양화로7길 44-10",
+    "price": 14000,
+    "priceText": "14,000원 (특 19,000 · 김치만두 7,000)",
+    "trap": "평일 15~17시 브레이크! 빕구르망·방송 여파로 원격 웨이팅 후에도 40분 대기. 진한 국밥 기대하면 슴슴해요.",
+    "rating": "구글 4.3 (1,351) / 뽈레 4.1 (274)",
+    "verdict": "대부분 만족 · 498명 중 좋다 465명 (뽈레 집계)",
+    "hours": "평일 11~15 / 17~22 · 주말 11~20:30",
+    "menu": "합정역 인근 · 돼지곰탕 보통 14,000원 · 특 19,000원 (맑은 유기그릇).",
+    "tel": "0260129915",
+    "mapUrl": "https://place.map.kakao.com/1797997961",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/2E56XB",
+        "label": "뽈레 원문 ↗"
+      },
+      {
+        "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/okdongsik",
+        "label": "미쉐린 가이드 ↗"
+      }
+    ],
+    "gu": "마포구",
+    "guKey": "mapo",
+    "badge": "평일 15~17시 브레이크·대기",
+    "badgeKind": "warn",
+    "kind": "돼지곰탕",
+    "dong": "합정·서교동",
+    "closedDays": [],
+    "cautionDays": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+    ]
+  },
+  {
+    "id": "hannam_bugeo",
+    "name": "한남북엇국 본점",
+    "sub": "한남동 · 서울 용산구 독서당로 65-7",
+    "price": 10000,
+    "priceText": "10,000원 (전·수육 등 주점 메뉴 별도)",
+    "trap": "일요일 20시 조기 마감! 뽈레에 “옛날 폼 죽음·반찬 달고 셈·위생 아쉬움” 1점대 후기가 섞여 온도차가 커요.",
+    "rating": "구글 4.1 / 뽈레 3.9 (76)",
+    "verdict": "대부분 만족 · 154명 중 좋다 142명 (뽈레 집계)",
+    "hours": "월~토 08:00~22:00 / 일 08:00~20:00",
+    "menu": "구글 4.1 / 뽈레 3.9 (76)",
+    "tel": "0222971988",
+    "mapUrl": "https://maps.google.com/?cid=17444512950873480053",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/1SIayW",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "용산구",
+    "guKey": "yongsan",
+    "badge": "일 20시 마감 · 월~토 08~22",
+    "badgeKind": "warn",
+    "kind": "북엇국",
+    "dong": "한남동",
+    "closedDays": [],
+    "cautionDays": [
+      "sun"
+    ]
+  },
+  {
+    "id": "ijo_sundae",
+    "name": "이조순대국",
+    "sub": "원효로2가 · 서울 용산구 원효로41길 54",
+    "price": 10000,
+    "priceText": "10,000원 (특 12,000 · 포장 11,000)",
+    "trap": "일요일 휴무 + 15~16시 브레이크! 뽈레에 “맛 기복·접객 불호·내장탕 맹맹함” 후기가 있어요.",
+    "rating": "구글 4.2 / 뽈레 3.6 (14)",
+    "verdict": "대부분 만족 · 18명 중 좋다 16명 (뽈레 집계)",
+    "hours": "월~토 05:00~20:45 (15:00~16:00 브레이크) · 일 휴무",
+    "menu": "용문시장·효창공원앞역 · 순대국 10,000원 · 특 12,000원 (성시경 먹을텐데 소개).",
+    "tel": "027173387",
+    "mapUrl": "https://maps.google.com/?cid=10321297646994291893",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/25nrz4",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "용산구",
+    "guKey": "yongsan",
+    "badge": "일 휴무 · 15~16시 브레이크",
+    "badgeKind": "closed",
+    "kind": "순대국",
+    "dong": "원효로2가",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "nammae",
+    "name": "남매국밥",
+    "sub": "경리단길·이태원 · 서울 용산구 회나무로 9",
+    "price": 10000,
+    "priceText": "10,000원 (얼큰 11,000 · 수육정식 17,000)",
+    "trap": "구글 4.8 vs 뽈레 3.3 (1.5점 차이!). 일요일 휴무 · 토요일 15시 마감 · 평일 14:30~17시 브레이크 · 좌석 약 8석 협소.",
+    "rating": "구글 4.8 / 뽈레 3.3 (4)",
+    "verdict": "호불호 갈림 · 10명 중 좋다 6명 (뽈레 집계)",
+    "hours": "평일 11:00~20:00 (14:30~17 브레이크) / 토 ~15:00 · 일 휴무",
+    "menu": "녹사평역 1번 출구 8분 · 남매국밥 10,000원 · 얼큰 11,000원 · 수육정식 17,000원.",
+    "tel": "027942588",
+    "mapUrl": "https://maps.google.com/?cid=14446618377366145485",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/2nhmZx",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "용산구",
+    "guKey": "yongsan",
+    "badge": "일 휴무 · 토 15시 마감",
+    "badgeKind": "closed",
+    "kind": "국밥",
+    "dong": "경리단길",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [
+      "sat"
+    ]
+  },
+  {
+    "id": "baekrang",
+    "name": "백랑",
+    "sub": "용리단길·한강로3가 · 서울 용산구 한강대로15길 23",
+    "price": 11000,
+    "priceText": "11,000원 (진(眞) 14,000 · 탕면 15,000)",
+    "trap": "바질오일·유자새우젓을 곁들이는 퓨전 스타일! 구글 4.9 vs 뽈레 4.0 — “국밥이라기보단 그린커리 느낌” 호불호.",
+    "rating": "구글 4.9 / 뽈레 4.0 (25)",
+    "verdict": "대부분 만족 · 38명 중 좋다 35명 (뽈레 집계)",
+    "hours": "매일 11:30~21:00 (지도별 14:30~17 브레이크 표기)",
+    "menu": "용산역·신용산역 인근 · 백랑국밥 11,000원 · 백랑국밥 진 14,000원 · 흑돼지 만두 8,000원.",
+    "tel": "01058642840",
+    "mapUrl": "https://place.map.kakao.com/1733838130",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3MH1Hp",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "용산구",
+    "guKey": "yongsan",
+    "badge": "14:30~17시 브레이크 표기",
+    "badgeKind": "warn",
+    "kind": "곰탕",
+    "dong": "용리단길",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "thejinguk_ys",
+    "name": "더 진국 수육국밥 용산센트럴파크점",
+    "sub": "한강로3가 · 서울 용산구 서빙고로 17",
+    "price": 11000,
+    "priceText": "11,000원 (옛날전통순댓국 11,500원)",
+    "trap": "구글 평점 1.7점 vs 뽈레 3.6점(1.9점 역전 대온도차!) + 구글 영업시간 비어 있음. 출발 전 전화 확인 필수!",
+    "rating": "구글 1.7 / 뽈레 3.6 (3)",
+    "verdict": "표본 적음 주의 · 4명 중 좋다 4명 (뽈레 집계)",
+    "hours": "구글 1.7 / 뽈레 3.6 (3)",
+    "menu": "신용산역 인근 · 밀양식수육국밥·순대국밥 각 11,000원 · 옛날전통 11,500원.",
+    "tel": "027979882",
+    "mapUrl": "https://maps.google.com/?cid=15459553295611408344",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/5rA15m",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "용산구",
+    "guKey": "yongsan",
+    "badge": "구글 1.7 vs 뽈레 3.6",
+    "badgeKind": "gap",
+    "kind": "수육국밥",
+    "dong": "한강로3가",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "changseongok",
+    "name": "창성옥",
+    "sub": "용문동 · 서울 용산구 새창로 124-10",
+    "price": 11000,
+    "priceText": "11,000원 (계란후라이 500 · 전골 32,000)",
+    "trap": "배추+된장 슴슴한 서울식! 뽈레에 “해장국집인데 김치가 심각히 별로” 후기가 여럿 있어요. 주차 3대 협소.",
+    "rating": "구글 4.1 / 카카오 3.6 · 뽈레 4.3 (62)",
+    "verdict": "대부분 만족 · 102명 중 좋다 101명 (뽈레 집계)",
+    "hours": "매일 06:00~23:00",
+    "menu": "용문시장·효창공원앞역 · 해장국 11,000원 · 계란후라이 500원 · 뼈전골 중 32,000원 (1948년~).",
+    "tel": "027182878",
+    "mapUrl": "https://place.map.kakao.com/10469081",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3ed07q",
+        "label": "뽈레 원문 ↗"
+      },
+      {
+        "url": "https://broadcast.tvchosun.com/broadcast/program/3/C201900033/bbs/8663/C201900033_7/203385.cstv",
+        "label": "백반기행 16회 ↗"
+      },
+      {
+        "url": "https://tteonago.kr/food-map/seoul/",
+        "label": "백년가게 ↗"
+      }
+    ],
+    "gu": "용산구",
+    "guKey": "yongsan",
+    "badge": "백반기행 16회 · 06~23시",
+    "badgeKind": "warn",
+    "kind": "해장국",
+    "dong": "용문동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "malbang_ys",
+    "name": "말방국밥 용산본점",
+    "sub": "용리단길·삼각지 · 서울 용산구 한강대로52길 42",
+    "price": 12000,
+    "priceText": "12,000원 (육회비빔밥 16,000원)",
+    "trap": "지도마다 영업시간·브레이크(14:30~17) 표기 다름 + 구글 화요일 03시 오기! 국밥은 경주식 묵직한 장터 스타일.",
+    "rating": "구글 4.5 / 뽈레 3.8 (15)",
+    "verdict": "대부분 만족 · 17명 중 좋다 15명 (뽈레 집계)",
+    "hours": "구글 4.5 / 뽈레 3.8 (15)",
+    "menu": "삼각지역 3번 출구 6분 · 한우소고기국밥 12,000원 (리필 가능) · 육회비빔밥 16,000원.",
+    "tel": "027903134",
+    "mapUrl": "https://place.map.kakao.com/104858714",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/4SJGgP",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "용산구",
+    "guKey": "yongsan",
+    "badge": "구글 4.5 vs 뽈레 3.8",
+    "badgeKind": "gap",
+    "kind": "국밥",
+    "dong": "용리단길",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "iyeo_ys",
+    "name": "이여곰탕 용산직영점",
+    "sub": "용리단길·신용산 · 서울 용산구 한강대로 136",
+    "price": 13000,
+    "priceText": "13,000원 (따로 14,000 · 살로만 16,000)",
+    "trap": "밥 말아 나오는 기본형(따로 +1,000원)! 뽈레에 “층고 낮아 울리고 시끄러움·국물이 다소 닮” 불호 후기 있음.",
+    "rating": "구글 4.2 / 뽈레 3.9 (46)",
+    "verdict": "대부분 만족 · 77명 중 좋다 69명 (뽈레 집계)",
+    "hours": "구글 기준 매일 24시간 영업",
+    "menu": "신용산역·삼각지역 사이 · 한우곰탕 13,000원 (기본 밥 말아 나옴) · 따로곰탕 +1,000원.",
+    "tel": "027922508",
+    "mapUrl": "https://place.map.kakao.com/1906987662",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/4Q1OFz",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "용산구",
+    "guKey": "yongsan",
+    "badge": "구글 기준 24시간 영업",
+    "badgeKind": "warn",
+    "kind": "곰탕",
+    "dong": "용리단길",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "baekon_ys",
+    "name": "백온 생순대 용산본점",
+    "sub": "한강로3가 · 서울 용산구 한강대로14길 69",
+    "price": 13000,
+    "priceText": "13,000원 (섞어 14,000 · 솥밥 포함)",
+    "trap": "구글 4.5 vs 뽈레 3.1 (1.4점 차이!) + 영업시간 미등록! 홀이 전석 4인석 위주라 혼밥 난이도↑ · 생마늘 향 호불호.",
+    "rating": "구글 4.5 / 뽈레 3.1 (2)",
+    "verdict": "표본 적음 주의 · 2명 중 좋다 1명 (뽈레 집계)",
+    "hours": "구글 4.5 / 뽈레 3.1 (2)",
+    "menu": "용산 철도고 뒷골목 · 생순대·고기·내장국밥 13,000원 (솥밥 기본 제공).",
+    "tel": "050714790467",
+    "mapUrl": "https://maps.google.com/?cid=9744014010091198187",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3VMiHO",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "용산구",
+    "guKey": "yongsan",
+    "badge": "솥밥 포함 · 시간 미등록",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "한강로3가",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "pujuok_ys",
+    "name": "푸주옥 용산점",
+    "sub": "한강로3가 · 서울 용산구 한강대로17길 11",
+    "price": 14000,
+    "priceText": "14,000원 (특 19,000 · 양곰탕 20,000)",
+    "trap": "가격이 꾸준히 올라 기본 설렁탕 1.4만 원! 뽈레에 “외부 화장실이 허름하다”는 단점이 반복 언급돼요.",
+    "rating": "구글 4.2 / 뽈레 3.8 (10)",
+    "verdict": "대부분 만족 · 18명 중 좋다 17명 (뽈레 집계)",
+    "hours": "매일 10:00~22:00",
+    "menu": "용산역 인근 · 설렁탕 14,000원 · 특 19,000원 · 수육·도가니 전골.",
+    "tel": "027903450",
+    "mapUrl": "https://maps.google.com/?cid=18244885615709845109",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/5EXNyU",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "용산구",
+    "guKey": "yongsan",
+    "badge": "매일 10~22 · 특 1.9만",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "한강로3가",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "jaesudon",
+    "name": "재수돈감자탕 왕십리점",
+    "sub": "행당·왕십리 · 왕십리역 인근 · 서울 성동구 왕십리로21길 13 1층",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "마장동 30년+ 뼈 전문이라 살코기·우거지 넉넉하다는 호평이 많지만, 매장이 좁고 예약이 안 돼요. 밋밋한 밑반찬·무난한 맛이라 아쉬운 평도 있어요.",
+    "rating": "구글 4.5 (67)",
+    "verdict": "대부분 만족 · 7명 중 좋다 6명 (뽈레 집계)",
+    "hours": "매일 10:00~22:00",
+    "menu": "뼈해장국·오리지날 국밥 10,000원 · 특뼈해장국 13,000원.",
+    "tel": "0222974652",
+    "mapUrl": "https://place.map.kakao.com/1208902654",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/1LzO8l",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "성동구",
+    "guKey": "seongdong",
+    "badge": "내부 협소 · 예약 불가",
+    "badgeKind": "warn",
+    "kind": "뼈해장국·국밥",
+    "dong": "행당·왕십리",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "yutae",
+    "name": "유태",
+    "sub": "행당동·왕십리 · 왕십리역 인근 · 서울 성동구 마조로9길 3",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "깔끔한 맑은 국물·혼밥 친화(폰 거치대)로 인기가 좋지만, 고기가 살짝 질기고 김치가 시판 맛김치 같다는 솔직 평도 있어요.",
+    "rating": "구글 4.7 (13)",
+    "verdict": "호평 우세 · 13명 중 좋다 10명 (뽈레 집계)",
+    "hours": "매일 11:00~20:30",
+    "menu": "유태국밥·얼큰국밥 10,000원 · 특 13,000원 (혼밥 다찌석).",
+    "tel": "01024843929",
+    "mapUrl": "https://maps.google.com/?cid=10550289055064553561",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/2OeAbT",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "성동구",
+    "guKey": "seongdong",
+    "badge": "구글 4.7 vs 뽈레 3.8",
+    "badgeKind": "gap",
+    "kind": "돼지국밥",
+    "dong": "행당동·왕십리",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "eunjwa",
+    "name": "은좌식당",
+    "sub": "왕십리 · 왕십리역 인근 · 서울 성동구 왕십리로 330",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "점심에 가면 닫혀 있어요(오후 4시~새벽 4시)! 양 많고 반찬 셀프 리필 좋지만, 볶음밥 후추 향이 너무 강해 아쉬웠다는 평도 있어요. (피클☆ 확인 후보)",
+    "rating": "구글 4.5 (19)",
+    "verdict": "표본 적음 주의 · 4명 중 좋다 4명 (뽈레 집계)",
+    "hours": "매일 16:00~04:00 (구글 기준)",
+    "menu": "뼈해장국 10,000원 · 감자탕 2인 30,000원 (놀토 방송).",
+    "tel": "0222955591",
+    "mapUrl": "https://maps.google.com/?cid=1731857424551350180",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/5jnkqM",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "성동구",
+    "guKey": "seongdong",
+    "badge": "오후 4시 오픈 · 낮술 X",
+    "badgeKind": "closed",
+    "kind": "뼈해장국·감자탕",
+    "dong": "왕십리",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "yetgol",
+    "name": "옛골감자탕",
+    "sub": "성수동2가 · 성수역 인근 · 서울 성동구 아차산로7길 18 1층",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "토·일요일 낮엔 문 닫아요(17시 오픈)! 살코기·시래기 푸짐하다는 평과, 뼈해장국 나오는 데 40분 걸려 재방문 안 한다는 평이 갈려요.",
+    "rating": "구글 4.7 (10)",
+    "verdict": "표본 적음 주의 · 3명 중 좋다 2명 (뽈레 집계)",
+    "hours": "평일 11:00~24:00 / 토·일 17:00~24:00",
+    "menu": "뼈해장국·내장탕·육개장 10,000원 · 감자탕 소 35,000원.",
+    "tel": "024620972",
+    "mapUrl": "https://maps.google.com/?cid=8891392849942451801",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/50mG9s",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "성동구",
+    "guKey": "seongdong",
+    "badge": "주말 17시 오픈 · 온도차 1.6점",
+    "badgeKind": "gap",
+    "kind": "뼈해장국·내장탕",
+    "dong": "성수동2가",
+    "closedDays": [],
+    "cautionDays": [
+      "sat",
+      "sun"
+    ]
+  },
+  {
+    "id": "dammion",
+    "name": "담미온 성수점",
+    "sub": "성수동2가 · 성수역 인근 · 서울 성동구 성수이로 118 1층",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "24시간 영업이라 새벽·혼밥에 편하고 고기 양이 넉넉해요. 다만 전문점 같은 깊은 맛은 아니고 깍두기가 덜 익었다는 평이 있어요.",
+    "rating": "구글 3.7 (159)",
+    "verdict": "호불호 갈림 · 5명 중 좋다 3명 (뽈레 집계)",
+    "hours": "매일 24시간 영업",
+    "menu": "수육국밥·순대국밥·얼큰국밥 10,000원 · 특 12,000원.",
+    "tel": "024669288",
+    "mapUrl": "https://place.map.kakao.com/1683788904",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/5ukljA",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "성동구",
+    "guKey": "seongdong",
+    "badge": "24시간 · 체인점",
+    "badgeKind": "warn",
+    "kind": "수육·순대국밥",
+    "dong": "성수동2가",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "seongsuchal",
+    "name": "성수찰순대",
+    "sub": "성수동1가·뚝섬 · 뚝섬역 인근 · 서울 성동구 왕십리로14길 30 1층",
+    "price": 11000,
+    "priceText": "11,000원",
+    "trap": "일요일 휴무! 뽀얗고 진한 국물·주차 가능 장점이 크지만, 잡내 있는 부위가 섞여 있거나 너무 진해 호불호 갈린다는 평도 있어요.",
+    "rating": "구글 4.3 (54)",
+    "verdict": "대부분 만족 · 9명 중 좋다 8명 (뽈레 집계)",
+    "hours": "평일 10~22 / 토 ~21 / 일 휴무",
+    "menu": "순대국 11,000원 · 얼큰 11,500원 · 특 13,000원.",
+    "tel": "024621040",
+    "mapUrl": "https://place.map.kakao.com/1234306705",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/4kce93",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "성동구",
+    "guKey": "seongdong",
+    "badge": "일 휴무 · 토 21시 마감",
+    "badgeKind": "closed",
+    "kind": "순대국",
+    "dong": "성수동1가·뚝섬",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [
+      "sat"
+    ]
+  },
+  {
+    "id": "yukjeon_ss",
+    "name": "육전국밥 성수역점",
+    "sub": "성수동2가 · 성수역 인근 · 서울 성동구 아차산로 88",
+    "price": 11000,
+    "priceText": "11,000원",
+    "trap": "24시간·성수역 주차 2~3대 가능하고 메뉴가 3분 만에 나와요. 다만 ‘육개장에 육전 올린 무난한 맛’이라 큰 감동은 없다는 평이 많아요.",
+    "rating": "구글 4.4 (71)",
+    "verdict": "호평 우세 · 7명 중 좋다 5명 (뽈레 집계)",
+    "hours": "매일 24시간 영업",
+    "menu": "구글 4.4 (71)",
+    "tel": "024973731",
+    "mapUrl": "https://place.map.kakao.com/1442837702",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3FsqDX",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "성동구",
+    "guKey": "seongdong",
+    "badge": "24시간 · 구글 4.4 vs 뽈레 3.5",
+    "badgeKind": "gap",
+    "kind": "소고기국밥",
+    "dong": "성수동2가",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "gyewol",
+    "name": "계월 곰탕 본점",
+    "sub": "성수동1가·뚝섬 · 뚝섬역 인근 · 서울 성동구 성덕정3길 8 1층",
+    "price": 11000,
+    "priceText": "11,000원",
+    "trap": "미쉐린 빕구르망이지만 뽈레 30명 중 보통 7·별로 2! ‘간이 안 된 무맛, 평냉보다 심심하다’와 밥 뭉침·얼어있는 김치 지적이 있어요.",
+    "rating": "구글 4.0 (101)",
+    "verdict": "호평 우세 · 30명 중 좋다 21명 (뽈레 집계)",
+    "hours": "매일 11~14:30 / 17~20:30",
+    "menu": "백곰탕 11,000원 · 홍곰탕 12,000원 (전좌석 카운터 8석).",
+    "tel": "07087030310",
+    "mapUrl": "https://maps.google.com/?cid=2999195374848564723",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/30v9fF",
+        "label": "뽈레 원문 ↗"
+      },
+      {
+        "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/kyewol-gomtang",
+        "label": "미쉐린 가이드 ↗"
+      }
+    ],
+    "gu": "성동구",
+    "guKey": "seongdong",
+    "badge": "브레이크 · 미쉐린 가이드",
+    "badgeKind": "gap",
+    "kind": "닭곰탕",
+    "dong": "성수동1가·뚝섬",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "mapo_seol_ss",
+    "name": "마포설렁탕",
+    "sub": "성수동1가 · 뚝섬역·서울숲 인근 · 서울 성동구 성수일로 9 1층",
+    "price": 12000,
+    "priceText": "12,000원",
+    "trap": "뽈레 7명 전원 호평! 숭늉처럼 맑고 구수한 국물과 직접 담근 김치 칭찬이 많아요. 단, 구글 영업시간이 비어 있어 가기 전 확인 필수(피클☆ 후보).",
+    "rating": "구글 4.5 (49)",
+    "verdict": "대부분 만족 · 7명 중 좋다 7명 (뽈레 집계)",
+    "hours": "구글 4.5 (49)",
+    "menu": "설렁탕 12,000원 · 특 15,000원 · 도가니탕 19,000원.",
+    "tel": "024678890",
+    "mapUrl": "https://maps.google.com/?cid=15579001520320253414",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/5rTmi8",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "성동구",
+    "guKey": "seongdong",
+    "badge": "구글 시간 미등록 · 확인 필요",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "성수동1가",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "hau",
+    "name": "돼지공탕 하우 성수본점",
+    "sub": "성수동2가 · 성수역 1번출구 · 서울 성동구 아차산로7길 36 1층",
+    "price": 13000,
+    "priceText": "13,000원",
+    "trap": "뽈레 22명 전원 호평! 다만 구글 기준 14:30~17:30 브레이크고, ‘옥동식 같은 직관적 감칠맛보다 슴슴·김치 아쉽다’는 평도 있어요.",
+    "rating": "구글 4.9 (303)",
+    "verdict": "대부분 만족 · 22명 중 좋다 22명 (뽈레 집계)",
+    "hours": "매일 11:30~14:30 / 17:30~20:30",
+    "menu": "하우 곰탕 13,000원 · 얼큰 14,000원 (현미·톳 토렴).",
+    "tel": "024641101",
+    "mapUrl": "https://place.map.kakao.com/1159905218",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/17vUsF",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "성동구",
+    "guKey": "seongdong",
+    "badge": "14:30~17:30 브레이크",
+    "badgeKind": "warn",
+    "kind": "돼지곰탕",
+    "dong": "성수동2가",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "achasan",
+    "name": "아차산순대국",
+    "sub": "구의동·아차산 · 아차산역 인근 · 서울 광진구 영화사로 70 1층",
+    "price": 9000,
+    "priceText": "9,000원",
+    "trap": "광진구 유일의 10,000원 미만 순대국(9,000원)! 건더기 넉넉하고 수육이 훌륭하지만, 겨울엔 홀이 춥다는 후기가 있어요.",
+    "rating": "구글 4.1 (66)",
+    "verdict": "표본 적음 주의 · 4명 중 좋다 3명 (뽈레 집계)",
+    "hours": "매일 07:00~21:30",
+    "menu": "순대국·뼈해장국 9,000원 · 선지해장국 8,000원.",
+    "tel": "024442322",
+    "mapUrl": "https://maps.google.com/?cid=1496642962214557528",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/18Hgt5",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "광진구",
+    "guKey": "gwangjin",
+    "badge": "1만원 미만 · 아차산역 인근",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "구의동·아차산",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "goheung",
+    "name": "고흥순대국",
+    "sub": "자양동·건대 · 건대입구역 5번출구 · 서울 광진구 아차산로34길 26 1층",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "월요일 휴무! 41명 중 38명 호평인 건대 터줏대감. 다만 일반 찰순대(당면)라 아쉽고 위생·김치 맛에 호불호가 있어요.",
+    "rating": "구글 4.3 (941)",
+    "verdict": "대부분 만족 · 41명 중 좋다 38명 (뽈레 집계)",
+    "hours": "화~일 06:00~23:00 / 월 휴무",
+    "menu": "순대국·돼지국밥 10,000원 · 특 12,000원 (아침 6시 오픈).",
+    "tel": "024977876",
+    "mapUrl": "https://place.map.kakao.com/17101239",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/32jg4w",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "광진구",
+    "guKey": "gwangjin",
+    "badge": "월 휴무 · 광진구 중곡동",
+    "badgeKind": "closed",
+    "kind": "순대국·돼지국밥",
+    "dong": "자양동·건대",
+    "closedDays": [
+      "mon"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "matjoeun",
+    "name": "맛좋은순대국",
+    "sub": "자양동·뚝섬한강 · 자양역 인근 · 서울 광진구 자양번영로1길 22 1층",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "일요일 휴무 + 14~17시 브레이크! 성시경 먹을텐데 출연 후 유명한 토렴·막창 스타일. 단, 내장 향·흐물 식감과 환기구 냄새 지적도 있어요.",
+    "rating": "구글 4.2 (149)",
+    "verdict": "대부분 만족 · 15명 중 좋다 14명 (뽈레 집계)",
+    "hours": "월~토 11~14 / 17~21 · 일 휴무",
+    "menu": "순대국밥 10,000원 · 특 11,000원 (토렴·들깨).",
+    "tel": "024585737",
+    "mapUrl": "https://maps.google.com/?cid=1872529900448025731",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/2oeM0S",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "광진구",
+    "guKey": "gwangjin",
+    "badge": "일 휴무 · 14~17시 브레이크",
+    "badgeKind": "closed",
+    "kind": "순대국",
+    "dong": "자양동·뚝섬한강",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "joseobang",
+    "name": "조서방순대국 중곡본점",
+    "sub": "중곡동 · 아차산역·중곡동 · 서울 광진구 긴고랑로 73 1층",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "일요일 휴무! 토종순대와 특제 다대기가 호평이지만, 이전 뒤 창가 1인석이 대기줄과 눈이 마주쳐 민망하고 순대 향 호불호가 있어요.",
+    "rating": "구글 4.4 (136)",
+    "verdict": "대부분 만족 · 18명 중 좋다 17명 (뽈레 집계)",
+    "hours": "평일 10:30~23:30 / 토 ~21 / 일 휴무",
+    "menu": "순대국 10,000원 · 특 11,000원 (껍데기무침 세트 인기).",
+    "tel": "024579282",
+    "mapUrl": "https://maps.google.com/?cid=18340565072657529169",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3Iccxa",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "광진구",
+    "guKey": "gwangjin",
+    "badge": "일 휴무 · 토 21시 마감",
+    "badgeKind": "closed",
+    "kind": "순대국",
+    "dong": "중곡동",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [
+      "sat"
+    ]
+  },
+  {
+    "id": "johyeonwoo",
+    "name": "조현우국밥",
+    "sub": "자양동 · 구의역 인근 · 서울 광진구 자양로13길 60 1층",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "8명 전원 호평·고봉밥 인심! 다만 라멘집 같은 바 테이블이라 여러 명이 앉기 불편하고, 부산식 진한 돼지국밥 기대하면 슴슴해요.",
+    "rating": "구글 4.6 (48)",
+    "verdict": "대부분 만족 · 8명 중 좋다 8명 (뽈레 집계)",
+    "hours": "매일 10:00~21:30",
+    "menu": "맑은 돼지국밥 10,000원 · 고사리해장국 11,000원.",
+    "tel": "01025838638",
+    "mapUrl": "https://maps.google.com/?cid=17049511201835116239",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/117HN5",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "광진구",
+    "guKey": "gwangjin",
+    "badge": "전좌석 바 테이블 · 협소",
+    "badgeKind": "warn",
+    "kind": "맑은 돼지국밥",
+    "dong": "자양동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "dimideun",
+    "name": "디미든",
+    "sub": "중곡동·군자 · 군자역·중곡역 인근 · 서울 광진구 동일로62길 13 1층",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "월요일 휴무 + 구글 5.0 vs 뽈레 3.4 온도차 1.6점! ‘진하고 밥·깍두기 최고’라는 평과 ‘우유 비린내처럼 과하게 묵직하다’는 평이 정면 충돌해요.",
+    "rating": "구글 5.0 (103)",
+    "verdict": "표본 적음 주의 · 3명 중 좋다 2명 (뽈레 집계)",
+    "hours": "화~일 11:30~22:00 / 월 휴무",
+    "menu": "진한 한돈 돼지곰탕 10,000원 · 소고기곰탕 13,000원.",
+    "tel": "050713367512",
+    "mapUrl": "https://maps.google.com/?cid=10478588282201509805",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/2ZhOaq",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "광진구",
+    "guKey": "gwangjin",
+    "badge": "월 휴무 · 구글 5.0 vs 뽈레 3.4",
+    "badgeKind": "gap",
+    "kind": "한돈·소고기곰탕",
+    "dong": "중곡동·군자",
+    "closedDays": [
+      "mon"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "hanchon_kd",
+    "name": "한촌설렁탕 건대입구역점",
+    "sub": "화양동·건대 · 건대입구역 2번출구 · 서울 광진구 아차산로 241 1층",
+    "price": 11000,
+    "priceText": "11,000원",
+    "trap": "아침 7시~자정 영업·빠른 서빙이 장점. 다만 체인점 특유의 무난함이고 공장 만두·간이 살짝 밍밍하다는 솔직 평이 있어요.",
+    "rating": "구글 3.8 (56)",
+    "verdict": "표본 적음 주의 · 3명 중 좋다 3명 (뽈레 집계)",
+    "hours": "매일 07:00~24:00",
+    "menu": "설렁탕 11,000원 · 얼큰·수만두설렁탕 13,000원.",
+    "tel": "024655860",
+    "mapUrl": "https://place.map.kakao.com/319853351",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3znH9E",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "광진구",
+    "guKey": "gwangjin",
+    "badge": "프랜차이즈 · 구글 3.8",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "화양동·건대",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "minjeong",
+    "name": "민정식당",
+    "sub": "자양동·구의 · 구의역 4번출구 인근 · 서울 광진구 아차산로42길 41-4 1층",
+    "price": 12000,
+    "priceText": "12,000원",
+    "trap": "일요일 휴무 + 주차장 없음! 37명 중 34명 호평인 백년가게지만, ‘김치가 묵은지처럼 시어 겉절이파엔 별로’라는 평도 있어요.",
+    "rating": "구글 4.5 (277)",
+    "verdict": "대부분 만족 · 37명 중 좋다 34명 (뽈레 집계)",
+    "hours": "월~토 11:00~21:30 / 일 휴무",
+    "menu": "진국설렁탕 12,000원 · 도가니탕 18,000원 (수육·누룽지).",
+    "tel": "024523574",
+    "mapUrl": "https://maps.google.com/?cid=16613650589761694537",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3yc947",
+        "label": "뽈레 원문 ↗"
+      },
+      {
+        "url": "https://broadcast.tvchosun.com/broadcast/program/3/C201900033/bbs/8663/C201900033_7/662572.cstv",
+        "label": "허영만 백반기행 ↗"
+      },
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/%EA%B4%91%EC%A7%84%EA%B5%AC/",
+        "label": "백년가게 ↗"
+      }
+    ],
+    "gu": "광진구",
+    "guKey": "gwangjin",
+    "badge": "일 휴무 · 백반기행 215화",
+    "badgeKind": "closed",
+    "kind": "진국설렁탕",
+    "dong": "자양동·구의",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "myeonggaok",
+    "name": "명가옥",
+    "sub": "구의동·강변 · 강변역 인근 · 서울 광진구 구의강변로 50",
+    "price": 12000,
+    "priceText": "12,000원",
+    "trap": "오래된 동네 설렁탕집으로 무난하고 든든해요. 다만 ‘자꾸 생각날 만큼 특출나진 않다’는 평과 구글 평점 3.8 온도차가 있어요.",
+    "rating": "구글 3.8 (201)",
+    "verdict": "표본 적음 주의 · 4명 중 좋다 4명 (뽈레 집계)",
+    "hours": "평일·토 09:30~21:30 / 일 09~21",
+    "menu": "설렁탕 12,000원 · 특 15,000원 · 갈비탕 17,000원.",
+    "tel": "024478222",
+    "mapUrl": "https://maps.google.com/?cid=5122264384033623043",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/5B1X9J",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "광진구",
+    "guKey": "gwangjin",
+    "badge": "구글 3.8 · 지역 노포",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "구의동·강변",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "yangyang_guui",
+    "name": "양양집 구의점",
+    "sub": "구의동 · 구의역 인근 · 서울 광진구 아차산로 457 1층",
+    "price": 12000,
+    "priceText": "12,000원",
+    "trap": "새벽 2시까지 영업·건더기 실하고 잡내 없다는 호평. 다만 사이드 갈비찜은 별로라는 평과, 해장국보다 술안주로 기울기 쉬운 분위기예요.",
+    "rating": "구글 4.5 (52)",
+    "verdict": "표본 적음 주의 · 4명 중 좋다 4명 (뽈레 집계)",
+    "hours": "매일 06:00~02:00",
+    "menu": "한우 시래기해장국 12,000원 · 양선지·양순두부 13,000원.",
+    "tel": "024564729",
+    "mapUrl": "https://maps.google.com/?cid=14888487638757539017",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/2hBKko",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "광진구",
+    "guKey": "gwangjin",
+    "badge": "06시~새벽 2시 영업",
+    "badgeKind": "warn",
+    "kind": "한우 해장국",
+    "dong": "구의동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "yetnal_ddm",
+    "name": "옛날국밥",
+    "sub": "전농동 · 청량리·전농동 인근 · 서울 동대문구 전농로19길 20 1층",
+    "price": 8000,
+    "priceText": "8,000원",
+    "trap": "순대국 8,000원의 희귀 가격! 누룽지순대국은 시간이 지나면 누룽지가 계속 불어 배부르고, 구글 영업시간이 비어 있어요(피클☆ 후보).",
+    "rating": "구글 4.3 (3)",
+    "verdict": "표본 적음 주의 · 2명 중 좋다 2명 (뽈레 집계)",
+    "hours": "구글 4.3 (3)",
+    "menu": "순대국·국밥·오소리국밥 8,000원 · 누룽지순대국 10,000원.",
+    "tel": "0222138887",
+    "mapUrl": "https://maps.google.com/?cid=12195877367191110773",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/5d9wkO",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "누룽지순대국 1만 · 시간 미등록",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "전농동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "seonil",
+    "name": "선일해장국",
+    "sub": "제기동·고대 · 고려대역 인근 · 서울 동대문구 회기로 26 1층",
+    "price": 8500,
+    "priceText": "8,500원",
+    "trap": "20명 중 19명 호평·8,500원 가성비! 다만 국물 특색이 적고, ‘물에서 쓴맛·주방 다툼 시끄러움·평일 점심 대기’ 지적도 있어요.",
+    "rating": "구글 4.2 (476)",
+    "verdict": "대부분 만족 · 20명 중 좋다 19명 (뽈레 집계)",
+    "hours": "평일 10~22 / 토·일 08~22",
+    "menu": "선지해장국·황태해장국 8,500원 (양 많음).",
+    "tel": "0260128073",
+    "mapUrl": "https://maps.google.com/?cid=17249581403242351985",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3WvgZQ",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "20명 중 19명 호평 · 양 많음",
+    "badgeKind": "warn",
+    "kind": "선지해장국",
+    "dong": "제기동·고대",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "jinhan_ddm",
+    "name": "진한순대국",
+    "sub": "장안동 · 장한평역 인근 · 서울 동대문구 천호대로83길 52 1층",
+    "price": 9000,
+    "priceText": "9,000원",
+    "trap": "월요일 휴무! 14명 전원 호평인 진한 국물. 다만 일부 뽈레엔 24시간이라 적혀 있으나 구글 기준 08~23시·다대기 약간 아쉽다는 평도 있어요.",
+    "rating": "구글 4.1 (175)",
+    "verdict": "대부분 만족 · 14명 중 좋다 14명 (뽈레 집계)",
+    "hours": "화~일 08:00~23:00 / 월 휴무",
+    "menu": "순대국·수육국밥·내장탕 9,000원 · 콩나물국밥 7,000원.",
+    "tel": "0222479088",
+    "mapUrl": "https://maps.google.com/?cid=7847922155671079182",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/50Kls4",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "월 휴무 · 콩나물국밥 7천",
+    "badgeKind": "closed",
+    "kind": "순대국",
+    "dong": "장안동",
+    "closedDays": [
+      "mon"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "toseongok",
+    "name": "토성옥",
+    "sub": "제기동·약령시장 · 제기동역 인근 · 서울 동대문구 약령서길 28 1층",
+    "price": 9000,
+    "priceText": "9,000원",
+    "trap": "네이버엔 08시 오픈이라 적혀 있지만 실제론 09시 넘어 열어요! 반찬 공용 통·약간 짭짤하고 ‘멀리서 찾아올 정돈 아님’ 평도 있어요.",
+    "rating": "구글 4.1 (158)",
+    "verdict": "대부분 만족 · 18명 중 좋다 17명 (뽈레 집계)",
+    "hours": "매일 09:00~21:00 (구글·단골 기준)",
+    "menu": "선농탕 9,000원 · 갈비탕 15,000원 · 도가니탕 16,000원.",
+    "tel": "029661839",
+    "mapUrl": "https://maps.google.com/?cid=2833482209290809637",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3m9Lqz",
+        "label": "뽈레 원문 ↗"
+      },
+      {
+        "url": "https://broadcast.tvchosun.com/broadcast/program/3/C201900033/bbs/8663/C201900033_7/627231.cstv",
+        "label": "허영만 백반기행 ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "백반기행 151회 · 오픈 9시",
+    "badgeKind": "warn",
+    "kind": "선농탕·도가니",
+    "dong": "제기동·약령시장",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "hogam",
+    "name": "호감해장",
+    "sub": "청량리 · 청량리역 인근 · 서울 동대문구 홍릉로1길 17 1층",
+    "price": 9000,
+    "priceText": "9,000원",
+    "trap": "선지 양 많고 깔끔한 매장! 다만 조미료 맛이 다소 강하다는 솔직 평과 구글 영업시간 미등록(피클☆ 후보).",
+    "rating": "구글 4.4 (34)",
+    "verdict": "호평 우세 · 5명 중 좋다 4명 (뽈레 집계)",
+    "hours": "구글 4.4 (34)",
+    "menu": "선지해장국·만둣국 9,000원 · 우거지·사골돼지국밥 10,000원.",
+    "tel": "07088666760",
+    "mapUrl": "https://maps.google.com/?cid=6501103336300204950",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3YwBK4",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "구글 영업시간 미등록",
+    "badgeKind": "warn",
+    "kind": "선지해장국",
+    "dong": "청량리",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "yangpyeong_ddm",
+    "name": "양평순대국",
+    "sub": "청량리시장 · 청량리역·제기시장 · 서울 동대문구 고산자로38길 29 1층",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "만원 한 장 푸짐한 시장 순대국! 다만 다대기가 많이 들어가 매운 편이고, 국물이 가벼워 멀리서 찾아올 정돈 아니란 평도 있어요.",
+    "rating": "구글 4.2 (31)",
+    "verdict": "표본 적음 주의 · 4명 중 좋다 4명 (뽈레 집계)",
+    "hours": "월~토 10~21:30 / 일 11~20",
+    "menu": "순대국·설농탕·뼈해장국 10,000원 · 특 12,000원.",
+    "tel": "029600513",
+    "mapUrl": "https://maps.google.com/?cid=1319779917044444165",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/5j8xoi",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "일 20시 마감 · 특 12,000원",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "청량리시장",
+    "closedDays": [],
+    "cautionDays": [
+      "sun"
+    ]
+  },
+  {
+    "id": "sundaesilrok_cr",
+    "name": "순대실록 청량리점",
+    "sub": "청량리 · 청량리역 롯데캐슬 · 서울 동대문구 답십리로 27 1층",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "별점 온도차 1.0점! 24시간 영업은 좋지만, 뽈레에선 ‘건더기 부실·가성비 떨어짐·특별한 임팩트 없음’ 평이 꽤 있어요.",
+    "rating": "구글 4.6 (69)",
+    "verdict": "호불호 갈림 · 5명 중 좋다 3명 (뽈레 집계)",
+    "hours": "화~토 24시간 / 월 10~24 / 일 ~22",
+    "menu": "전통 순댓국 10,000원 · 황태콩나물해장국 9,000원.",
+    "tel": "050713838912",
+    "mapUrl": "https://place.map.kakao.com/1329166181",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/17UN5H",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "구글 4.6 vs 뽈레 3.6",
+    "badgeKind": "gap",
+    "kind": "순댓국",
+    "dong": "청량리",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "jeongchan_ddm",
+    "name": "정찬순대국 답십리본점",
+    "sub": "답십리동 · 답십리역 인근 · 서울 동대문구 천호대로 281 1층",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "모던하고 젊은 신상 순대국집! 오후 2시에도 만석일 만큼 인기지만, 부속(간·허파) 향이 살짝 남고 간이 쫄깃했다는 평도 있어요.",
+    "rating": "구글 4.3 (4)",
+    "verdict": "표본 적음 주의 · 2명 중 좋다 2명 (뽈레 집계)",
+    "hours": "매일 10:00~22:00",
+    "menu": "일품·얼큰 순대국 10,000원 · 정식 추가 3,000원.",
+    "tel": "0220665107",
+    "mapUrl": "https://place.map.kakao.com/389935462",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3CYSoz",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "신상 · 정식 추가 3천",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "답십리동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "wagari",
+    "name": "와가리피순대",
+    "sub": "용두동 · 신설동·제기동 인근 · 서울 동대문구 왕산로9길 22",
+    "price": 11000,
+    "priceText": "11,000원",
+    "trap": "일요일 휴무! 52명 중 50명 호평인 피순대 터줏대감. 다만 반찬이 달고(설탕 김치/깍두기) 새우젓·들깨가루가 없어 아쉬웠다는 평도 있어요.",
+    "rating": "구글 4.2 (370)",
+    "verdict": "대부분 만족 · 52명 중 좋다 50명 (뽈레 집계)",
+    "hours": "월~토 09:00~22:00 / 일 휴무",
+    "menu": "오소리순대국 11,000원 · 한우소머리국 12,000원.",
+    "tel": "029275477",
+    "mapUrl": "https://place.map.kakao.com/14881605",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/4UE7yD",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "일 휴무 · 52명 중 50명 호평",
+    "badgeKind": "closed",
+    "kind": "오소리순대국",
+    "dong": "용두동",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "okcheonok",
+    "name": "옥천옥",
+    "sub": "신설동 · 신설동역 인근 · 서울 동대문구 하정로 16 2층",
+    "price": 11000,
+    "priceText": "11,000원",
+    "trap": "일요일 오후 3시 마감 + 평일 15:30~17시 브레이크! 90년 3대 노포지만 ‘고기 양 적고 비계 많음·싱겁다’는 호불호도 있어요.",
+    "rating": "구글 4.0 (255)",
+    "verdict": "대부분 만족 · 10명 중 좋다 9명 (뽈레 집계)",
+    "hours": "월~토 07~15:30/17~21 · 일 ~15",
+    "menu": "설렁탕 11,000원 · 황태해장국 8,000원 (90년 노포).",
+    "tel": "0222928201",
+    "mapUrl": "https://maps.google.com/?cid=10353466193859558394",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3ZzrPP",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "15:30~17시 브레이크 · 일 15시 마감",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "신설동",
+    "closedDays": [],
+    "cautionDays": [
+      "sun"
+    ]
+  },
+  {
+    "id": "gagopa",
+    "name": "가고파설렁탕",
+    "sub": "망우동 · 망우역 인근 · 서울 중랑구 봉우재로 200",
+    "price": 8000,
+    "priceText": "8,000원",
+    "trap": "망우동 40년 노포의 귀한 8,000원 설렁탕! 간이 안 돼 나와 직접 소금·후추 조절해야 하고, 단골 연령대가 50대+ 위주예요.",
+    "rating": "구글 4.4 (107)",
+    "verdict": "대부분 만족 · 6명 중 좋다 6명 (뽈레 집계)",
+    "hours": "매일 10:00~21:30",
+    "menu": "설렁탕·우거지탕 8,000원 · 도가니탕 13,000원.",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=9599554710062323126",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/39iHHK",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중랑구",
+    "guKey": "jr",
+    "badge": "40년 노포 · 매일 10~21:30",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "망우동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "myeongga_jr",
+    "name": "명가순대국",
+    "sub": "망우동 · 망우역 인근 · 서울 중랑구 망우로 493",
+    "price": 8000,
+    "priceText": "8,000원",
+    "trap": "특이하게 **토요일 휴무**(일요일은 영업)! 머리고기순대국 8,000원 착한 가격이지만 뽈레 후기 표본이 아직 1건뿐이에요.",
+    "rating": "구글 4.3 (35)",
+    "verdict": "표본 적음 주의 · 1명 중 좋다 1명 (뽈레 집계)",
+    "hours": "월~금 08~22 / 일 10~21:30 / 토 휴무",
+    "menu": "머리고기순대국 8,000원 · 명가순대국·한우국밥 9,000원.",
+    "tel": "024331207",
+    "mapUrl": "https://maps.google.com/?cid=17791538563770125289",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/4kOggl",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중랑구",
+    "guKey": "jr",
+    "badge": "토 휴무! (일요일은 영업)",
+    "badgeKind": "closed",
+    "kind": "순대국",
+    "dong": "망우동",
+    "closedDays": [
+      "sat"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "honggane",
+    "name": "홍가네소머리국밥",
+    "sub": "면목동 · 면목시장·상봉 인근 · 서울 중랑구 상봉로11길 37 1층",
+    "price": 9000,
+    "priceText": "9,000원",
+    "trap": "귀한 9,000원 한우 소머리곰탕! 끈적한 대신 깔끔한 국물이라 진득한 노포 국물 기대하면 다대기가 필요해요.",
+    "rating": "구글 5.0 (6)",
+    "verdict": "표본 적음 주의 · 2명 중 좋다 2명 (뽈레 집계)",
+    "hours": "매일 11:00~21:30",
+    "menu": "한우소머리곰탕·순대국 9,000원 · 내장곰탕 10,000원.",
+    "tel": "024363497",
+    "mapUrl": "https://maps.google.com/?cid=3668569843836114302",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3Ersit",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중랑구",
+    "guKey": "jr",
+    "badge": "구글 5.0 vs 뽈레 3.6",
+    "badgeKind": "gap",
+    "kind": "소머리곰탕",
+    "dong": "면목동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "meokgeori_jr",
+    "name": "먹거리집",
+    "sub": "상봉동 · 상봉역 4번출구 · 서울 중랑구 면목로91길 8 1층",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "성시경 먹을텐데 출연 24시간 노포지만 뽈레 48명 중 보통 3·별로 6! ‘비계 비중 높고 잡내·순대 쓴맛·위생 아쉬움’ 평이 꽤 많아요.",
+    "rating": "구글 4.1 (348)",
+    "verdict": "호평 우세 · 48명 중 좋다 39명 (뽈레 집계)",
+    "hours": "매일 24시간 영업",
+    "menu": "순대국 10,000원 · 미니뚝배기 6,000원 (먹을텐데).",
+    "tel": "024933100",
+    "mapUrl": "https://maps.google.com/?cid=6040139677196136104",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3Wp67K",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중랑구",
+    "guKey": "jr",
+    "badge": "24시간 · 뽈레 별로 6명",
+    "badgeKind": "gap",
+    "kind": "순대국",
+    "dong": "상봉동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "yongma",
+    "name": "용마해장국",
+    "sub": "망우동 · 망우동·용마공원 · 서울 중랑구 용마공원로5길 20 1층",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "월요일 휴무 + 15~17시 브레이크! 34명 중 33명 호평이지만, 마늘 듬뿍이라 첫 데이트 비추·고기가 약간 질기고 장아찌 추가 3천원이 아쉽다는 평이 있어요.",
+    "rating": "구글 4.3 (909)",
+    "verdict": "대부분 만족 · 34명 중 좋다 33명 (뽈레 집계)",
+    "hours": "화~일 10~15 / 17~20 · 월 휴무",
+    "menu": "해장국 10,000원 · 특 13,000원 (단일 메뉴).",
+    "tel": "0222095938",
+    "mapUrl": "https://maps.google.com/?cid=15141485340093457868",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3ws2N1",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중랑구",
+    "guKey": "jr",
+    "badge": "월 휴무 · 15~17시 브레이크",
+    "badgeKind": "closed",
+    "kind": "해장국",
+    "dong": "망우동",
+    "closedDays": [
+      "mon"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "daega_jr",
+    "name": "대가순대국",
+    "sub": "면목동·사가정 · 사가정역 인근 · 서울 중랑구 사가정로52길 1-4",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "깔끔하고 냄새 적지만 ‘설렁탕 국물 섞인 듯한 맛’이라 진한 순대국파는 호불호가 갈려요. (전화번호 구글·뽈레 상이 · 피클☆ 후보)",
+    "rating": "구글 4.1 (40)",
+    "verdict": "호불호 갈림 · 5명 중 좋다 3명 (뽈레 집계)",
+    "hours": "매일 11:00~22:00",
+    "menu": "대가순대국·뼈해장국 10,000원 · 특 12,000원.",
+    "tel": "024872326",
+    "mapUrl": "https://maps.google.com/?cid=11635326695790986883",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3ehaCD",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중랑구",
+    "guKey": "jr",
+    "badge": "매일 11~22 · 특 12,000원",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "면목동·사가정",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "buttumaek",
+    "name": "부뚜막순대국",
+    "sub": "망우동 · 동부시장·망우 인근 · 서울 중랑구 용마산로115길 46",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "포장하면 3끼 먹을 만큼 양이 푸짐! 다만 소면 들어간 서울식이라 간이 다소 약해 소금·새우젓 조절이 필요해요.",
+    "rating": "구글 4.3 (101)",
+    "verdict": "표본 적음 주의 · 1명 중 좋다 0명 (뽈레 집계)",
+    "hours": "매일 11:00~21:30",
+    "menu": "순대국 10,000원 · 설렁탕 7,000원 · 양선지 8,000원.",
+    "tel": "024914599",
+    "mapUrl": "https://maps.google.com/?cid=15718751946497488189",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/5s92bX",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중랑구",
+    "guKey": "jr",
+    "badge": "설렁탕 7천 · 양선지 8천",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "망우동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "somunnan_jr",
+    "name": "소문난순대국",
+    "sub": "망우동 · 동부시장·망우 인근 · 서울 중랑구 용마산로115길 54",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "들깨 듬뿍 추어탕급 진득한 토렴 순대국! 다만 ‘김치 쏘쏘·노포라 위생은 감수’라는 솔직 평이 있어요.",
+    "rating": "구글 4.3 (131)",
+    "verdict": "표본 적음 주의 · 2명 중 좋다 2명 (뽈레 집계)",
+    "hours": "매일 10:00~21:00",
+    "menu": "순대국 10,000원 · 술국 20,000원 (토렴).",
+    "tel": "024366062",
+    "mapUrl": "https://maps.google.com/?cid=2019605500237407849",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/1BNuAn",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중랑구",
+    "guKey": "jr",
+    "badge": "매일 10~21 · 토렴식",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "망우동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "eunha_jr",
+    "name": "은하식당",
+    "sub": "망우동 · 망우역·상봉 인근 · 서울 중랑구 상봉로 98 1층",
+    "price": 10000,
+    "priceText": "10,000원",
+    "trap": "할머니가 운영하시는 정겨운 노포! 별점 온도차 1.7점이고 아직 뽈레 표본이 1건뿐이에요.",
+    "rating": "구글 4.9 (7)",
+    "verdict": "표본 적음 주의 · 1명 중 좋다 1명 (뽈레 집계)",
+    "hours": "매일 11:00~22:00",
+    "menu": "설렁탕·비빔밥 10,000원 · 갈비탕 13,000원.",
+    "tel": "024358864",
+    "mapUrl": "https://maps.google.com/?cid=17325519752122001040",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/18H4Ri",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중랑구",
+    "guKey": "jr",
+    "badge": "구글 4.9 vs 뽈레 3.2",
+    "badgeKind": "gap",
+    "kind": "설렁탕",
+    "dong": "망우동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "taereung_seol",
+    "name": "태능설렁탕",
+    "sub": "묵동·태릉입구 · 태릉입구역 인근 · 서울 중랑구 공릉로 65 1층",
+    "price": 11000,
+    "priceText": "11,000원",
+    "trap": "22명 전원 호평인 구수한 설렁탕! 다만 ‘신설설농탕급 평범·소면 불어 있음’ 평도 있고, 구글 영업시간이 비어 있어요(피클☆ 후보).",
+    "rating": "구글 4.0 (564)",
+    "verdict": "대부분 만족 · 22명 중 좋다 22명 (뽈레 집계)",
+    "hours": "구글 4.0 (564)",
+    "menu": "설렁탕 11,000원 · 특 13,000원 · 마구리탕 14,000원.",
+    "tel": "029711511",
+    "mapUrl": "https://maps.google.com/?cid=1745198185272745437",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://polle.com/place/4YXvv3",
+        "label": "뽈레 원문 ↗"
+      }
+    ],
+    "gu": "중랑구",
+    "guKey": "jr",
+    "badge": "더글로리 촬영지 · 시간 미등록",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "묵동·태릉입구",
+    "closedDays": [],
+    "cautionDays": []
+  }
+]
