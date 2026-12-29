@@ -172,10 +172,6 @@
       {
         "url": "https://polle.com/place/1ffayx",
         "label": "뽈레 원문 ↗"
-      },
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/%EC%A2%85%EB%A1%9C%EA%B5%AC/",
-        "label": "착한가격업소 ↗"
       }
     ],
     "gu": "종로구",
@@ -1807,10 +1803,6 @@
       {
         "url": "https://broadcast.tvchosun.com/broadcast/program/3/C201900033/bbs/8663/C201900033_7/662572.cstv",
         "label": "허영만 백반기행 ↗"
-      },
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/%EA%B4%91%EC%A7%84%EA%B5%AC/",
-        "label": "백년가게 ↗"
       }
     ],
     "gu": "광진구",
@@ -2554,12 +2546,7 @@
     "tel": "02-2271-5989",
     "mapUrl": "https://place.map.kakao.com/1012369166",
     "mapLabel": "카카오맵",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/종로구/",
-        "label": "착한가격(종로구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "종로구",
     "guKey": "jongno",
     "badge": "착한가격 · 8,000원",
@@ -2583,12 +2570,7 @@
     "tel": "02-733-7314",
     "mapUrl": "https://place.map.kakao.com/16041769",
     "mapLabel": "카카오맵",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/종로구/",
-        "label": "착한가격(종로구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "종로구",
     "guKey": "jongno",
     "badge": "착한가격 · 10,000원",
@@ -2612,12 +2594,7 @@
     "tel": "02-394-2164",
     "mapUrl": "https://place.map.kakao.com/27340288",
     "mapLabel": "카카오맵",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/종로구/",
-        "label": "착한가격(종로구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "종로구",
     "guKey": "jongno",
     "badge": "착한가격 · 토 휴무",
@@ -2644,12 +2621,7 @@
     "tel": "010-4108-0160",
     "mapUrl": "https://place.map.kakao.com/15754965",
     "mapLabel": "카카오맵",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/종로구/",
-        "label": "착한가격(종로구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "종로구",
     "guKey": "jongno",
     "badge": "착한가격 · 7,000원",
@@ -2673,12 +2645,7 @@
     "tel": "02-732-2214",
     "mapUrl": "https://place.map.kakao.com/16445173",
     "mapLabel": "카카오맵",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/종로구/",
-        "label": "착한가격(종로구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "종로구",
     "guKey": "jongno",
     "badge": "착한가격 · 일 휴무",
@@ -2737,12 +2704,7 @@
     "tel": "02-3144-1888",
     "mapUrl": "https://place.map.kakao.com/2131726669",
     "mapLabel": "카카오맵",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/마포구/",
-        "label": "착한가격(마포구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "마포구",
     "guKey": "mapo",
     "badge": "착한가격 · 11,000원",
@@ -2766,12 +2728,7 @@
     "tel": "02-336-9945",
     "mapUrl": "https://place.map.kakao.com/20195980",
     "mapLabel": "카카오맵",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/마포구/",
-        "label": "착한가격(마포구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "마포구",
     "guKey": "mapo",
     "badge": "착한가격 · 8,000원",
@@ -2795,12 +2752,7 @@
     "tel": "02-798-2423",
     "mapUrl": "https://place.map.kakao.com/16586939",
     "mapLabel": "카카오맵",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/용산구/",
-        "label": "착한가격(용산구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "용산구",
     "guKey": "yongsan",
     "badge": "착한가격 · 일 휴무",
@@ -2826,12 +2778,7 @@
     "tel": "02-702-3008",
     "mapUrl": "https://maps.google.com/?cid=10634253740020031455&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/용산구/",
-        "label": "착한가격(용산구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "용산구",
     "guKey": "yongsan",
     "badge": "착한가격 · 8,000원",
@@ -2855,12 +2802,7 @@
     "tel": "02-6369-4023",
     "mapUrl": "https://maps.google.com/?cid=13431125915872195318&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/용산구/",
-        "label": "착한가격(용산구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "용산구",
     "guKey": "yongsan",
     "badge": "착한가격 · 9,000원",
@@ -2884,12 +2826,7 @@
     "tel": "02-2244-0207",
     "mapUrl": "https://maps.google.com/?cid=17446460841210856097&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/성동구/",
-        "label": "착한가격(성동구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "성동구",
     "guKey": "seongdong",
     "badge": "착한가격 · 8,000원",
@@ -2913,12 +2850,7 @@
     "tel": "050-71487-1216",
     "mapUrl": "https://maps.google.com/?cid=6427216786811638457&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/광진구/",
-        "label": "착한가격(광진구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "광진구",
     "guKey": "gwangjin",
     "badge": "착한가격 · 일 휴무",
@@ -2944,12 +2876,7 @@
     "tel": "02-2244-8500",
     "mapUrl": "https://maps.google.com/?cid=13216229386840653005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동대문구/",
-        "label": "착한가격(동대문구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "동대문구",
     "guKey": "ddm",
     "badge": "착한가격 · 9,000원",
@@ -2973,12 +2900,7 @@
     "tel": "",
     "mapUrl": "https://maps.google.com/?cid=10382873829918529166&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동대문구/",
-        "label": "착한가격(동대문구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "동대문구",
     "guKey": "ddm",
     "badge": "착한가격 · 9,000원",
@@ -3002,12 +2924,7 @@
     "tel": "02-968-9168",
     "mapUrl": "https://maps.google.com/?cid=14042393788758996959&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동대문구/",
-        "label": "착한가격(동대문구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "동대문구",
     "guKey": "ddm",
     "badge": "착한가격 · 9,000원",
@@ -3031,12 +2948,7 @@
     "tel": "02-2215-1316",
     "mapUrl": "https://maps.google.com/?cid=3853976512827468845&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동대문구/",
-        "label": "착한가격(동대문구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "동대문구",
     "guKey": "ddm",
     "badge": "착한가격 · 일 휴무",
@@ -3062,12 +2974,7 @@
     "tel": "02-2249-3399",
     "mapUrl": "https://maps.google.com/?cid=12618689264707057029&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동대문구/",
-        "label": "착한가격(동대문구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "동대문구",
     "guKey": "ddm",
     "badge": "착한가격 · 10,000원",
@@ -3091,12 +2998,7 @@
     "tel": "02-2247-1213",
     "mapUrl": "https://maps.google.com/?cid=14830029702804870646&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동대문구/",
-        "label": "착한가격(동대문구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "동대문구",
     "guKey": "ddm",
     "badge": "착한가격 · 9,000원",
@@ -3109,7 +3011,7 @@
   {
     "id": "off_jr_21",
     "name": "뜨끈시원 국밥 엔 밀면",
-    "sub": "콩나물국밥 · 상봉동 · 서울특별시 중랑구 상봉로11길 31 KR 서울특별시 중랑구 면목동 74-18",
+    "sub": "콩나물국밥 · 상봉동 · 서울특별시 중랑구 상봉로11길 31",
     "price": 5500,
     "priceText": "콩나물국밥 5,500원",
     "trap": "공식 지정(착한가격) · 공공데이터 기준 콩나물국밥 5,500원 확인. (구글 지도에선 ‘서울가야밀면’으로 표기 — 현장 간판·가격 사전 확인 권장)",
@@ -3120,12 +3022,7 @@
     "tel": "02-433-4992",
     "mapUrl": "https://maps.google.com/?cid=17935179817158455910&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/중랑구/",
-        "label": "착한가격(중랑구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "중랑구",
     "guKey": "jr",
     "badge": "착한가격 · 5,500원",
@@ -3149,12 +3046,7 @@
     "tel": "02-2138-0908",
     "mapUrl": "https://maps.google.com/?cid=13520574357934262680&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/중랑구/",
-        "label": "착한가격(중랑구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "중랑구",
     "guKey": "jr",
     "badge": "착한가격 · 9,000원",
@@ -3178,12 +3070,7 @@
     "tel": "02-925-9255",
     "mapUrl": "https://maps.google.com/?cid=5837303963902574469&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/성북구/",
-        "label": "공식명단(성북구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "성북구",
     "guKey": "seongbuk",
     "badge": "착한가격 · 8,000원",
@@ -3207,12 +3094,7 @@
     "tel": "",
     "mapUrl": "https://maps.google.com/?cid=8852673280603994994&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/성북구/",
-        "label": "공식명단(성북구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "성북구",
     "guKey": "seongbuk",
     "badge": "착한가격 · 8,000원",
@@ -3236,12 +3118,7 @@
     "tel": "",
     "mapUrl": "https://maps.google.com/?cid=2845841080589844995&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/성북구/",
-        "label": "공식명단(성북구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "성북구",
     "guKey": "seongbuk",
     "badge": "모범음식점 · 성북동",
@@ -3254,7 +3131,7 @@
   {
     "id": "ne4_gangbuk_5",
     "name": "대중집",
-    "sub": "순대국 · 수유동 · 서울특별시 수유재래시장 가-12 13 KR 서울특별시 강북구 도봉로 259",
+    "sub": "순대국 · 수유동 · 서울특별시 수유재래시장 가-12 13",
     "price": 9000,
     "priceText": "순대국 9,000원",
     "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순대국 9,000원(공공데이터 기준).",
@@ -3265,12 +3142,7 @@
     "tel": "02-980-1565",
     "mapUrl": "https://maps.google.com/?cid=13031362569863073793&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강북구/",
-        "label": "공식명단(강북구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강북구",
     "guKey": "gangbuk",
     "badge": "착한가격 · 일 휴무",
@@ -3296,12 +3168,7 @@
     "tel": "02-999-4527",
     "mapUrl": "https://maps.google.com/?cid=14450590304725627139&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강북구/",
-        "label": "공식명단(강북구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강북구",
     "guKey": "gangbuk",
     "badge": "착한가격 · 13,000원",
@@ -3325,12 +3192,7 @@
     "tel": "02-945-3755",
     "mapUrl": "https://maps.google.com/?cid=13296481365367566506&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강북구/",
-        "label": "공식명단(강북구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강북구",
     "guKey": "gangbuk",
     "badge": "모범음식점 · 미아동",
@@ -3354,12 +3216,7 @@
     "tel": "02-987-9879",
     "mapUrl": "https://maps.google.com/?cid=11647319837918998832&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강북구/",
-        "label": "공식명단(강북구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강북구",
     "guKey": "gangbuk",
     "badge": "모범음식점 · 수유동",
@@ -3383,12 +3240,7 @@
     "tel": "02-951-9293",
     "mapUrl": "https://maps.google.com/?cid=2450372075530533343&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/노원구/",
-        "label": "공식명단(노원구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "노원구",
     "guKey": "nowon",
     "badge": "착한가격 · 6,000원",
@@ -3412,12 +3264,7 @@
     "tel": "02-936-2242",
     "mapUrl": "https://maps.google.com/?cid=14714740465538760555&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/노원구/",
-        "label": "공식명단(노원구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "노원구",
     "guKey": "nowon",
     "badge": "착한가격 · 9,000원",
@@ -3441,12 +3288,7 @@
     "tel": "02-931-7141",
     "mapUrl": "https://maps.google.com/?cid=17024066676151917778&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/노원구/",
-        "label": "공식명단(노원구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "노원구",
     "guKey": "nowon",
     "badge": "모범음식점 · 상계동",
@@ -3470,12 +3312,7 @@
     "tel": "02-973-5913",
     "mapUrl": "https://maps.google.com/?cid=16850706930004607350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/노원구/",
-        "label": "공식명단(노원구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "노원구",
     "guKey": "nowon",
     "badge": "모범음식점 · 공릉동",
@@ -3499,12 +3336,7 @@
     "tel": "02-955-9335",
     "mapUrl": "https://maps.google.com/?cid=17535614438270782846&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/도봉구/",
-        "label": "공식명단(도봉구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "도봉구",
     "guKey": "dobong",
     "badge": "착한가격 · 6,000원",
@@ -3528,12 +3360,7 @@
     "tel": "02-998-0202",
     "mapUrl": "https://maps.google.com/?cid=10272295427858811739&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/도봉구/",
-        "label": "공식명단(도봉구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "도봉구",
     "guKey": "dobong",
     "badge": "모범음식점 · 쌍문동",
@@ -3557,12 +3384,7 @@
     "tel": "02-3493-1110",
     "mapUrl": "https://maps.google.com/?cid=1760684812535097940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/도봉구/",
-        "label": "공식명단(도봉구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "도봉구",
     "guKey": "dobong",
     "badge": "모범음식점 · 창동",
@@ -3617,12 +3439,7 @@
     "tel": "02-782-1022",
     "mapUrl": "https://maps.google.com/?cid=9116295296449644640&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/영등포구/",
-        "label": "공식명단(영등포구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "영등포구",
     "guKey": "yeongdeungpo",
     "badge": "착한가격 · 토 휴무",
@@ -3649,12 +3466,7 @@
     "tel": "02-2672-1666",
     "mapUrl": "https://maps.google.com/?cid=4129199366742544697&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/영등포구/",
-        "label": "공식명단(영등포구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "영등포구",
     "guKey": "yeongdeungpo",
     "badge": "착한가격 · 10,000원",
@@ -3678,12 +3490,7 @@
     "tel": "",
     "mapUrl": "https://maps.google.com/?cid=5604810773658600852&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동작구/",
-        "label": "공식명단(동작구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "동작구",
     "guKey": "dongjak",
     "badge": "착한가격 · 9,000원",
@@ -3707,12 +3514,7 @@
     "tel": "050-71330-2570",
     "mapUrl": "https://maps.google.com/?cid=1719416353149163896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동작구/",
-        "label": "공식명단(동작구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "동작구",
     "guKey": "dongjak",
     "badge": "착한가격 · 일 휴무",
@@ -3738,12 +3540,7 @@
     "tel": "",
     "mapUrl": "https://maps.google.com/?cid=11371412461128642928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동작구/",
-        "label": "공식명단(동작구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "동작구",
     "guKey": "dongjak",
     "badge": "착한가격 · 7,000원",
@@ -3767,12 +3564,7 @@
     "tel": "",
     "mapUrl": "https://maps.google.com/?cid=7665100132527764576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동작구/",
-        "label": "공식명단(동작구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "동작구",
     "guKey": "dongjak",
     "badge": "착한가격 · 9,000원",
@@ -3796,12 +3588,7 @@
     "tel": "02-885-2731",
     "mapUrl": "https://maps.google.com/?cid=101997838279090637&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/관악구/",
-        "label": "공식명단(관악구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "관악구",
     "guKey": "gwanak",
     "badge": "착한가격 · 9,000원",
@@ -3825,12 +3612,7 @@
     "tel": "02-887-5284",
     "mapUrl": "https://maps.google.com/?cid=6297969778785998551&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/관악구/",
-        "label": "공식명단(관악구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "관악구",
     "guKey": "gwanak",
     "badge": "착한가격 · 7,000원",
@@ -3854,12 +3636,7 @@
     "tel": "02-861-0453",
     "mapUrl": "https://maps.google.com/?cid=16653702224688182193&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/금천구/",
-        "label": "공식명단(금천구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "금천구",
     "guKey": "geumcheon",
     "badge": "착한가격 · 7,000원",
@@ -3883,12 +3660,7 @@
     "tel": "02-6952-5025",
     "mapUrl": "https://maps.google.com/?cid=13671514340695392733&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/금천구/",
-        "label": "공식명단(금천구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "금천구",
     "guKey": "geumcheon",
     "badge": "착한가격 · 5,000원",
@@ -3912,12 +3684,7 @@
     "tel": "02-859-7418",
     "mapUrl": "https://maps.google.com/?cid=4246813021023809395&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/금천구/",
-        "label": "공식명단(금천구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "금천구",
     "guKey": "geumcheon",
     "badge": "착한가격 · 6,000원",
@@ -3941,12 +3708,7 @@
     "tel": "010-7623-2385",
     "mapUrl": "https://maps.google.com/?cid=11898791935128089952&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강남구/",
-        "label": "공식명단(강남구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강남구",
     "guKey": "gangnam",
     "badge": "착한가격 · 토 휴무",
@@ -3973,12 +3735,7 @@
     "tel": "02-501-6611",
     "mapUrl": "https://maps.google.com/?cid=13473118785694037170&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강남구/",
-        "label": "공식명단(강남구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강남구",
     "guKey": "gangnam",
     "badge": "백년가게 · 일 휴무",
@@ -4004,12 +3761,7 @@
     "tel": "02-555-0451",
     "mapUrl": "https://maps.google.com/?cid=13268374174691245337&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강남구/",
-        "label": "공식명단(강남구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강남구",
     "guKey": "gangnam",
     "badge": "착한가격 · 7,000원",
@@ -4033,12 +3785,7 @@
     "tel": "02-565-1114",
     "mapUrl": "https://maps.google.com/?cid=14007133964852172763&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강남구/",
-        "label": "공식명단(강남구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강남구",
     "guKey": "gangnam",
     "badge": "착한가격 · 일 휴무",
@@ -4064,12 +3811,7 @@
     "tel": "02-2183-3078",
     "mapUrl": "https://maps.google.com/?cid=1740244648471910589&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강남구/",
-        "label": "공식명단(강남구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강남구",
     "guKey": "gangnam",
     "badge": "착한가격 · 7,000원",
@@ -4093,12 +3835,7 @@
     "tel": "",
     "mapUrl": "https://maps.google.com/?cid=6862059048035350459&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강남구/",
-        "label": "공식명단(강남구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강남구",
     "guKey": "gangnam",
     "badge": "착한가격 · 9,000원",
@@ -4122,12 +3859,7 @@
     "tel": "",
     "mapUrl": "https://maps.google.com/?cid=18384334181315046004&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강남구/",
-        "label": "공식명단(강남구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강남구",
     "guKey": "gangnam",
     "badge": "착한가격 · 10,000원",
@@ -4151,12 +3883,7 @@
     "tel": "050-71306-6358",
     "mapUrl": "https://maps.google.com/?cid=16549803982440675754&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강남구/",
-        "label": "공식명단(강남구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강남구",
     "guKey": "gangnam",
     "badge": "착한가격 · 토 휴무",
@@ -4183,12 +3910,7 @@
     "tel": "02-546-3120",
     "mapUrl": "https://maps.google.com/?cid=14162055431220595854&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강남구/",
-        "label": "공식명단(강남구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강남구",
     "guKey": "gangnam",
     "badge": "착한가격 · 10,000원",
@@ -4212,12 +3934,7 @@
     "tel": "02-585-9095",
     "mapUrl": "https://maps.google.com/?cid=15256087294137590151&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/서초구/",
-        "label": "공식명단(서초구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "서초구",
     "guKey": "seocho",
     "badge": "착한가격 · 9,000원",
@@ -4241,12 +3958,7 @@
     "tel": "02-402-3371",
     "mapUrl": "https://maps.google.com/?cid=11235022298954389147&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/송파구/",
-        "label": "공식명단(송파구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "송파구",
     "guKey": "songpa",
     "badge": "착한가격 · 9,000원",
@@ -4270,12 +3982,7 @@
     "tel": "02-414-1485",
     "mapUrl": "https://maps.google.com/?cid=3411743907991120527&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/송파구/",
-        "label": "공식명단(송파구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "송파구",
     "guKey": "songpa",
     "badge": "착한가격 · 10,000원",
@@ -4299,12 +4006,7 @@
     "tel": "02-422-2904",
     "mapUrl": "https://maps.google.com/?cid=8673701131428178353&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/송파구/",
-        "label": "공식명단(송파구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "송파구",
     "guKey": "songpa",
     "badge": "착한가격 · 9,000원",
@@ -4328,12 +4030,7 @@
     "tel": "02-422-6648",
     "mapUrl": "https://maps.google.com/?cid=512061002583473046&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/송파구/",
-        "label": "공식명단(송파구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "송파구",
     "guKey": "songpa",
     "badge": "백년가게 · 일 휴무",
@@ -4359,12 +4056,7 @@
     "tel": "02-415-1472",
     "mapUrl": "https://maps.google.com/?cid=18329142359294508133&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/송파구/",
-        "label": "공식명단(송파구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "송파구",
     "guKey": "songpa",
     "badge": "착한가격 · 6,000원",
@@ -4388,12 +4080,7 @@
     "tel": "02-400-2131",
     "mapUrl": "https://maps.google.com/?cid=7600550659287019830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/송파구/",
-        "label": "공식명단(송파구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "송파구",
     "guKey": "songpa",
     "badge": "백년가게",
@@ -4417,12 +4104,7 @@
     "tel": "02-474-2884",
     "mapUrl": "https://maps.google.com/?cid=11804275601168173606&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강동구/",
-        "label": "공식명단(강동구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강동구",
     "guKey": "gangdong",
     "badge": "착한가격 · 3,000원",
@@ -4446,12 +4128,7 @@
     "tel": "",
     "mapUrl": "https://maps.google.com/?cid=16533372391940002297&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/은평구/",
-        "label": "공식명단(은평구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "은평구",
     "guKey": "eunpyeong",
     "badge": "착한가격 · 토 휴무",
@@ -4478,12 +4155,7 @@
     "tel": "02-387-4484",
     "mapUrl": "https://maps.google.com/?cid=10825504498779838038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/은평구/",
-        "label": "공식명단(은평구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "은평구",
     "guKey": "eunpyeong",
     "badge": "착한가격 · 8,000원",
@@ -4507,12 +4179,7 @@
     "tel": "02-355-8752",
     "mapUrl": "https://maps.google.com/?cid=14015863492838261425&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/은평구/",
-        "label": "공식명단(은평구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "은평구",
     "guKey": "eunpyeong",
     "badge": "백년가게",
@@ -4536,12 +4203,7 @@
     "tel": "02-537-9944",
     "mapUrl": "https://maps.google.com/?cid=643457645535406213&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/은평구/",
-        "label": "공식명단(은평구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "은평구",
     "guKey": "eunpyeong",
     "badge": "착한가격 · 9,000원",
@@ -4565,12 +4227,7 @@
     "tel": "02-918-6700",
     "mapUrl": "https://maps.google.com/?cid=4222238123350739307&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/은평구/",
-        "label": "공식명단(은평구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "은평구",
     "guKey": "eunpyeong",
     "badge": "착한가격 · 8,000원",
@@ -4594,12 +4251,7 @@
     "tel": "",
     "mapUrl": "https://maps.google.com/?cid=12444546228164688646&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/은평구/",
-        "label": "공식명단(은평구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "은평구",
     "guKey": "eunpyeong",
     "badge": "착한가격 · 10,000원",
@@ -4623,12 +4275,7 @@
     "tel": "02-392-8998",
     "mapUrl": "https://maps.google.com/?cid=1336776837350223914&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/서대문구/",
-        "label": "공식명단(서대문구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "서대문구",
     "guKey": "seodaemun",
     "badge": "착한가격 · 화 휴무",
@@ -4654,12 +4301,7 @@
     "tel": "02-363-3959",
     "mapUrl": "https://maps.google.com/?cid=16945950394142375969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/서대문구/",
-        "label": "공식명단(서대문구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "서대문구",
     "guKey": "seodaemun",
     "badge": "착한가격 · 9,000원",
@@ -4683,12 +4325,7 @@
     "tel": "02-363-6625",
     "mapUrl": "https://maps.google.com/?cid=964991036184191854&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/서대문구/",
-        "label": "공식명단(서대문구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "서대문구",
     "guKey": "seodaemun",
     "badge": "백년가게 · 일 휴무",
@@ -4714,12 +4351,7 @@
     "tel": "050-71358-0485",
     "mapUrl": "https://maps.google.com/?cid=13376018044639688038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강서구/",
-        "label": "공식명단(강서구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강서구",
     "guKey": "gangseo",
     "badge": "착한가격 · 8,000원",
@@ -4743,12 +4375,7 @@
     "tel": "02-6989-9669",
     "mapUrl": "https://maps.google.com/?cid=4304101424380589812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강서구/",
-        "label": "공식명단(강서구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "강서구",
     "guKey": "gangseo",
     "badge": "착한가격 · 7,000원",
@@ -4772,12 +4399,7 @@
     "tel": "",
     "mapUrl": "https://maps.google.com/?cid=5737992793169077184&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/양천구/",
-        "label": "공식명단(양천구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "양천구",
     "guKey": "yangcheon",
     "badge": "착한가격 · 9,000원",
@@ -4801,12 +4423,7 @@
     "tel": "",
     "mapUrl": "https://maps.google.com/?cid=17683535786334242233&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/양천구/",
-        "label": "공식명단(양천구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "양천구",
     "guKey": "yangcheon",
     "badge": "착한가격 · 10,000원",
@@ -4830,12 +4447,7 @@
     "tel": "",
     "mapUrl": "https://maps.google.com/?cid=10229825549143094636&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/구로구/",
-        "label": "공식명단(구로구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "구로구",
     "guKey": "guro",
     "badge": "착한가격 · 9,000원",
@@ -4859,12 +4471,7 @@
     "tel": "",
     "mapUrl": "https://maps.google.com/?cid=10564311670618636283&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/구로구/",
-        "label": "공식명단(구로구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "구로구",
     "guKey": "guro",
     "badge": "착한가격 · 10,000원",
@@ -4888,12 +4495,7 @@
     "tel": "02-866-2027",
     "mapUrl": "https://maps.google.com/?cid=7820936066782308258&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "mapLabel": "구글지도",
-    "sources": [
-      {
-        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/구로구/",
-        "label": "공식명단(구로구) ↗"
-      }
-    ],
+    "sources": [],
     "gu": "구로구",
     "guKey": "guro",
     "badge": "착한가격 · 9,000원",
