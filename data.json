@@ -34,7 +34,8 @@
     "enRating": "Google 4.0/5 (231 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Gukbap in Jongno — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "donmatkkul",
@@ -69,7 +70,8 @@
     "enRating": "Google 4.8/5 (133 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Soup in Jongno — around ₩8,000. Closed: Mon. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "hapcheon",
@@ -104,7 +106,8 @@
     "enRating": "Google 4.3/5 (173 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Soup in Jongno — around ₩8,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "kyungsung",
@@ -135,7 +138,8 @@
     "enRating": "Google 3.9/5 (27 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Gukbap in Jongno — around ₩9,500. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "poongnyeon",
@@ -172,7 +176,8 @@
     "enRating": "Google 4.2/5 (369 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Jongno — around ₩10,000. Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "hyehwa",
@@ -205,7 +210,8 @@
     "enRating": "Google rating not listed",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Head Soup in Jongno — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "yukgyeol",
@@ -244,7 +250,8 @@
     "enRating": "Google 4.9/5 (97 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Soup in Jongno — around ₩11,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "yukjeon",
@@ -272,7 +279,8 @@
     "enRating": "Google 4.6/5 (28 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Gukbap in Jongno — around ₩11,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "geumchon",
@@ -305,7 +313,8 @@
     "enRating": "Google 4.9/5 (294 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Gukbap in Jongno — around ₩12,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "umyongbaek",
@@ -342,7 +351,8 @@
     "enRating": "Google 4.3/5 (641 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Soup in Jongno — around ₩14,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "jeonjuok",
@@ -375,7 +385,8 @@
     "enRating": "Google 4.2/5 (5 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Bean Sprout Soup in Jung — around ₩5,500. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "jinjujip",
@@ -412,7 +423,8 @@
     "enRating": "Google 4.0/5 (692 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Bone Soup in Jung — around ₩10,000 (Centennial Store (gov), Featured on Baekban Journey TV). Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Featured on Baekban Journey TV · Verified open"
+    "enStatus": "Centennial Store (gov) · Featured on Baekban Journey TV · Verified open",
+    "city": "서울"
   },
   {
     "id": "aeseong",
@@ -454,7 +466,8 @@
     "enRating": "Google 4.4/5 (1,467 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Bone Soup in Jung — around ₩10,000. Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "mugyodong",
@@ -492,7 +505,8 @@
     "enRating": "Google 4.5/5 (4,034 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Dried Pollock Soup in Jung — around ₩11,000 (Seoul Future Heritage). Closed: Mon. Verified open on Google Maps.",
-    "enStatus": "Seoul Future Heritage · Verified open"
+    "enStatus": "Seoul Future Heritage · Verified open",
+    "city": "서울"
   },
   {
     "id": "geumseong",
@@ -525,7 +539,8 @@
     "enRating": "Google 4.4/5 (915 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Bone Soup in Jung — around ₩12,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "eunho",
@@ -561,7 +576,8 @@
     "enRating": "Google 3.8/5 (446 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Bone Soup in Jung — around ₩12,000 (Seoul Future Heritage). Verified open on Google Maps.",
-    "enStatus": "Seoul Future Heritage · Verified open"
+    "enStatus": "Seoul Future Heritage · Verified open",
+    "city": "서울"
   },
   {
     "id": "yaksu",
@@ -596,7 +612,8 @@
     "enRating": "Google 4.1/5 (1,131 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Jung — around ₩12,000. Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "miseongok",
@@ -629,7 +646,8 @@
     "enRating": "Google 4.4/5 (1,573 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Jung — around ₩13,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "munhwaok",
@@ -662,7 +680,8 @@
     "enRating": "Google 4.0/5 (600 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Jung — around ₩15,000 (Seoul Future Heritage). Verified open on Google Maps.",
-    "enStatus": "Seoul Future Heritage · Verified open"
+    "enStatus": "Seoul Future Heritage · Verified open",
+    "city": "서울"
   },
   {
     "id": "hadongkwan",
@@ -708,7 +727,8 @@
     "enRating": "Google 3.6/5 (2,200 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Bone Soup in Jung — around ₩19,000 (Michelin Guide). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Michelin Guide · Verified open"
+    "enStatus": "Michelin Guide · Verified open",
+    "city": "서울"
   },
   {
     "id": "donsoobaek",
@@ -743,7 +763,8 @@
     "enRating": "Google 4.2/5 (1,736 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Pork Soup in Mapo — around ₩9,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "hwanggeumok",
@@ -776,7 +797,8 @@
     "enRating": "Google 4.2/5 (131 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Mapo — around ₩9,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "sundaefirst",
@@ -809,7 +831,8 @@
     "enRating": "Google 4.1/5 (685 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Blood Sausage Soup in Mapo — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "honam",
@@ -844,7 +867,8 @@
     "enRating": "Google 4.3/5 (298 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Mapo — around ₩10,000. Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "seossine",
@@ -877,7 +901,8 @@
     "enRating": "Google 4.2/5 (59 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Blood Soup in Mapo — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "oiso",
@@ -912,7 +937,8 @@
     "enRating": "Google 4.7/5 (73 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Soup in Mapo — around ₩10,000. Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "hapjeong",
@@ -947,7 +973,8 @@
     "enRating": "Google 4.1/5 (348 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Mapo — around ₩11,000. Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "sinchon",
@@ -983,7 +1010,8 @@
     "enRating": "Google 4.4/5 (279 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Ox Bone Soup in Mapo — around ₩14,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "yangji",
@@ -1020,7 +1048,8 @@
     "enRating": "Google 4.1/5 (1,987 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Mapo — around ₩14,000 (Michelin Guide). Verified open on Google Maps.",
-    "enStatus": "Michelin Guide · Verified open"
+    "enStatus": "Michelin Guide · Verified open",
+    "city": "서울"
   },
   {
     "id": "okdongsik",
@@ -1063,7 +1092,8 @@
     "enRating": "Google 4.3/5 (1,351 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Gomtang in Mapo — around ₩14,000 (Michelin Guide). Verified open on Google Maps.",
-    "enStatus": "Michelin Guide · Verified open"
+    "enStatus": "Michelin Guide · Verified open",
+    "city": "서울"
   },
   {
     "id": "hannam_bugeo",
@@ -1098,7 +1128,8 @@
     "enRating": "Google 4.1/5",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Dried Pollock Soup in Yongsan — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "ijo_sundae",
@@ -1133,7 +1164,8 @@
     "enRating": "Google 4.2/5",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Yongsan — around ₩10,000. Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "nammae",
@@ -1170,7 +1202,8 @@
     "enRating": "Google 4.8/5",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Gukbap in Yongsan — around ₩10,000. Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "baekrang",
@@ -1203,7 +1236,8 @@
     "enRating": "Google 4.9/5",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Bone Soup in Yongsan — around ₩11,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "thejinguk_ys",
@@ -1236,7 +1270,8 @@
     "enRating": "Google 1.7/5",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Gukbap in Yongsan — around ₩11,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "changseongok",
@@ -1273,7 +1308,8 @@
     "enRating": "Google 4.1/5",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hangover Soup in Yongsan — around ₩11,000 (Centennial Store (gov), Featured on Baekban Journey TV). Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Featured on Baekban Journey TV · Verified open"
+    "enStatus": "Centennial Store (gov) · Featured on Baekban Journey TV · Verified open",
+    "city": "서울"
   },
   {
     "id": "malbang_ys",
@@ -1306,7 +1342,8 @@
     "enRating": "Google 4.5/5",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Gukbap in Yongsan — around ₩12,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "iyeo_ys",
@@ -1339,7 +1376,8 @@
     "enRating": "Google 4.2/5",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Beef Bone Soup in Yongsan — around ₩13,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "baekon_ys",
@@ -1372,7 +1410,8 @@
     "enRating": "Google 4.5/5",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Blood Sausage Soup in Yongsan — around ₩13,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "pujuok_ys",
@@ -1405,7 +1444,8 @@
     "enRating": "Google 4.2/5",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Yongsan — around ₩14,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "jaesudon",
@@ -1438,7 +1478,8 @@
     "enRating": "Google 4.5/5 (67 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Spine Soup in Seongdong — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "yutae",
@@ -1471,7 +1512,8 @@
     "enRating": "Google 4.7/5 (13 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Soup in Seongdong — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "eunjwa",
@@ -1504,7 +1546,8 @@
     "enRating": "Google 4.5/5 (19 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Spine Soup in Seongdong — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "yetgol",
@@ -1540,7 +1583,8 @@
     "enRating": "Google 4.7/5 (10 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Spine Soup in Seongdong — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "dammion",
@@ -1573,7 +1617,8 @@
     "enRating": "Google 3.7/5 (159 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Blood Sausage Soup in Seongdong — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "seongsuchal",
@@ -1610,7 +1655,8 @@
     "enRating": "Google 4.3/5 (54 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Seongdong — around ₩11,000. Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "yukjeon_ss",
@@ -1643,7 +1689,8 @@
     "enRating": "Google 4.4/5 (71 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Gukbap in Seongdong — around ₩11,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "gyewol",
@@ -1680,7 +1727,8 @@
     "enRating": "Google 4.0/5 (101 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Chicken Soup in Seongdong — around ₩11,000 (Michelin Guide). Verified open on Google Maps.",
-    "enStatus": "Michelin Guide · Verified open"
+    "enStatus": "Michelin Guide · Verified open",
+    "city": "서울"
   },
   {
     "id": "mapo_seol_ss",
@@ -1713,7 +1761,8 @@
     "enRating": "Google 4.5/5 (49 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Ox Bone Soup in Seongdong — around ₩12,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "hau",
@@ -1746,7 +1795,8 @@
     "enRating": "Google 4.9/5 (303 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Gomtang in Seongdong — around ₩13,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "achasan",
@@ -1779,7 +1829,8 @@
     "enRating": "Google 4.1/5 (66 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Gwangjin — around ₩9,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "goheung",
@@ -1814,7 +1865,8 @@
     "enRating": "Google 4.3/5 (941 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Soup in Gwangjin — around ₩10,000. Closed: Mon. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "matjoeun",
@@ -1849,7 +1901,8 @@
     "enRating": "Google 4.2/5 (149 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Gwangjin — around ₩10,000. Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "joseobang",
@@ -1886,7 +1939,8 @@
     "enRating": "Google 4.4/5 (136 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Gwangjin — around ₩10,000. Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "johyeonwoo",
@@ -1919,7 +1973,8 @@
     "enRating": "Google 4.6/5 (48 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Soup in Gwangjin — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "dimideun",
@@ -1954,7 +2009,8 @@
     "enRating": "Google 5.0/5 (103 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Bone Soup in Gwangjin — around ₩10,000. Closed: Mon. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "hanchon_kd",
@@ -1987,7 +2043,8 @@
     "enRating": "Google 3.8/5 (56 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Gwangjin — around ₩11,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "minjeong",
@@ -2026,7 +2083,8 @@
     "enRating": "Google 4.5/5 (277 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Gwangjin — around ₩12,000 (Featured on Baekban Journey TV). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Featured on Baekban Journey TV · Verified open"
+    "enStatus": "Featured on Baekban Journey TV · Verified open",
+    "city": "서울"
   },
   {
     "id": "myeonggaok",
@@ -2059,7 +2117,8 @@
     "enRating": "Google 3.8/5 (201 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Gwangjin — around ₩12,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "yangyang_guui",
@@ -2092,7 +2151,8 @@
     "enRating": "Google 4.5/5 (52 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hangover Soup in Gwangjin — around ₩12,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "yetnal_ddm",
@@ -2125,7 +2185,8 @@
     "enRating": "Google 4.3/5 (3 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Blood Sausage Soup in Dongdaemun — around ₩8,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "seonil",
@@ -2158,7 +2219,8 @@
     "enRating": "Google 4.2/5 (476 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Blood Soup in Dongdaemun — around ₩8,500. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "jinhan_ddm",
@@ -2193,7 +2255,8 @@
     "enRating": "Google 4.1/5 (175 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Dongdaemun — around ₩9,000. Closed: Mon. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "toseongok",
@@ -2230,7 +2293,8 @@
     "enRating": "Google 4.1/5 (158 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Gukbap in Dongdaemun — around ₩9,000 (Featured on Baekban Journey TV). Verified open on Google Maps.",
-    "enStatus": "Featured on Baekban Journey TV · Verified open"
+    "enStatus": "Featured on Baekban Journey TV · Verified open",
+    "city": "서울"
   },
   {
     "id": "hogam",
@@ -2263,7 +2327,8 @@
     "enRating": "Google 4.4/5 (34 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Ox Blood Soup in Dongdaemun — around ₩9,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "yangpyeong_ddm",
@@ -2298,7 +2363,8 @@
     "enRating": "Google 4.2/5 (31 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Dongdaemun — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "sundaesilrok_cr",
@@ -2331,7 +2397,8 @@
     "enRating": "Google 4.6/5 (69 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Blood Sausage Soup in Dongdaemun — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "jeongchan_ddm",
@@ -2364,7 +2431,8 @@
     "enRating": "Google 4.3/5 (4 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Dongdaemun — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "wagari",
@@ -2399,7 +2467,8 @@
     "enRating": "Google 4.2/5 (370 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Dongdaemun — around ₩11,000. Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "okcheonok",
@@ -2434,7 +2503,8 @@
     "enRating": "Google 4.0/5 (255 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Dongdaemun — around ₩11,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "gagopa",
@@ -2467,7 +2537,8 @@
     "enRating": "Google 4.4/5 (107 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Jungnang — around ₩8,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "myeongga_jr",
@@ -2502,7 +2573,8 @@
     "enRating": "Google 4.3/5 (35 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Jungnang — around ₩8,000. Closed: Sat. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "honggane",
@@ -2535,7 +2607,8 @@
     "enRating": "Google 5.0/5 (6 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Head Soup in Jungnang — around ₩9,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "meokgeori_jr",
@@ -2568,7 +2641,8 @@
     "enRating": "Google 4.1/5 (348 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Blood Sausage Soup in Jungnang — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "yongma",
@@ -2603,7 +2677,8 @@
     "enRating": "Google 4.3/5 (909 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hangover Soup in Jungnang — around ₩10,000. Closed: Mon. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "daega_jr",
@@ -2636,7 +2711,8 @@
     "enRating": "Google 4.1/5 (40 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Jungnang — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "buttumaek",
@@ -2669,7 +2745,8 @@
     "enRating": "Google 4.3/5 (101 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Jungnang — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "somunnan_jr",
@@ -2702,7 +2779,8 @@
     "enRating": "Google 4.3/5 (131 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Jungnang — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "eunha_jr",
@@ -2735,7 +2813,8 @@
     "enRating": "Google 4.9/5 (7 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Jungnang — around ₩10,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "taereung_seol",
@@ -2768,7 +2847,8 @@
     "enRating": "Google 4.0/5 (564 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Ox Bone Soup in Jungnang — around ₩11,000. Verified open on Google Maps.",
-    "enStatus": "Verified open on Google Maps"
+    "enStatus": "Verified open on Google Maps",
+    "city": "서울"
   },
   {
     "id": "off_jongno_0",
@@ -2805,7 +2885,8 @@
     "enRating": "Google 4/5 (2677 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Jongno — around ₩15,000 (Michelin Guide, Centennial Store (gov)). Verified open on Google Maps.",
-    "enStatus": "Michelin Guide · Centennial Store (gov) · Verified open"
+    "enStatus": "Michelin Guide · Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_jongno_1",
@@ -2838,7 +2919,8 @@
     "enRating": "Google 3.9/5 (3804 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hangover Soup in Jongno — around ₩12,000 (Seoul Future Heritage). Verified open on Google Maps.",
-    "enStatus": "Seoul Future Heritage · Verified open"
+    "enStatus": "Seoul Future Heritage · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_jongno_2",
@@ -2866,7 +2948,8 @@
     "enRating": "Google 4.3/5 (8 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hangover Soup in Jongno — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_jongno_3",
@@ -2894,7 +2977,8 @@
     "enRating": "Google 4.1/5 (50 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Spine Soup in Jongno — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_jongno_4",
@@ -2925,7 +3009,8 @@
     "enRating": "Google rating not listed",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Spine Soup in Jongno — around ₩9,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_jongno_5",
@@ -2953,7 +3038,8 @@
     "enRating": "Google 4.6/5 (13 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Bean Sprout Soup in Jongno — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_jongno_6",
@@ -2983,7 +3069,8 @@
     "enRating": "Google 3.8/5 (113 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Spine Soup in Jongno — around ₩10,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_junggu_7",
@@ -3020,7 +3107,8 @@
     "enRating": "Google 5/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hangover Soup in Jung — around ₩9,000 (Centennial Store (gov)). Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_mapo_8",
@@ -3048,7 +3136,8 @@
     "enRating": "Google 4.4/5 (118 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Bone Soup in Mapo — around ₩11,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_mapo_9",
@@ -3076,7 +3165,8 @@
     "enRating": "Google 4.9/5 (15 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Chicken Soup in Mapo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_yongsan_10",
@@ -3106,7 +3196,8 @@
     "enRating": "Google 4.3/5 (53 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Bone Soup in Yongsan — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_yongsan_11",
@@ -3134,7 +3225,8 @@
     "enRating": "Google 4.5/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Yongsan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_yongsan_12",
@@ -3162,7 +3254,8 @@
     "enRating": "Google 4.9/5 (8 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Bean Sprout Soup in Yongsan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_seongdong_13",
@@ -3190,7 +3283,8 @@
     "enRating": "Google 4.2/5 (109 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Seongdong — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_gwangjin_14",
@@ -3220,7 +3314,8 @@
     "enRating": "Google 4.8/5 (14 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Gomtang in Gwangjin — around ₩8,500 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_ddm_15",
@@ -3248,7 +3343,8 @@
     "enRating": "Google 4/5 (2 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Pork Spine Soup in Dongdaemun — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_ddm_16",
@@ -3276,7 +3372,8 @@
     "enRating": "Google 4/5 (34 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Blood Sausage Soup in Dongdaemun — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_ddm_17",
@@ -3304,7 +3401,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Dongdaemun — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_ddm_18",
@@ -3334,7 +3432,8 @@
     "enRating": "Google 4.7/5 (20 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Chicken Soup in Dongdaemun — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_ddm_19",
@@ -3362,7 +3461,8 @@
     "enRating": "Google 4.5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Beef Head Soup in Dongdaemun — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_ddm_20",
@@ -3390,7 +3490,8 @@
     "enRating": "Google 3.5/5 (135 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Blood Sausage Soup in Dongdaemun — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_jr_21",
@@ -3418,7 +3519,8 @@
     "enRating": "Google 4.3/5 (7 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Bean Sprout Soup in Jungnang — around ₩5,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "off_jr_22",
@@ -3446,7 +3548,8 @@
     "enRating": "Google 4/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Jungnang — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "ne4_seongbuk_0",
@@ -3474,7 +3577,8 @@
     "enRating": "Google 4.5/5 (117 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Spine Soup in Seongbuk — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "ne4_seongbuk_1",
@@ -3502,7 +3606,8 @@
     "enRating": "Google 3.9/5 (15 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Spicy Beef Soup in Seongbuk — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "ne4_seongbuk_2",
@@ -3530,7 +3635,8 @@
     "enRating": "Google 3.7/5 (182 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Seongbuk — around ₩11,000 (Model Restaurant (gov)). Verified open on Google Maps.",
-    "enStatus": "Model Restaurant (gov) · Verified open"
+    "enStatus": "Model Restaurant (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "ne4_gangbuk_5",
@@ -3560,7 +3666,8 @@
     "enRating": "Google 4.2/5 (57 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Gangbuk — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "ne4_gangbuk_6",
@@ -3588,7 +3695,8 @@
     "enRating": "Google 4.1/5 (18 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Bone Soup in Gangbuk — around ₩13,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "ne4_gangbuk_7",
@@ -3616,7 +3724,8 @@
     "enRating": "Google 4.1/5 (84 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Ox Bone Soup in Gangbuk — around ₩11,000 (Model Restaurant (gov)). Verified open on Google Maps.",
-    "enStatus": "Model Restaurant (gov) · Verified open"
+    "enStatus": "Model Restaurant (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "ne4_gangbuk_8",
@@ -3644,7 +3753,8 @@
     "enRating": "Google 3.8/5 (140 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Gangbuk — around ₩11,000 (Model Restaurant (gov)). Verified open on Google Maps.",
-    "enStatus": "Model Restaurant (gov) · Verified open"
+    "enStatus": "Model Restaurant (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "ne4_nowon_9",
@@ -3672,7 +3782,8 @@
     "enRating": "Google 3.4/5 (12 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Chicken Soup in Nowon — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "ne4_nowon_10",
@@ -3700,7 +3811,8 @@
     "enRating": "Google rating not listed",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Spicy Beef Soup in Nowon — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "ne4_nowon_11",
@@ -3728,7 +3840,8 @@
     "enRating": "Google 2.7/5 (3 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Blood Sausage Soup in Nowon — around ₩10,000 (Model Restaurant (gov)). Verified open on Google Maps.",
-    "enStatus": "Model Restaurant (gov) · Verified open"
+    "enStatus": "Model Restaurant (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "ne4_nowon_12",
@@ -3756,7 +3869,8 @@
     "enRating": "Google 4.1/5 (91 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Spine Soup in Nowon — around ₩10,000 (Model Restaurant (gov)). Verified open on Google Maps.",
-    "enStatus": "Model Restaurant (gov) · Verified open"
+    "enStatus": "Model Restaurant (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "ne4_dobong_13",
@@ -3784,7 +3898,8 @@
     "enRating": "Google 4.1/5 (32 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Bean Sprout Soup in Dobong — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "ne4_dobong_15",
@@ -3812,7 +3927,8 @@
     "enRating": "Google 3.8/5 (703 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Dobong — around ₩11,000 (Model Restaurant (gov)). Verified open on Google Maps.",
-    "enStatus": "Model Restaurant (gov) · Verified open"
+    "enStatus": "Model Restaurant (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "ne4_dobong_16",
@@ -3840,7 +3956,8 @@
     "enRating": "Google 4.3/5 (114 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Dobong — around ₩10,000 (Model Restaurant (gov)). Verified open on Google Maps.",
-    "enStatus": "Model Restaurant (gov) · Verified open"
+    "enStatus": "Model Restaurant (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "sw4_yeongdeungpo_0",
@@ -3875,7 +3992,8 @@
     "enRating": "Google 4.3/5 (1066 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Yeongdeungpo — around ₩8,000 (Centennial Store (gov)). Closed: Tue. Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "sw4_yeongdeungpo_2",
@@ -3906,7 +4024,8 @@
     "enRating": "Google 4.8/5 (5 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Chicken Soup in Yeongdeungpo — around ₩9,500 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "sw4_yeongdeungpo_3",
@@ -3934,7 +4053,8 @@
     "enRating": "Google 3.9/5 (190 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Yeongdeungpo — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "sw4_dongjak_5",
@@ -3962,7 +4082,8 @@
     "enRating": "Google 4.2/5 (19 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Dongjak — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "sw4_dongjak_6",
@@ -3992,7 +4113,8 @@
     "enRating": "Google 4.7/5 (3 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Gukbap in Dongjak — around ₩7,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "sw4_dongjak_8",
@@ -4020,7 +4142,8 @@
     "enRating": "Google 3.7/5 (3 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Bean Sprout Soup in Dongjak — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "sw4_dongjak_9",
@@ -4048,7 +4171,8 @@
     "enRating": "Google 4.5/5 (33 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hangover Soup in Dongjak — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "sw4_gwanak_11",
@@ -4076,7 +4200,8 @@
     "enRating": "Google 4.8/5 (9 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Blood Sausage Soup in Gwanak — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "sw4_gwanak_13",
@@ -4104,7 +4229,8 @@
     "enRating": "Google 4/5 (264 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Tripe Soup in Gwanak — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "sw4_geumcheon_16",
@@ -4132,7 +4258,8 @@
     "enRating": "Google 4.4/5 (8 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Spicy Beef Soup in Geumcheon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "sw4_geumcheon_17",
@@ -4160,7 +4287,8 @@
     "enRating": "Google 4.9/5 (42 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Bean Sprout Soup in Geumcheon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "sw4_geumcheon_18",
@@ -4188,7 +4316,8 @@
     "enRating": "Google 4.1/5 (13 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Geumcheon — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_gangnam_0",
@@ -4219,7 +4348,8 @@
     "enRating": "Google 4.8/5 (21 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Tendon Soup in Gangnam — around ₩10,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_gangnam_1",
@@ -4249,7 +4379,8 @@
     "enRating": "Google 3.8/5 (112 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Bone Soup in Gangnam — around ₩11,000 (Centennial Store (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_gangnam_3",
@@ -4277,7 +4408,8 @@
     "enRating": "Google 3.5/5 (6 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Gukbap in Gangnam — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_gangnam_4",
@@ -4307,7 +4439,8 @@
     "enRating": "Google 4.3/5 (58 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Chicken Soup in Gangnam — around ₩9,500 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_gangnam_6",
@@ -4335,7 +4468,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Gukbap in Gangnam — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_gangnam_7",
@@ -4363,7 +4497,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Spicy Beef Soup in Gangnam — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_gangnam_8",
@@ -4391,7 +4526,8 @@
     "enRating": "Google 4.7/5 (3 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Chicken Soup in Gangnam — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_gangnam_9",
@@ -4422,7 +4558,8 @@
     "enRating": "Google 4.3/5 (3 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Chicken Soup in Gangnam — around ₩9,500 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_gangnam_10",
@@ -4450,7 +4587,8 @@
     "enRating": "Google 4.4/5 (22 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Chicken Soup in Gangnam — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_seocho_12",
@@ -4478,7 +4616,8 @@
     "enRating": "Google 3.9/5 (109 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Blood Soup in Seocho — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_songpa_14",
@@ -4506,7 +4645,8 @@
     "enRating": "Google 4.9/5 (7 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Pork Spine Soup in Songpa — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_songpa_15",
@@ -4534,7 +4674,8 @@
     "enRating": "Google 3.9/5 (61 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Pork Spine Soup in Songpa — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_songpa_16",
@@ -4562,7 +4703,8 @@
     "enRating": "Google 3.5/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Songpa — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_songpa_17",
@@ -4592,7 +4734,8 @@
     "enRating": "Google 4.4/5 (46 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Spine Soup in Songpa — around ₩10,000 (Centennial Store (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_songpa_18",
@@ -4620,7 +4763,8 @@
     "enRating": "Google 4.1/5 (516 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Songpa — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_songpa_19",
@@ -4648,7 +4792,8 @@
     "enRating": "Google 4.2/5 (407 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Songpa — around ₩12,000 (Centennial Store (gov)). Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_gangdong_20",
@@ -4676,7 +4821,8 @@
     "enRating": "Google 4/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Morning Gukbap in Gangdong — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_eunpyeong_21",
@@ -4707,7 +4853,8 @@
     "enRating": "Google 4.4/5 (503 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Spicy Beef Soup in Eunpyeong — around ₩6,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_eunpyeong_22",
@@ -4735,7 +4882,8 @@
     "enRating": "Google 4.4/5 (180 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Eunpyeong — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_eunpyeong_23",
@@ -4763,7 +4911,8 @@
     "enRating": "Google 4/5 (11 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Eunpyeong — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_eunpyeong_24",
@@ -4791,7 +4940,8 @@
     "enRating": "Google 4.3/5 (138 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Head Soup in Eunpyeong — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_eunpyeong_25",
@@ -4819,7 +4969,8 @@
     "enRating": "Google 4.1/5 (98 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Eunpyeong — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_eunpyeong_26",
@@ -4847,7 +4998,8 @@
     "enRating": "Google 4.5/5 (4 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Tripe Soup in Eunpyeong — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_seodaemun_27",
@@ -4877,7 +5029,8 @@
     "enRating": "Google 4.2/5 (40 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Blood Soup in Seodaemun — around ₩8,000 (Good Price Certified (gov)). Closed: Tue. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_seodaemun_29",
@@ -4905,7 +5058,8 @@
     "enRating": "Google rating not listed",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pork Spine Soup in Seodaemun — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_seodaemun_30",
@@ -4935,7 +5089,8 @@
     "enRating": "Google 4.7/5 (301 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Chicken Soup in Seodaemun — around ₩11,000 (Centennial Store (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_gangseo_31",
@@ -4963,7 +5118,8 @@
     "enRating": "Google 4/5 (23 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Bone Soup in Gangseo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_gangseo_32",
@@ -4991,7 +5147,8 @@
     "enRating": "Google 5/5 (39 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Ox Blood Soup in Gangseo — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_yangcheon_33",
@@ -5019,7 +5176,8 @@
     "enRating": "Google 3.9/5 (9 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Pork Soup in Yangcheon — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_yangcheon_34",
@@ -5047,7 +5205,8 @@
     "enRating": "Google 5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Beef Bone Soup in Yangcheon — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_guro_36",
@@ -5075,7 +5234,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Blood Sausage Soup in Guro — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_guro_37",
@@ -5103,7 +5263,8 @@
     "enRating": "Google 4.4/5 (38 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Beef Head Soup in Guro — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "l9_guro_38",
@@ -5131,6 +5292,2230 @@
     "enRating": "Google 3.7/5 (33 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Blood Sausage Soup in Guro — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
+  },
+  {
+    "id": "bs_0",
+    "city": "부산",
+    "name": "남포설렁탕",
+    "sub": "설렁탕 · 부산광역시 중구 구덕로34번길 5",
+    "price": 10000,
+    "priceText": "설렁탕 10,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 설렁탕 10,000원 (공공데이터 기준).",
+    "rating": "구글 4.2/5 (874건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "설렁탕 10,000원 (공공데이터 기준)",
+    "tel": "051-255-2263",
+    "mapUrl": "https://maps.google.com/?cid=7567923698277093341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "중구",
+    "badge": "착한가격 · 10,000원",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "구덕로34번길",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5 (874 reviews)",
+    "enHours": "Open 24 hours (confirm holiday hours)",
+    "enSummary": "Ox Bone Soup in Jung-gu, Busan — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_1",
+    "city": "부산",
+    "name": "민아식당",
+    "sub": "따로국밥 · 대한민국 부산광역시",
+    "price": 9000,
+    "priceText": "따로국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 따로국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 3.9/5 (147건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 9:00; 화요일: 오전 10:30 ~ 오후 9:00 …",
+    "menu": "따로국밥 9,000원 (공공데이터 기준)",
+    "tel": "051-462-1774",
+    "mapUrl": "https://maps.google.com/?cid=15515248250075444210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "중구",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "따로국밥",
+    "dong": "중구",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5 (147 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Separate Rice Pork Soup in Jung-gu, Busan — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_2",
+    "city": "부산",
+    "name": "일미기사식당",
+    "sub": "시락국밥 · 부산광역시 중구 흑교로 10-1",
+    "price": 4500,
+    "priceText": "시락국밥 4,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 시락국밥 4,500원 (공공데이터 기준).",
+    "rating": "구글 4/5 (131건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "시락국밥 4,500원 (공공데이터 기준)",
+    "tel": "051-253-4440",
+    "mapUrl": "https://maps.google.com/?cid=9468814711303256398&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "중구",
+    "badge": "착한가격 · 4,500원",
+    "badgeKind": "warn",
+    "kind": "시락국밥",
+    "dong": "흑교로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5 (131 reviews)",
+    "enHours": "Open 24 hours (confirm holiday hours)",
+    "enSummary": "Dried Radish Green Soup in Jung-gu, Busan — around ₩4,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_3",
+    "city": "부산",
+    "name": "착한가게",
+    "sub": "소고기국밥 · 부산광역시 서구 남부민동 652-70번지",
+    "price": 6000,
+    "priceText": "소고기국밥 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 소고기국밥 6,000원 (공공데이터 기준).",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "소고기국밥 6,000원 (공공데이터 기준)",
+    "tel": "051-242-7549",
+    "mapUrl": "https://maps.google.com/?cid=6196825396985721421&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "서구",
+    "badge": "착한가격 · 6,000원",
+    "badgeKind": "warn",
+    "kind": "소고기국밥",
+    "dong": "남부민동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google rating not listed",
+    "enHours": "Hours not listed — check Google Maps",
+    "enSummary": "Beef Soup in Seo-gu, Busan — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_4",
+    "city": "부산",
+    "name": "60년전통할매국밥",
+    "sub": "따로국밥 · 부산광역시 동구 중앙대로533번길 4",
+    "price": 8000,
+    "priceText": "따로국밥 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 따로국밥 8,000원 (공공데이터 기준).",
+    "rating": "구글 4.2/5 (2528건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 7:00; 화요일: 오전 10:00 ~ 오후 7:00 …",
+    "menu": "따로국밥 8,000원 (공공데이터 기준)",
+    "tel": "051-646-6295",
+    "mapUrl": "https://maps.google.com/?cid=6144348589411115218&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "동구",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "따로국밥",
+    "dong": "중앙대로533번길",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5 (2528 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Separate Rice Pork Soup in Dong-gu, Busan — around ₩8,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_5",
+    "city": "부산",
+    "name": "벌교식당",
+    "sub": "시락국밥 · 부산광역시 동구 초량로13번길 22",
+    "price": 5000,
+    "priceText": "시락국밥 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 시락국밥 5,000원 (공공데이터 기준).",
+    "rating": "구글 4.2/5 (18건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "시락국밥 5,000원 (공공데이터 기준)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=17589372842494414811&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "동구",
+    "badge": "착한가격 · 5,000원",
+    "badgeKind": "warn",
+    "kind": "시락국밥",
+    "dong": "초량로13번길",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5 (18 reviews)",
+    "enHours": "Hours not listed — check Google Maps",
+    "enSummary": "Dried Radish Green Soup in Dong-gu, Busan — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_7",
+    "city": "부산",
+    "name": "오소리순대",
+    "sub": "순대국밥 · 부산광역시 동구 범일제2동 917-6",
+    "price": 9000,
+    "priceText": "순대국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순대국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 4/5 (51건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 10:00; 화요일: 오전 10:30 ~ 오후 10:00 …",
+    "menu": "순대국밥 9,000원 (공공데이터 기준)",
+    "tel": "051-642-2343",
+    "mapUrl": "https://maps.google.com/?cid=4877581570522558369&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "동구",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "순대국밥",
+    "dong": "범일제2동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5 (51 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Blood Sausage Soup in Dong-gu, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_8",
+    "city": "부산",
+    "name": "욱이국밥",
+    "sub": "돼지국밥 · 부산광역시 동구 초량동 1163-14",
+    "price": 9000,
+    "priceText": "돼지국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 3.7/5 (6건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "돼지국밥 9,000원 (공공데이터 기준)",
+    "tel": "051-463-9032",
+    "mapUrl": "https://maps.google.com/?cid=1274051891825737424&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "동구",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "초량동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.7/5 (6 reviews)",
+    "enHours": "Hours not listed — check Google Maps",
+    "enSummary": "Busan Pork Soup in Dong-gu, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_9",
+    "city": "부산",
+    "name": "장원돼지국밥",
+    "sub": "돼지국밥 · 부산광역시 동구 고관로 129-1",
+    "price": 8000,
+    "priceText": "돼지국밥 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 8,000원 (공공데이터 기준).",
+    "rating": "구글 3.8/5 (158건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "돼지국밥 8,000원 (공공데이터 기준)",
+    "tel": "051-466-7733",
+    "mapUrl": "https://maps.google.com/?cid=12617556632003590118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "동구",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "고관로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.8/5 (158 reviews)",
+    "enHours": "Open 24 hours (confirm holiday hours)",
+    "enSummary": "Busan Pork Soup in Dong-gu, Busan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_10",
+    "city": "부산",
+    "name": "정아밀면돼지국밥",
+    "sub": "돼지국밥 · 부산광역시 동구 중앙대로251번길 18",
+    "price": 8000,
+    "priceText": "돼지국밥 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 8,000원 (공공데이터 기준).",
+    "rating": "구글 4/5 (31건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 10:00; 화요일: 오전 10:00 ~ 오후 10:00 …",
+    "menu": "돼지국밥 8,000원 (공공데이터 기준)",
+    "tel": "051-441-1001",
+    "mapUrl": "https://maps.google.com/?cid=11749594239930808770&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "동구",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "중앙대로251번길",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5 (31 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Dong-gu, Busan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_11",
+    "city": "부산",
+    "name": "초량돼지국밥",
+    "sub": "돼지국밥 · 부산광역시 동구 초량동 1200-2",
+    "price": 9000,
+    "priceText": "돼지국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 2.7/5 (16건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 9:30; 화요일: 오전 10:30 ~ 오후 9:30 …",
+    "menu": "돼지국밥 9,000원 (공공데이터 기준)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=2814244518192522451&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "동구",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "초량동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 2.7/5 (16 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Dong-gu, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_12",
+    "city": "부산",
+    "name": "목촌나주곰탕왕갈비탕",
+    "sub": "사골곰탕 · 대한민국 부산광역시",
+    "price": 9000,
+    "priceText": "사골곰탕 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 사골곰탕 9,000원 (공공데이터 기준).",
+    "rating": "구글 4/5 (1건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "사골곰탕 9,000원 (공공데이터 기준)",
+    "tel": "051-417-1333",
+    "mapUrl": "https://maps.google.com/?cid=15832646651609439918&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "영도구",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "사골곰탕",
+    "dong": "영도구",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5 (1 reviews)",
+    "enHours": "Hours not listed — check Google Maps",
+    "enSummary": "Beef Bone Soup in Yeongdo, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_13",
+    "city": "부산",
+    "name": "연창돼지국밥",
+    "sub": "돼지국밥 · 대한민국 부산광역시",
+    "price": 9000,
+    "priceText": "돼지국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 4.6/5 (108건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 10:00; 화요일: 오전 9:00 ~ 오후 10:00 …",
+    "menu": "돼지국밥 9,000원 (공공데이터 기준)",
+    "tel": "051-404-2701",
+    "mapUrl": "https://maps.google.com/?cid=8421576549663902945&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "영도구",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "영도구",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 4.6/5 (108 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Yeongdo, Busan — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_15",
+    "city": "부산",
+    "name": "옥이네집",
+    "sub": "돼지국밥 · 부산광역시 영도구 대평동2가 140-1",
+    "price": 8000,
+    "priceText": "돼지국밥 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 8,000원 (공공데이터 기준).",
+    "rating": "구글 4.4/5 (84건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 8:00 ~ 오후 6:00; 화요일: 오전 8:00 ~ 오후 6:00 …",
+    "menu": "돼지국밥 8,000원 (공공데이터 기준)",
+    "tel": "010-5554-6110",
+    "mapUrl": "https://maps.google.com/?cid=17540660291717502580&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "영도구",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "대평동2가",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5 (84 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Yeongdo, Busan — around ₩8,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_16",
+    "city": "부산",
+    "name": "완도식당",
+    "sub": "돼지국밥 · 부산광역시 영도구 봉래동3가 33",
+    "price": 8000,
+    "priceText": "돼지국밥 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 8,000원 (공공데이터 기준).",
+    "rating": "구글 4.3/5 (9건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "돼지국밥 8,000원 (공공데이터 기준)",
+    "tel": "051-418-3186",
+    "mapUrl": "https://maps.google.com/?cid=488776747426255820&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "영도구",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "봉래동3가",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5 (9 reviews)",
+    "enHours": "Hours not listed — check Google Maps",
+    "enSummary": "Busan Pork Soup in Yeongdo, Busan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_18",
+    "city": "부산",
+    "name": "재하식당",
+    "sub": "한우국밥 · 부산광역시 영도구 봉래동1가 97-2번지",
+    "price": 9000,
+    "priceText": "한우국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 한우국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 4.8/5 (26건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 9:00 ~ 오후 9:30 …",
+    "menu": "한우국밥 9,000원 (공공데이터 기준)",
+    "tel": "051-415-2367",
+    "mapUrl": "https://maps.google.com/?cid=14207196362600147538&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "영도구",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "한우국밥",
+    "dong": "봉래동1가",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.8/5 (26 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Gukbap in Yeongdo, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_19",
+    "city": "부산",
+    "name": "제주할매순대국밥",
+    "sub": "고기(돼지)국밥 · 부산광역시 영도구 절영로49번길 36",
+    "price": 9000,
+    "priceText": "고기(돼지)국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 고기(돼지)국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 4.3/5 (393건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 9:00; 화요일: 오전 9:00 ~ 오후 9:00 …",
+    "menu": "고기(돼지)국밥 9,000원 (공공데이터 기준)",
+    "tel": "051-416-8410",
+    "mapUrl": "https://maps.google.com/?cid=12089404764895953955&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "영도구",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "고기(돼지)국밥",
+    "dong": "절영로49번길",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5 (393 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Gukbap in Yeongdo, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_20",
+    "city": "부산",
+    "name": "가야포차 선지국밥",
+    "sub": "선지국밥 · 부산광역시 부산진구 가야공원로 58",
+    "price": 8000,
+    "priceText": "선지국밥 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 선지국밥 8,000원 (공공데이터 기준).",
+    "rating": "구글 4.2/5 (1875건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "선지국밥 8,000원 (공공데이터 기준)",
+    "tel": "051-894-6921",
+    "mapUrl": "https://maps.google.com/?cid=252266565163844004&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "부산진구",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "선지국밥",
+    "dong": "가야공원로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5 (1875 reviews)",
+    "enHours": "Open 24 hours (confirm holiday hours)",
+    "enSummary": "Ox Blood Soup in Busanjin, Busan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_23",
+    "city": "부산",
+    "name": "도연정",
+    "sub": "소고기해장국 · 부산광역시 부산진구 새싹로 16",
+    "price": 5500,
+    "priceText": "소고기해장국 5,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 소고기해장국 5,500원 (공공데이터 기준).",
+    "rating": "구글 4.4/5 (203건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 8:00 ~ 오후 8:00; 화요일: 오전 8:00 ~ 오후 8:00 …",
+    "menu": "소고기해장국 5,500원 (공공데이터 기준)",
+    "tel": "051-805-0071",
+    "mapUrl": "https://maps.google.com/?cid=2658141304657856537&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "부산진구",
+    "badge": "착한가격 · 5,500원",
+    "badgeKind": "warn",
+    "kind": "소고기해장국",
+    "dong": "새싹로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5 (203 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Beef Hangover Soup in Busanjin, Busan — around ₩5,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_24",
+    "city": "부산",
+    "name": "두번째 늘해랑",
+    "sub": "돼지국밥 · 부산광역시 부산진구 양지로5번길 24",
+    "price": 9000,
+    "priceText": "돼지국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 4.4/5 (230건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 휴무일; 화요일: 오전 10:00 ~ 오후 9:00 …",
+    "menu": "돼지국밥 9,000원 (공공데이터 기준)",
+    "tel": "051-867-5382",
+    "mapUrl": "https://maps.google.com/?cid=1806245331727467886&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "부산진구",
+    "badge": "착한가격 · 월 휴무",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "양지로5번길",
+    "closedDays": [
+      "mon"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5 (230 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Busanjin, Busan — around ₩9,000 (Good Price Certified (gov)). Closed: Mon. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_25",
+    "city": "부산",
+    "name": "부산콩나물국밥",
+    "sub": "콩나물국밥 · 부산광역시 부산진구 개금동 277-12",
+    "price": 6000,
+    "priceText": "콩나물국밥 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 콩나물국밥 6,000원 (공공데이터 기준).",
+    "rating": "구글 4.5/5 (70건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 9:00; 화요일: 오전 10:30 ~ 오후 9:00 …",
+    "menu": "콩나물국밥 6,000원 (공공데이터 기준)",
+    "tel": "051-898-2380",
+    "mapUrl": "https://maps.google.com/?cid=6625265165356240676&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "부산진구",
+    "badge": "착한가격 · 6,000원",
+    "badgeKind": "warn",
+    "kind": "콩나물국밥",
+    "dong": "개금동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.5/5 (70 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Bean Sprout Soup in Busanjin, Busan — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_26",
+    "city": "부산",
+    "name": "부산효자국밥",
+    "sub": "돼지국밥 · 부산광역시 부산진구 전포대로 226-13",
+    "price": 10000,
+    "priceText": "돼지국밥 10,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 10,000원 (공공데이터 기준).",
+    "rating": "구글 5/5 (5건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "돼지국밥 10,000원 (공공데이터 기준)",
+    "tel": "010-2384-6784",
+    "mapUrl": "https://maps.google.com/?cid=6235024667027546364&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "부산진구",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "전포대로",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 5/5 (5 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Busanjin, Busan — around ₩10,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_27",
+    "city": "부산",
+    "name": "부전소머리곰탕",
+    "sub": "소미리곰탕 · 부산광역시 부산진구 가야대로765번길 23",
+    "price": 9000,
+    "priceText": "소미리곰탕 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 소미리곰탕 9,000원 (공공데이터 기준).",
+    "rating": "구글 4.6/5 (48건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:30 ~ 오후 8:00; 화요일: 오전 11:30 ~ 오후 8:00 …",
+    "menu": "소미리곰탕 9,000원 (공공데이터 기준)",
+    "tel": "051-809-7676",
+    "mapUrl": "https://maps.google.com/?cid=6176523312054683098&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "부산진구",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "소미리곰탕",
+    "dong": "가야대로765번길",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 4.6/5 (48 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Beef Bone Soup in Busanjin, Busan — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_28",
+    "city": "부산",
+    "name": "산반들 돼지국밥 서면 전포카페거리 본점",
+    "sub": "돼지국밥 · 부산광역시 부산진구 전포대로209번길 43 산반들 1층",
+    "price": 7900,
+    "priceText": "돼지국밥 7,900원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 7,900원 (공공데이터 기준).",
+    "rating": "구글 5/5 (227건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 4:00, 오후 5:00~8:30; 화요일: 오전 11:00 ~ 오후 4:00, 오후 5:00~8:30 …",
+    "menu": "돼지국밥 7,900원 (공공데이터 기준)",
+    "tel": "010-6580-0052",
+    "mapUrl": "https://maps.google.com/?cid=15530729432660848017&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "부산진구",
+    "badge": "착한가격 · 7,900원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "전포대로209번길",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5 (227 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Busanjin, Busan — around ₩7,900 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_29",
+    "city": "부산",
+    "name": "삼남매 국밥&구이",
+    "sub": "돼지국밥 · 부산광역시 부산진구 부전로140번길 27 1층",
+    "price": 7000,
+    "priceText": "돼지국밥 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 7,000원 (공공데이터 기준).",
+    "rating": "구글 5/5 (3건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 10:00; 화요일: 오전 9:00 ~ 오후 10:00 …",
+    "menu": "돼지국밥 7,000원 (공공데이터 기준)",
+    "tel": "051-715-4094",
+    "mapUrl": "https://maps.google.com/?cid=5186042133418315177&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "부산진구",
+    "badge": "착한가격 · 7,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "부전로140번길",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5 (3 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Busanjin, Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_30",
+    "city": "부산",
+    "name": "삼한우사골곰탕",
+    "sub": "소머리곰탕 · 부산광역시 양정동 369-22번지 1층 부산진구 부산광역시 KR",
+    "price": 8000,
+    "priceText": "소머리곰탕 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 소머리곰탕 8,000원 (공공데이터 기준).",
+    "rating": "구글 2.5/5 (2건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "소머리곰탕 8,000원 (공공데이터 기준)",
+    "tel": "051-583-3833",
+    "mapUrl": "https://maps.google.com/?cid=5194411556554062797&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "부산진구",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "소머리곰탕",
+    "dong": "369-22번지",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 2.5/5 (2 reviews)",
+    "enHours": "Hours not listed — check Google Maps",
+    "enSummary": "Beef Head Soup in Busanjin, Busan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_31",
+    "city": "부산",
+    "name": "큰집돼지국밥",
+    "sub": "돼지국밥 · 부산광역시 남구 수영로266번길 132",
+    "price": 9000,
+    "priceText": "돼지국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 4.1/5 (332건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "돼지국밥 9,000원 (공공데이터 기준)",
+    "tel": "051-627-0094",
+    "mapUrl": "https://maps.google.com/?cid=15022260481587867274&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "부산진구",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "수영로266번길",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5 (332 reviews)",
+    "enHours": "Open 24 hours (confirm holiday hours)",
+    "enSummary": "Busan Pork Soup in Busanjin, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_32",
+    "city": "부산",
+    "name": "함흥면옥",
+    "sub": "설렁탕 · 부산광역시 부산진구 새싹로 30",
+    "price": 9000,
+    "priceText": "설렁탕 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 설렁탕 9,000원 (공공데이터 기준).",
+    "rating": "구글 4/5 (52건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "설렁탕 9,000원 (공공데이터 기준)",
+    "tel": "051-987-4326",
+    "mapUrl": "https://maps.google.com/?cid=14328954788096910789&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "부산진구",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "새싹로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5 (52 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Ox Bone Soup in Busanjin, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_33",
+    "city": "부산",
+    "name": "형님국밥 아우국수",
+    "sub": "소고기국밥 · 부산광역시 부산진구 중앙대로 761-1",
+    "price": 5000,
+    "priceText": "소고기국밥 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 소고기국밥 5,000원 (공공데이터 기준).",
+    "rating": "구글 5/5 (2건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "소고기국밥 5,000원 (공공데이터 기준)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=9952653161586719652&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "부산진구",
+    "badge": "착한가격 · 5,000원",
+    "badgeKind": "warn",
+    "kind": "소고기국밥",
+    "dong": "중앙대로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5 (2 reviews)",
+    "enHours": "Hours not listed — check Google Maps",
+    "enSummary": "Beef Soup in Busanjin, Busan — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_34",
+    "city": "부산",
+    "name": "화전국수",
+    "sub": "소고기국밥 · 부산광역시 부산진구 중앙대로702번길 17-2",
+    "price": 6500,
+    "priceText": "소고기국밥 6,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 소고기국밥 6,500원 (공공데이터 기준).",
+    "rating": "구글 4.3/5 (320건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:30; 화요일: 오전 11:00 ~ 오후 9:30 …",
+    "menu": "소고기국밥 6,500원 (공공데이터 기준)",
+    "tel": "051-804-1110",
+    "mapUrl": "https://maps.google.com/?cid=10436072927185156739&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "부산진구",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "소고기국밥",
+    "dong": "중앙대로702번길",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5 (320 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Beef Soup in Busanjin, Busan — around ₩6,500 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_35",
+    "city": "부산",
+    "name": "황금이네",
+    "sub": "콩나물해장국 · 충청북도 옥천군 안남면 도농리 323-1 안남면 도농리 323-1번지 옥천군 충청북도",
+    "price": 6000,
+    "priceText": "콩나물해장국 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 콩나물해장국 6,000원 (공공데이터 기준).",
+    "rating": "구글 4.3/5 (3건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "콩나물해장국 6,000원 (공공데이터 기준)",
+    "tel": "043-733-7909",
+    "mapUrl": "https://maps.google.com/?cid=13191195250722982293&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "부산진구",
+    "badge": "착한가격 · 6,000원",
+    "badgeKind": "warn",
+    "kind": "콩나물해장국",
+    "dong": "안남면",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5 (3 reviews)",
+    "enHours": "Hours not listed — check Google Maps",
+    "enSummary": "Bean Sprout Soup in Busanjin, Busan — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_36",
+    "city": "부산",
+    "name": "멸치가 살아있는 국수",
+    "sub": "소고기국밥 · 부산광역시 동래구 안락로 안락동",
+    "price": 6000,
+    "priceText": "소고기국밥 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 소고기국밥 6,000원 (공공데이터 기준).",
+    "rating": "구글 4.1/5 (507건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 9:00; 화요일: 오전 10:00 ~ 오후 9:00 …",
+    "menu": "소고기국밥 6,000원 (공공데이터 기준)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=8929943422281936460&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "동래구",
+    "badge": "착한가격 · 6,000원",
+    "badgeKind": "warn",
+    "kind": "소고기국밥",
+    "dong": "안락로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5 (507 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Beef Soup in Dongnae, Busan — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_37",
+    "city": "부산",
+    "name": "본토국밥 2호점",
+    "sub": "시락국밥 · 부산광역시 동래구 안락제1동 429-72",
+    "price": 6000,
+    "priceText": "시락국밥 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 시락국밥 6,000원 (공공데이터 기준).",
+    "rating": "구글 3.9/5 (97건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 11:00; 화요일: 오전 10:30 ~ 오후 10:30 …",
+    "menu": "시락국밥 6,000원 (공공데이터 기준)",
+    "tel": "051-529-8593",
+    "mapUrl": "https://maps.google.com/?cid=14926208105441359067&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "동래구",
+    "badge": "착한가격 · 6,000원",
+    "badgeKind": "warn",
+    "kind": "시락국밥",
+    "dong": "안락제1동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5 (97 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Dried Radish Green Soup in Dongnae, Busan — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_38",
+    "city": "부산",
+    "name": "부원돼지국밥",
+    "sub": "돼지국밥 · 부산광역시 동래구 여고로91번길 90",
+    "price": 8000,
+    "priceText": "돼지국밥 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 8,000원 (공공데이터 기준).",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 9:00; 화요일: 오전 10:30 ~ 오후 9:00 …",
+    "menu": "돼지국밥 8,000원 (공공데이터 기준)",
+    "tel": "050-71353-6345",
+    "mapUrl": "https://maps.google.com/?cid=6025247875702628610&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "동래구",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "여고로91번길",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [],
+    "enRating": "Google rating not listed",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Dongnae, Busan — around ₩8,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_39",
+    "city": "부산",
+    "name": "장터국밥",
+    "sub": "소고기국밥 · 부산광역시 동래구 안락제1동 429-44",
+    "price": 6000,
+    "priceText": "소고기국밥 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 소고기국밥 6,000원 (공공데이터 기준).",
+    "rating": "구글 5/5 (1건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "소고기국밥 6,000원 (공공데이터 기준)",
+    "tel": "051-527-0141",
+    "mapUrl": "https://maps.google.com/?cid=4834264350820130327&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "동래구",
+    "badge": "착한가격 · 6,000원",
+    "badgeKind": "warn",
+    "kind": "소고기국밥",
+    "dong": "안락제1동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5 (1 reviews)",
+    "enHours": "Hours not listed — check Google Maps",
+    "enSummary": "Beef Soup in Dongnae, Busan — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_40",
+    "city": "부산",
+    "name": "진가야밀면",
+    "sub": "등뼈해장국 · 부산광역시 동래구 온천장로125번길 55 1 층",
+    "price": 8000,
+    "priceText": "등뼈해장국 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 등뼈해장국 8,000원 (공공데이터 기준).",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 9:00; 화요일: 오전 10:30 ~ 오후 9:00 …",
+    "menu": "등뼈해장국 8,000원 (공공데이터 기준)",
+    "tel": "051-555-3938",
+    "mapUrl": "https://maps.google.com/?cid=13849586358687822648&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "동래구",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "등뼈해장국",
+    "dong": "온천장로125번길",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google rating not listed",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Hangover Soup in Dongnae, Busan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_41",
+    "city": "부산",
+    "name": "개미식당",
+    "sub": "돼지국밥 · 부산광역시 남구 용호로110번길 17",
+    "price": 7500,
+    "priceText": "돼지국밥 7,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 7,500원 (공공데이터 기준).",
+    "rating": "구글 4.4/5 (252건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오전 10:00; 화요일: 오전 10:30 ~ 오전 10:00 …",
+    "menu": "돼지국밥 7,500원 (공공데이터 기준)",
+    "tel": "051-628-1073",
+    "mapUrl": "https://maps.google.com/?cid=17385939112204900051&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "남구",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "용호로110번길",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5 (252 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Nam-gu, Busan — around ₩7,500 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_42",
+    "city": "부산",
+    "name": "기토식당",
+    "sub": "선지국 · 부산광역시 남구 자유평화로59번길 59",
+    "price": 7000,
+    "priceText": "선지국 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 선지국 7,000원 (공공데이터 기준).",
+    "rating": "구글 4.6/5 (22건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 10:00; 화요일: 오전 10:00 ~ 오후 10:00 …",
+    "menu": "선지국 7,000원 (공공데이터 기준)",
+    "tel": "051-632-2999",
+    "mapUrl": "https://maps.google.com/?cid=3405206699308488454&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "남구",
+    "badge": "착한가격 · 7,000원",
+    "badgeKind": "warn",
+    "kind": "선지국",
+    "dong": "자유평화로59번길",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.6/5 (22 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Ox Blood Soup in Nam-gu, Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_43",
+    "city": "부산",
+    "name": "시골돼지국밥",
+    "sub": "돼지국밥 · 부산광역시 감만동 13-6번지 남구 부산광역시 KR",
+    "price": 8000,
+    "priceText": "돼지국밥 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 8,000원 (공공데이터 기준).",
+    "rating": "구글 4.5/5 (11건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "돼지국밥 8,000원 (공공데이터 기준)",
+    "tel": "051-631-4941",
+    "mapUrl": "https://maps.google.com/?cid=5650715230077983066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "남구",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "13-6번지",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.5/5 (11 reviews)",
+    "enHours": "Hours not listed — check Google Maps",
+    "enSummary": "Busan Pork Soup in Nam-gu, Busan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_44",
+    "city": "부산",
+    "name": "신평뚝배기",
+    "sub": "뼈다귀해장국 · 부산광역시 남구 수영로219번길 12-4 1층",
+    "price": 9000,
+    "priceText": "뼈다귀해장국 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 뼈다귀해장국 9,000원 (공공데이터 기준).",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "뼈다귀해장국 9,000원 (공공데이터 기준)",
+    "tel": "051-624-0045",
+    "mapUrl": "https://maps.google.com/?cid=9293257071186228680&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "남구",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "뼈다귀해장국",
+    "dong": "수영로219번길",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google rating not listed",
+    "enHours": "Hours not listed — check Google Maps",
+    "enSummary": "Hangover Soup in Nam-gu, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_45",
+    "city": "부산",
+    "name": "쌍둥이돼지국밥 대연점",
+    "sub": "돼지국밥 · 부산광역시 남구 유엔평화로 16",
+    "price": 10000,
+    "priceText": "돼지국밥 10,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 10,000원 (공공데이터 기준).",
+    "rating": "구글 4.2/5 (586건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 10:00; 화요일: 오전 9:00 ~ 오후 10:00 …",
+    "menu": "돼지국밥 10,000원 (공공데이터 기준)",
+    "tel": "051-628-7020",
+    "mapUrl": "https://maps.google.com/?cid=750617586605218396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "남구",
+    "badge": "착한가격 · 10,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "유엔평화로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5 (586 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Nam-gu, Busan — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_46",
+    "city": "부산",
+    "name": "쌍둥이돼지국밥 본점",
+    "sub": "돼지국밥 · 부산광역시 남구 유엔평화로 35-1",
+    "price": 10000,
+    "priceText": "돼지국밥 10,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 10,000원 (공공데이터 기준).",
+    "rating": "구글 4/5 (2550건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 10:00; 화요일: 오전 9:00 ~ 오후 10:00 …",
+    "menu": "돼지국밥 10,000원 (공공데이터 기준)",
+    "tel": "051-628-7021",
+    "mapUrl": "https://maps.google.com/?cid=10907029363854516181&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "남구",
+    "badge": "착한가격 · 10,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "유엔평화로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5 (2550 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Nam-gu, Busan — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_47",
+    "city": "부산",
+    "name": "장날쇠고기국밥",
+    "sub": "쇠고기국밥 · 부산광역시 남구 유엔로 187 2동",
+    "price": 8000,
+    "priceText": "쇠고기국밥 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 쇠고기국밥 8,000원 (공공데이터 기준).",
+    "rating": "구글 4/5 (884건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 6:00 ~ 오후 11:00; 화요일: 오전 6:00 ~ 오후 11:00 …",
+    "menu": "쇠고기국밥 8,000원 (공공데이터 기준)",
+    "tel": "051-626-0222",
+    "mapUrl": "https://maps.google.com/?cid=8498942701629569071&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "남구",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "쇠고기국밥",
+    "dong": "유엔로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5 (884 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Gukbap in Nam-gu, Busan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_48",
+    "city": "부산",
+    "name": "내고향콩나물국밥",
+    "sub": "콩나물국밥 · 부산광역시 북구 만덕대로 21-1",
+    "price": 7000,
+    "priceText": "콩나물국밥 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 콩나물국밥 7,000원 (공공데이터 기준).",
+    "rating": "구글 5/5 (1건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 3:00, 오후 5:00~7:00; 화요일: 오전 10:00 ~ 오후 3:00, 오후 5:00~7:00 …",
+    "menu": "콩나물국밥 7,000원 (공공데이터 기준)",
+    "tel": "051-343-3722",
+    "mapUrl": "https://maps.google.com/?cid=1193998696433503168&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "북구",
+    "badge": "착한가격 · 7,000원",
+    "badgeKind": "warn",
+    "kind": "콩나물국밥",
+    "dong": "만덕대로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5 (1 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Bean Sprout Soup in Buk-gu, Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_49",
+    "city": "부산",
+    "name": "우리집국밥",
+    "sub": "돼지국밥 · 부산광역시 북구 금곡동 1880-6",
+    "price": 8500,
+    "priceText": "돼지국밥 8,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 8,500원 (공공데이터 기준).",
+    "rating": "구글 2.5/5 (2건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 8:00; 화요일: 오전 11:00 ~ 오후 8:00 …",
+    "menu": "돼지국밥 8,500원 (공공데이터 기준)",
+    "tel": "051-336-1205",
+    "mapUrl": "https://maps.google.com/?cid=6808356197998192597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "북구",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "금곡동",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 2.5/5 (2 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Buk-gu, Busan — around ₩8,500 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_50",
+    "city": "부산",
+    "name": "우정분식",
+    "sub": "콩나물국밥 · 대한민국 부산광역시",
+    "price": 7000,
+    "priceText": "콩나물국밥 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 콩나물국밥 7,000원 (공공데이터 기준).",
+    "rating": "구글 4/5 (62건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "콩나물국밥 7,000원 (공공데이터 기준)",
+    "tel": "051-334-2555",
+    "mapUrl": "https://maps.google.com/?cid=15953732912359798845&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "북구",
+    "badge": "착한가격 · 7,000원",
+    "badgeKind": "warn",
+    "kind": "콩나물국밥",
+    "dong": "북구",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5 (62 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Bean Sprout Soup in Buk-gu, Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_51",
+    "city": "부산",
+    "name": "하동돼지국밥",
+    "sub": "돼지국밥 · 대한민국 부산광역시",
+    "price": 8000,
+    "priceText": "돼지국밥 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 8,000원 (공공데이터 기준).",
+    "rating": "구글 4.6/5 (21건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "돼지국밥 8,000원 (공공데이터 기준)",
+    "tel": "051-336-4025",
+    "mapUrl": "https://maps.google.com/?cid=683253835441718504&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "북구",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "북구",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.6/5 (21 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Buk-gu, Busan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_53",
+    "city": "부산",
+    "name": "원조할매국밥",
+    "sub": "할매국밥 · 부산광역시 해운대구 중동1로 40",
+    "price": 7500,
+    "priceText": "할매국밥 7,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 할매국밥 7,500원 (공공데이터 기준).",
+    "rating": "구글 4.3/5 (181건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 7:00 ~ 오후 8:00; 화요일: 오전 7:00 ~ 오후 8:00 …",
+    "menu": "할매국밥 7,500원 (공공데이터 기준)",
+    "tel": "051-731-2866",
+    "mapUrl": "https://maps.google.com/?cid=7657195066515459307&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "해운대구",
+    "badge": "착한가격 · 7,500원",
+    "badgeKind": "warn",
+    "kind": "할매국밥",
+    "dong": "중동1로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5 (181 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Gukbap in Haeundae, Busan — around ₩7,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_54",
+    "city": "부산",
+    "name": "해운대원조할매국밥",
+    "sub": "소고기국밥 · 부산광역시 해운대구 중동1로 40",
+    "price": 8000,
+    "priceText": "소고기국밥 8,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 소고기국밥 8,000원 (추정가 · 방문 전 확인).",
+    "rating": "구글 4.3/5 (181건)",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 7:00 ~ 오후 8:00; 화요일: 오전 7:00 ~ 오후 8:00 …",
+    "menu": "소고기국밥 8,000원 (추정가)",
+    "tel": "051-731-2866",
+    "mapUrl": "https://maps.google.com/?cid=7657195066515459307&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "해운대구",
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "소고기국밥",
+    "dong": "중동1로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5 (181 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Beef Soup in Haeundae, Busan — around ₩8,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "bs_55",
+    "city": "부산",
+    "name": "오거리식당",
+    "sub": "시락국밥 · 부산광역시 사하구 하단동 괴정로 10",
+    "price": 5000,
+    "priceText": "시락국밥 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 시락국밥 5,000원 (공공데이터 기준).",
+    "rating": "구글 4.1/5 (289건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 휴무일; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "시락국밥 5,000원 (공공데이터 기준)",
+    "tel": "051-207-6369",
+    "mapUrl": "https://maps.google.com/?cid=6079277617650913549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "사하구",
+    "badge": "착한가격 · 월 휴무",
+    "badgeKind": "warn",
+    "kind": "시락국밥",
+    "dong": "하단동",
+    "closedDays": [
+      "mon",
+      "thu"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5 (289 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Dried Radish Green Soup in Saha, Busan — around ₩5,000 (Good Price Certified (gov)). Closed: Mon, Thu. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_56",
+    "city": "부산",
+    "name": "녹우원",
+    "sub": "한우국밥 · 대한민국 부산광역시",
+    "price": 8000,
+    "priceText": "한우국밥 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 한우국밥 8,000원 (공공데이터 기준).",
+    "rating": "구글 3.8/5 (154건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 10:00; 화요일: 오전 10:00 ~ 오후 10:00 …",
+    "menu": "한우국밥 8,000원 (공공데이터 기준)",
+    "tel": "051-514-9292",
+    "mapUrl": "https://maps.google.com/?cid=9004716182108281229&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "금정구",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "한우국밥",
+    "dong": "금정구",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.8/5 (154 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Gukbap in Geumjeong, Busan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_57",
+    "city": "부산",
+    "name": "밀양콩나물해장국",
+    "sub": "콩나물해장국 · 부산광역시 금정구 서동 208-1번지",
+    "price": 5000,
+    "priceText": "콩나물해장국 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 콩나물해장국 5,000원 (공공데이터 기준).",
+    "rating": "구글 4.3/5 (54건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 휴무일; 화요일: 오전 6:00 ~ 오후 7:00 …",
+    "menu": "콩나물해장국 5,000원 (공공데이터 기준)",
+    "tel": "051-522-7577",
+    "mapUrl": "https://maps.google.com/?cid=4150962264727912357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "금정구",
+    "badge": "착한가격 · 월 휴무",
+    "badgeKind": "warn",
+    "kind": "콩나물해장국",
+    "dong": "서동",
+    "closedDays": [
+      "mon"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5 (54 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Bean Sprout Soup in Geumjeong, Busan — around ₩5,000 (Good Price Certified (gov)). Closed: Mon. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_58",
+    "city": "부산",
+    "name": "서울설렁탕",
+    "sub": "(양지)설렁탕 · 대한민국 부산광역시",
+    "price": 8000,
+    "priceText": "(양지)설렁탕 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. (양지)설렁탕 8,000원 (공공데이터 기준).",
+    "rating": "구글 4.2/5 (76건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "(양지)설렁탕 8,000원 (공공데이터 기준)",
+    "tel": "051-529-1341",
+    "mapUrl": "https://maps.google.com/?cid=8092443811179552614&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "금정구",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "(양지)설렁탕",
+    "dong": "금정구",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5 (76 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Ox Bone Soup in Geumjeong, Busan — around ₩8,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_59",
+    "city": "부산",
+    "name": "원조할매국밥",
+    "sub": "국밥 · 부산광역시 금정구 부곡로 76",
+    "price": 5000,
+    "priceText": "국밥 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국밥 5,000원 (공공데이터 기준).",
+    "rating": "구글 4.1/5 (23건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 6:30 ~ 오전 12:00; 화요일: 오전 6:30 ~ 오전 12:00 …",
+    "menu": "국밥 5,000원 (공공데이터 기준)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=7915199101628362476&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "금정구",
+    "badge": "착한가격 · 5,000원",
+    "badgeKind": "warn",
+    "kind": "국밥",
+    "dong": "부곡로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5 (23 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Gukbap in Geumjeong, Busan — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_60",
+    "city": "부산",
+    "name": "장인해장국",
+    "sub": "황태해장국 · 부산광역시 금정구 부산대학로64번길 12-4",
+    "price": 8000,
+    "priceText": "황태해장국 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 황태해장국 8,000원 (공공데이터 기준).",
+    "rating": "구글 4.7/5 (13건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "황태해장국 8,000원 (공공데이터 기준)",
+    "tel": "051-582-8252",
+    "mapUrl": "https://maps.google.com/?cid=264579158207455764&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "금정구",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "황태해장국",
+    "dong": "부산대학로64번길",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.7/5 (13 reviews)",
+    "enHours": "Hours not listed — check Google Maps",
+    "enSummary": "Dried Pollock Soup in Geumjeong, Busan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_61",
+    "city": "부산",
+    "name": "진경가마솥돼지국밥",
+    "sub": "돼지국밥 · 부산광역시 금정구 장전온천천로 57",
+    "price": 10000,
+    "priceText": "돼지국밥 10,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 10,000원 (공공데이터 기준).",
+    "rating": "구글 4/5 (1건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "돼지국밥 10,000원 (공공데이터 기준)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=13519605514798014566&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "금정구",
+    "badge": "착한가격 · 10,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "장전온천천로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5 (1 reviews)",
+    "enHours": "Open 24 hours (confirm holiday hours)",
+    "enSummary": "Busan Pork Soup in Geumjeong, Busan — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_62",
+    "city": "부산",
+    "name": "진주비봉식당",
+    "sub": "돼지국밥 · 부산광역시 금정구 부산대학로49번길 13",
+    "price": 7000,
+    "priceText": "돼지국밥 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 7,000원 (공공데이터 기준).",
+    "rating": "구글 4.1/5 (301건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 8:30 ~ 오후 11:00; 화요일: 오전 8:30 ~ 오후 11:00 …",
+    "menu": "돼지국밥 7,000원 (공공데이터 기준)",
+    "tel": "051-518-1146",
+    "mapUrl": "https://maps.google.com/?cid=7941042780870660562&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "금정구",
+    "badge": "착한가격 · 7,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "부산대학로49번길",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5 (301 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Geumjeong, Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_63",
+    "city": "부산",
+    "name": "명지돼지국밥",
+    "sub": "돼지국밥 · 부산광역시 강서구 명지동 명지오션시티8로6번길 13",
+    "price": 7000,
+    "priceText": "돼지국밥 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 7,000원 (공공데이터 기준).",
+    "rating": "구글 4.2/5 (104건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "돼지국밥 7,000원 (공공데이터 기준)",
+    "tel": "051-271-4235",
+    "mapUrl": "https://maps.google.com/?cid=7498511173343837253&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "강서구",
+    "badge": "착한가격 · 7,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "명지동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5 (104 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Gangseo, Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_64",
+    "city": "부산",
+    "name": "부산밀면",
+    "sub": "김치국밥 · 부산광역시 연제구 연산제2동 824-4",
+    "price": 6000,
+    "priceText": "김치국밥 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 김치국밥 6,000원 (공공데이터 기준).",
+    "rating": "구글 4.4/5 (61건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "김치국밥 6,000원 (공공데이터 기준)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=6456953321170017571&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "연제구",
+    "badge": "착한가격 · 6,000원",
+    "badgeKind": "warn",
+    "kind": "김치국밥",
+    "dong": "연산제2동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5 (61 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Kimchi Soup in Yeonje, Busan — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_65",
+    "city": "부산",
+    "name": "신촌돌솥설렁탕",
+    "sub": "설렁탕 · 부산광역시 연제구 연수로 69",
+    "price": 9000,
+    "priceText": "설렁탕 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 설렁탕 9,000원 (공공데이터 기준).",
+    "rating": "구글 4.4/5 (48건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 10:00; 화요일: 오전 10:00 ~ 오후 10:00 …",
+    "menu": "설렁탕 9,000원 (공공데이터 기준)",
+    "tel": "051-868-2552",
+    "mapUrl": "https://maps.google.com/?cid=9384468365681738768&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "연제구",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "연수로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5 (48 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Ox Bone Soup in Yeonje, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_66",
+    "city": "부산",
+    "name": "연동본가해장국",
+    "sub": "선지내장국밥 · 부산광역시 연제구 연산동 과정로 302-1",
+    "price": 7000,
+    "priceText": "선지내장국밥 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 선지내장국밥 7,000원 (공공데이터 기준).",
+    "rating": "구글 4.3/5 (95건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "선지내장국밥 7,000원 (공공데이터 기준)",
+    "tel": "051-861-0928",
+    "mapUrl": "https://maps.google.com/?cid=12795445388575427400&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "연제구",
+    "badge": "착한가격 · 7,000원",
+    "badgeKind": "warn",
+    "kind": "선지내장국밥",
+    "dong": "연산동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5 (95 reviews)",
+    "enHours": "Open 24 hours (confirm holiday hours)",
+    "enSummary": "Ox Blood Soup in Yeonje, Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_67",
+    "city": "부산",
+    "name": "연산정",
+    "sub": "한우국밥 · 부산광역시 연제구 연제로8번길 54",
+    "price": 9000,
+    "priceText": "한우국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 한우국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 4.6/5 (22건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "한우국밥 9,000원 (공공데이터 기준)",
+    "tel": "050-71486-3458",
+    "mapUrl": "https://maps.google.com/?cid=10154030971129338587&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "연제구",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "한우국밥",
+    "dong": "연제로8번길",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.6/5 (22 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Gukbap in Yeonje, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_68",
+    "city": "부산",
+    "name": "연일명품한우",
+    "sub": "한우한마리곰탕 · 부산광역시 연제구 고분로32번길 42",
+    "price": 8000,
+    "priceText": "한우한마리곰탕 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 한우한마리곰탕 8,000원 (공공데이터 기준).",
+    "rating": "구글 4.1/5 (12건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "한우한마리곰탕 8,000원 (공공데이터 기준)",
+    "tel": "051-862-6974",
+    "mapUrl": "https://maps.google.com/?cid=17051178100392990644&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "연제구",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "한우한마리곰탕",
+    "dong": "고분로32번길",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5 (12 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Beef Bone Soup in Yeonje, Busan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_69",
+    "city": "부산",
+    "name": "사천돼지국밥",
+    "sub": "돼지국밥 · 부산광역시 수영구 수영동",
+    "price": 9000,
+    "priceText": "돼지국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 4.3/5 (22건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 8:00; 화요일: 오전 11:00 ~ 오후 8:00 …",
+    "menu": "돼지국밥 9,000원 (공공데이터 기준)",
+    "tel": "051-757-9710",
+    "mapUrl": "https://maps.google.com/?cid=5205967208590142632&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "수영구",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "수영동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5 (22 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Suyeong, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_70",
+    "city": "부산",
+    "name": "삼거리식당",
+    "sub": "돼지국밥 · 부산광역시 수영구 수영로521번길 13-6",
+    "price": 7500,
+    "priceText": "돼지국밥 7,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 7,500원 (공공데이터 기준).",
+    "rating": "구글 4.7/5 (20건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 9:00; 화요일: 오전 10:30 ~ 오후 9:00 …",
+    "menu": "돼지국밥 7,500원 (공공데이터 기준)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=6621544918567920803&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "수영구",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "수영로521번길",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 4.7/5 (20 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Suyeong, Busan — around ₩7,500 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_71",
+    "city": "부산",
+    "name": "장터국밥",
+    "sub": "돼지국밥 · 부산광역시 수영구 수영성로 21-4",
+    "price": 9000,
+    "priceText": "돼지국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 4.4/5 (60건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 8:30; 화요일: 오전 10:00 ~ 오후 8:30 …",
+    "menu": "돼지국밥 9,000원 (공공데이터 기준)",
+    "tel": "051-758-6669",
+    "mapUrl": "https://maps.google.com/?cid=9461961799941810940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "수영구",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "수영성로",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5 (60 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Suyeong, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_72",
+    "city": "부산",
+    "name": "정원식당",
+    "sub": "뼈다귀해장국 · 부산광역시 수영구 남천바다로10번길 41",
+    "price": 8000,
+    "priceText": "뼈다귀해장국 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 뼈다귀해장국 8,000원 (공공데이터 기준).",
+    "rating": "구글 4.6/5 (118건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 7:00 ~ 오후 4:00; 화요일: 휴무일 …",
+    "menu": "뼈다귀해장국 8,000원 (공공데이터 기준)",
+    "tel": "051-628-2824",
+    "mapUrl": "https://maps.google.com/?cid=3392709453748852243&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "수영구",
+    "badge": "착한가격 · 화 휴무",
+    "badgeKind": "warn",
+    "kind": "뼈다귀해장국",
+    "dong": "남천바다로10번길",
+    "closedDays": [
+      "tue"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 4.6/5 (118 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Hangover Soup in Suyeong, Busan — around ₩8,000 (Good Price Certified (gov)). Closed: Tue. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_73",
+    "city": "부산",
+    "name": "진수성",
+    "sub": "곰탕 · 부산광역시 수영구 광안동 189-7",
+    "price": 11000,
+    "priceText": "곰탕 11,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 곰탕 11,000원 (공공데이터 기준).",
+    "rating": "구글 4/5 (1건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "곰탕 11,000원 (공공데이터 기준)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=12157486197727447345&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "수영구",
+    "badge": "착한가격 · 11,000원",
+    "badgeKind": "warn",
+    "kind": "곰탕",
+    "dong": "광안동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5 (1 reviews)",
+    "enHours": "Hours not listed — check Google Maps",
+    "enSummary": "Beef Bone Soup in Suyeong, Busan — around ₩11,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_74",
+    "city": "부산",
+    "name": "분식타운",
+    "sub": "순대국 · 부산광역시 강서구 대저2동 1934-3",
+    "price": 4900,
+    "priceText": "순대국 4,900원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순대국 4,900원 (공공데이터 기준).",
+    "rating": "구글 4.1/5 (668건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 7:00 ~ 오후 7:30; 화요일: 오전 7:00 ~ 오후 7:30 …",
+    "menu": "순대국 4,900원 (공공데이터 기준)",
+    "tel": "051-973-8735",
+    "mapUrl": "https://maps.google.com/?cid=16551603177480447162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "사상구",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "대저2동",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5 (668 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Blood Sausage Soup in Sasang, Busan — around ₩4,900 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_75",
+    "city": "부산",
+    "name": "정다옥설렁탕",
+    "sub": "설렁탕 · 부산광역시 사상구 엄궁동 농산물시장로 22 csk빌딩 103호",
+    "price": 10000,
+    "priceText": "설렁탕 10,000원",
+    "trap": "공식 지정(백년가게 · 착한가격) · 구글 영업 중 확인. 설렁탕 10,000원 (공공데이터 기준).",
+    "rating": "구글 3.5/5 (129건)",
+    "verdict": "백년가게 · 착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 8:00 ~ 오후 8:00; 화요일: 오전 8:00 ~ 오후 8:00 …",
+    "menu": "설렁탕 10,000원 (공공데이터 기준)",
+    "tel": "051-623-1233",
+    "mapUrl": "https://maps.google.com/?cid=3217996440828824541&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "사상구",
+    "badge": "백년가게 · 착한가격 · 10,000원",
+    "badgeKind": "gap",
+    "kind": "설렁탕",
+    "dong": "엄궁동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.5/5 (129 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Ox Bone Soup in Sasang, Busan — around ₩10,000 (Centennial Store (gov), Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_76",
+    "city": "부산",
+    "name": "최가국밥",
+    "sub": "돼지국밥 · 부산광역시 사상구 주례동 80-33",
+    "price": 7000,
+    "priceText": "돼지국밥 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 7,000원 (공공데이터 기준).",
+    "rating": "구글 5/5 (3건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 10:00; 화요일: 오전 9:00 ~ 오후 10:00 …",
+    "menu": "돼지국밥 7,000원 (공공데이터 기준)",
+    "tel": "051-314-3063",
+    "mapUrl": "https://maps.google.com/?cid=11812964920975076452&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "사상구",
+    "badge": "착한가격 · 7,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "주례동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5 (3 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Sasang, Busan — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_77",
+    "city": "부산",
+    "name": "경주박가국밥",
+    "sub": "돼지국밥 · 부산광역시 기장군 정관읍 구연2로 18",
+    "price": 9000,
+    "priceText": "돼지국밥 9,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 돼지국밥 9,000원 (추정가 · 방문 전 확인).",
+    "rating": "구글 4.4/5 (19건)",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 10:00; 화요일: 오전 10:30 ~ 오후 10:00 …",
+    "menu": "돼지국밥 9,000원 (추정가)",
+    "tel": "051-742-0507",
+    "mapUrl": "https://maps.google.com/?cid=9756274247575342436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "기장군",
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "돼지국밥",
+    "dong": "정관읍",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5 (19 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Gijang, Busan — around ₩9,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "bs_78",
+    "city": "부산",
+    "name": "만복국밥",
+    "sub": "돼지국밥 · 부산광역시 기장군 기장읍 대라리 129-1",
+    "price": 9000,
+    "priceText": "돼지국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 4.2/5 (27건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 9:00; 화요일: 오전 9:00 ~ 오후 9:00 …",
+    "menu": "돼지국밥 9,000원 (공공데이터 기준)",
+    "tel": "051-722-4322",
+    "mapUrl": "https://maps.google.com/?cid=14139700113391711677&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "기장군",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "기장읍",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5 (27 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Gijang, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_79",
+    "city": "부산",
+    "name": "옥이네 국밥",
+    "sub": "돼지국밥 · 부산광역시 기장군 정관읍 정관8로 16-5",
+    "price": 8000,
+    "priceText": "돼지국밥 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 8,000원 (공공데이터 기준).",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:30 ~ 오후 11:00; 화요일: 오전 9:30 ~ 오후 11:00 …",
+    "menu": "돼지국밥 8,000원 (공공데이터 기준)",
+    "tel": "051-711-7689",
+    "mapUrl": "https://maps.google.com/?cid=7729694016440533199&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "기장군",
+    "badge": "착한가격 · 토 휴무",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "정관읍",
+    "closedDays": [
+      "sat"
+    ],
+    "cautionDays": [],
+    "enRating": "Google rating not listed",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Gijang, Busan — around ₩8,000 (Good Price Certified (gov)). Closed: Sat. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_80",
+    "city": "부산",
+    "name": "원산순대돼지국밥",
+    "sub": "돼지국밥 · 부산광역시 기장군 기장읍 대라리 129-1",
+    "price": 9000,
+    "priceText": "돼지국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 4.2/5 (27건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 9:00; 화요일: 오전 9:00 ~ 오후 9:00 …",
+    "menu": "돼지국밥 9,000원 (공공데이터 기준)",
+    "tel": "051-722-4322",
+    "mapUrl": "https://maps.google.com/?cid=14139700113391711677&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "기장군",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "기장읍",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5 (27 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Gijang, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_81",
+    "city": "부산",
+    "name": "조선국밥",
+    "sub": "돼지국밥 · 부산광역시 기장군 기장읍 동부리 427-5",
+    "price": 10000,
+    "priceText": "돼지국밥 10,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 10,000원 (공공데이터 기준).",
+    "rating": "구글 4.4/5 (35건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 9:30; 화요일: 오전 10:00 ~ 오후 9:30 …",
+    "menu": "돼지국밥 10,000원 (공공데이터 기준)",
+    "tel": "051-721-0999",
+    "mapUrl": "https://maps.google.com/?cid=7297992365704602982&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "기장군",
+    "badge": "착한가격 · 목 휴무",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "기장읍",
+    "closedDays": [
+      "thu"
+    ],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5 (35 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Gijang, Busan — around ₩10,000 (Good Price Certified (gov)). Closed: Thu. Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_82",
+    "city": "부산",
+    "name": "토박이돼지국밥",
+    "sub": "돼지국밥 · 부산광역시 기장군 기장읍 교리 351-10",
+    "price": 9000,
+    "priceText": "돼지국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 9,000원 (공공데이터 기준).",
+    "rating": "구글 5/5 (1건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "돼지국밥 9,000원 (공공데이터 기준)",
+    "tel": "051-723-0808",
+    "mapUrl": "https://maps.google.com/?cid=315184169346628893&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "기장군",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "기장읍",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5 (1 reviews)",
+    "enHours": "Hours not listed — check Google Maps",
+    "enSummary": "Busan Pork Soup in Gijang, Busan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "bs_83",
+    "city": "부산",
+    "name": "합천돼지국밥",
+    "sub": "돼지국밥 · 부산광역시 기장읍 청강리 333-2번지 상가 102호 기장군 부산광역시 KR",
+    "price": 8000,
+    "priceText": "돼지국밥 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 돼지국밥 8,000원 (공공데이터 기준).",
+    "rating": "구글 4.4/5 (122건)",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 9:30; 화요일: 오전 9:00 ~ 오후 9:30 …",
+    "menu": "돼지국밥 8,000원 (공공데이터 기준)",
+    "tel": "070-7375-6145",
+    "mapUrl": "https://maps.google.com/?cid=6521837909518245218&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "gu": "기장군",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "돼지국밥",
+    "dong": "청강리",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5 (122 reviews)",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "Busan Pork Soup in Gijang, Busan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
     "enStatus": "Good Price Certified (gov) · Verified open"
   }
 ]

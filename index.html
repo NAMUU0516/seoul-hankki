@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>국밥값 · 서울 한끼</title>
+  <title>국밥값 · 전국 한끼</title>
   <meta name="theme-color" content="#f3efe6" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="국밥값" />
@@ -98,19 +98,23 @@
 
     .lang-btn { appearance:none; border:1.5px solid var(--ink); background:#fffdf9; color:var(--ink); border-radius:999px; padding:4px 9px; font-size:11px; font-weight:800; cursor:pointer; }
     .lang-btn.en { background:var(--ink); color:#fff; }
+    .city-row { display:flex; gap:6px; margin-bottom:8px; }
+    .city-btn { appearance:none; border:1.5px solid var(--ink); background:#fffdf9; color:var(--ink); border-radius:999px; padding:5px 12px; font-size:12px; font-weight:800; cursor:pointer; }
+    .city-btn.active { background:var(--ink); color:#fff; }
   </style>
 </head>
 <body>
   <main class="app">
     <header class="receipt-head">
       <div class="head-top">
-        <h1 class="title" id="appTitle">국밥값 · 서울 한끼</h1>
+        <h1 class="title" id="appTitle">국밥값 · 전국 한끼</h1>
         <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
           <div class="count-pill mono" id="countPill">25개 구 · 162곳</div>
           <button class="lang-btn" id="langBtn" type="button" aria-label="Toggle language">EN</button>
         </div>
       </div>
       <div class="tagline" id="appTagline">국밥값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.</div>
+      <div class="city-row" id="cityNav" aria-label="도시 선택"></div>
       <div class="controls">
         <input class="search-box" id="searchInput" type="search" placeholder="상호·동네·메뉴 검색" />
         <button class="chip-btn rare" id="under10Btn" type="button">만원 아래만</button>
@@ -134,7 +138,9 @@
   <script>
     const DAYS = [{key:'mon',label:'월',en:'Mon'},{key:'tue',label:'화',en:'Tue'},{key:'wed',label:'수',en:'Wed'},{key:'thu',label:'목',en:'Thu'},{key:'fri',label:'금',en:'Fri'},{key:'sat',label:'토',en:'Sat'},{key:'sun',label:'일',en:'Sun'}];
     const GU_EN = {'종로구':'Jongno','중구':'Jung','마포구':'Mapo','용산구':'Yongsan','성동구':'Seongdong','광진구':'Gwangjin','동대문구':'Dongdaemun','중랑구':'Jungnang','성북구':'Seongbuk','강북구':'Gangbuk','노원구':'Nowon','도봉구':'Dobong','영등포구':'Yeongdeungpo','동작구':'Dongjak','관악구':'Gwanak','금천구':'Geumcheon','강남구':'Gangnam','서초구':'Seocho','송파구':'Songpa','강동구':'Gangdong','은평구':'Eunpyeong','서대문구':'Seodaemun','강서구':'Gangseo','양천구':'Yangcheon','구로구':'Guro'};
-    const guLabel = g => (LANG==='en' ? (GU_EN[g]||g) : g);
+    const BS_EN = {'중구':'Jung-gu','서구':'Seo-gu','동구':'Dong-gu','영도구':'Yeongdo','부산진구':'Busanjin','동래구':'Dongnae','남구':'Nam-gu','북구':'Buk-gu','해운대구':'Haeundae','사하구':'Saha','금정구':'Geumjeong','강서구':'Gangseo','연제구':'Yeonje','수영구':'Suyeong','사상구':'Sasang','기장군':'Gijang'};
+    const cityLabel = c => (LANG==='en' ? (c==='부산'?'Busan':'Seoul') : c);
+    const guLabel = g => (LANG==='en' ? ((activeCity==='부산'?BS_EN[g]:GU_EN[g])||GU_EN[g]||g) : g);
     function kindEn(k) {
       if (!k) return 'Gukbap';
       const pairs = [['수구레','Beef Tendon Soup'],['콩나물','Bean Sprout Soup'],['북어','Dried Pollock Soup'],['북엇','Dried Pollock Soup'],['돼지국밥','Pork Soup'],['돼지곰탕','Pork Gomtang'],['닭곰탕','Chicken Soup'],['뼈해장','Pork Spine Soup'],['감자탕','Pork Bone Stew'],['선지','Ox Blood Soup'],['내장탕','Tripe Soup'],['소머리','Beef Head Soup'],['육개장','Spicy Beef Soup'],['순대','Blood Sausage Soup'],['순댓','Blood Sausage Soup'],['설렁','Ox Bone Soup'],['설농','Ox Bone Soup'],['곰탕','Beef Bone Soup'],['해장','Hangover Soup'],['아침국밥','Morning Gukbap']];
@@ -143,7 +149,7 @@
     }
     let LANG = 'ko';
     try { if (localStorage.getItem('gukbap_lang') === 'en') LANG = 'en'; } catch(_) {}
-    let ALL_SHOPS = [], activeGu = 'all', onlyUnder10 = false, onlyOfficial = false, onlySaved = false, onlyVisited = false, query = '', dayIdx = 2;
+    let ALL_SHOPS = [], activeCity = '서울', activeGu = 'all', onlyUnder10 = false, onlyOfficial = false, onlySaved = false, onlyVisited = false, query = '', dayIdx = 2;
     const loadSet = k => { try { return new Set(JSON.parse(localStorage.getItem(k) || '[]')); } catch(_) { return new Set(); } };
     const saveSet = (k, s) => { try { localStorage.setItem(k, JSON.stringify([...s])); } catch(_) {} };
     const SAVED = loadSet('gukbap_saved');
@@ -153,7 +159,7 @@
       document.documentElement.lang = en ? 'en' : 'ko';
       const lb = document.getElementById('langBtn');
       if (lb) { lb.textContent = en ? '한국어' : 'EN'; lb.classList.toggle('en', en); }
-      document.getElementById('appTitle').textContent = en ? 'Seoul Gukbap Guide' : '국밥값 · 서울 한끼';
+      document.getElementById('appTitle').textContent = en ? 'Korea Gukbap Guide' : '국밥값 · 전국 한끼';
       document.getElementById('appTagline').textContent = en ? 'Real prices & honest notes across all 25 Seoul districts — no hype.' : '국밥값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.';
       document.getElementById('searchInput').placeholder = en ? 'Search name, district, menu' : '상호·동네·메뉴 검색';
       document.getElementById('under10Btn').textContent = en ? 'Under ₩10k' : '만원 아래만';
@@ -173,11 +179,21 @@
 
     const isOfficial = s => /미쉐린|백반기행|착한가격|백년가게|미래유산|모범음식점/.test((s.badge||'') + ' ' + (s.verdict||'') + ' ' + (s.sources||[]).map(x=>x.label).join(' '));
 
+    function buildCityNav() {
+      const cities = [...new Set(ALL_SHOPS.map(s => s.city || '서울'))];
+      const cn = document.getElementById('cityNav');
+      cn.innerHTML = cities.map(c => `<button class="city-btn ${activeCity===c?'active':''}" data-city="${c}" type="button">${cityLabel(c)} · ${ALL_SHOPS.filter(x=>(x.city||'서울')===c).length}</button>`).join('');
+      cn.querySelectorAll('.city-btn').forEach(b => b.addEventListener('click', () => {
+        activeCity = b.dataset.city; activeGu = 'all';
+        buildCityNav(); buildCityNav(); buildGuNav(); render();
+      }));
+    }
     function buildGuNav() {
-      const gus = [...new Set(ALL_SHOPS.map(s => s.gu))];
+      const cityShops = ALL_SHOPS.filter(s => (s.city || '서울') === activeCity);
+      const gus = [...new Set(cityShops.map(s => s.gu))];
       const nav = document.getElementById('guNav');
-      nav.innerHTML = `<button class="d-btn ${activeGu==='all'?'active':''}" data-gu="all" type="button">${LANG==='en'?'All':'전체'} · ${ALL_SHOPS.length}</button>` +
-        gus.map(g => `<button class="d-btn ${activeGu===g?'active':''}" data-gu="${g}" type="button">${guLabel(g)} · ${ALL_SHOPS.filter(x=>x.gu===g).length}</button>`).join('');
+      nav.innerHTML = `<button class="d-btn ${activeGu==='all'?'active':''}" data-gu="all" type="button">${LANG==='en'?'All':'전체'} · ${cityShops.length}</button>` +
+        gus.map(g => `<button class="d-btn ${activeGu===g?'active':''}" data-gu="${g}" type="button">${guLabel(g)} · ${cityShops.filter(x=>x.gu===g).length}</button>`).join('');
       nav.querySelectorAll('.d-btn').forEach(b => b.addEventListener('click', () => {
         nav.querySelectorAll('.d-btn').forEach(x=>x.classList.remove('active'));
         b.classList.add('active');
@@ -190,6 +206,7 @@
       const day = DAYS[dayIdx];
       const en = LANG === 'en'; syncLangUI(); document.getElementById('dayBtn').textContent = en ? day.en : day.label;
       let list = ALL_SHOPS.filter(s => {
+        if ((s.city || '서울') !== activeCity) return false;
         if (activeGu !== 'all' && s.gu !== activeGu) return false;
         if (onlyUnder10 && !(s.price > 0 && s.price < 10000)) return false;
         if (onlyOfficial && !isOfficial(s)) return false;
@@ -202,7 +219,7 @@
         return true;
       });
       list.sort((a,b) => ((a.closedDays.includes(day.key)?1:0)-(b.closedDays.includes(day.key)?1:0)) || ((a.price||999999)-(b.price||999999)));
-      document.getElementById('countPill').textContent = en ? `${activeGu==='all' ? '25 Districts' : guLabel(activeGu)} · ${list.length}` : `${activeGu==='all' ? '서울 25개 구' : activeGu} · ${list.length}곳`;
+      document.getElementById('countPill').textContent = en ? `${activeGu==='all' ? cityLabel(activeCity) : guLabel(activeGu)} · ${list.length}` : `${activeGu==='all' ? activeCity+' 전체' : activeGu} · ${list.length}곳`;
       syncMarkChips();
       document.getElementById('grid').innerHTML = list.map(p => {
         const isClosed = p.closedDays.includes(day.key), isC = !isClosed && p.cautionDays.includes(day.key);
@@ -226,9 +243,10 @@
     function openDetail(id) {
       const p = ALL_SHOPS.find(x => x.id === id); if (!p) return;
       const isKakaoDirect = p.mapUrl && p.mapUrl.includes('kakao.com');
-      const kakaoUrl = isKakaoDirect ? p.mapUrl : `https://map.kakao.com/?q=${encodeURIComponent(p.gu + ' ' + p.name)}`;
-      const naverUrl = `https://map.naver.com/p/search/${encodeURIComponent(p.gu + ' ' + p.name)}`;
-      const en = LANG === 'en'; const gmapBase = (p.mapUrl && p.mapUrl.includes('google.com')) ? p.mapUrl : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.gu + ' ' + p.name)}`; const gmapUrl = en ? (gmapBase + (gmapBase.includes('?')?'&':'?') + 'hl=en') : gmapBase;
+      const qLoc = `${p.city||'서울'} ${p.gu} ${p.name}`;
+      const kakaoUrl = isKakaoDirect ? p.mapUrl : `https://map.kakao.com/?q=${encodeURIComponent(qLoc)}`;
+      const naverUrl = `https://map.naver.com/p/search/${encodeURIComponent(qLoc)}`;
+      const en = LANG === 'en'; const gmapBase = (p.mapUrl && p.mapUrl.includes('google.com')) ? p.mapUrl : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(qLoc)}`; const gmapUrl = en ? (gmapBase + (gmapBase.includes('?')?'&':'?') + 'hl=en') : gmapBase;
       const hasPolle = (p.sources||[]).some(s => (s.url||'').includes('polle.com'));
       const srcHtml = (p.sources||[]).map((s,i) => `<a class="src-link ${i>0?'badge':''}" target="_blank" rel="noopener" href="${s.url}">${s.label}</a>`).join('');
       const callBtn = p.tel ? `<a class="act-btn" href="tel:${p.tel}">${en?"Call":"전화"}</a>` : `<span class="act-btn off">${en?"No Phone":"전화 미등록"}</span>`;
@@ -283,11 +301,11 @@
     document.getElementById('officialBtn').addEventListener('click', e => { onlyOfficial = !onlyOfficial; e.target.classList.toggle('active', onlyOfficial); render(); });
     document.getElementById('savedFilterBtn').addEventListener('click', () => { onlySaved = !onlySaved; render(); });
     document.getElementById('visitedFilterBtn').addEventListener('click', () => { onlyVisited = !onlyVisited; render(); });
-    document.getElementById('langBtn').addEventListener('click', () => { LANG = LANG==='en'?'ko':'en'; try{localStorage.setItem('gukbap_lang',LANG);}catch(_){} buildGuNav(); render(); });
+    document.getElementById('langBtn').addEventListener('click', () => { LANG = LANG==='en'?'ko':'en'; try{localStorage.setItem('gukbap_lang',LANG);}catch(_){} buildCityNav(); buildGuNav(); render(); });
     document.getElementById('dayBtn').addEventListener('click', () => { dayIdx = (dayIdx+1)%DAYS.length; render(); });
     document.getElementById('backdrop').addEventListener('click', e => { if (e.target.id==='backdrop') document.getElementById('backdrop').classList.remove('open'); });
 
-    fetch('data.json?v=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(d => { ALL_SHOPS = d; buildGuNav(); render(); });
+    fetch('data.json?v=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(d => { ALL_SHOPS = d; buildCityNav(); buildGuNav(); render(); });
   </script>
 </body>
 </html>
