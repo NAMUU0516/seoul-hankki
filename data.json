@@ -2477,5 +2477,691 @@
     "dong": "묵동·태릉입구",
     "closedDays": [],
     "cautionDays": []
+  },
+  {
+    "id": "off_jongno_0",
+    "name": "이문설농탕",
+    "sub": "설렁탕 · 공평동 · 서울 종로구 우정국로 38-13",
+    "price": 15000,
+    "priceText": "설농탕 15,000원 (특 18,000원)",
+    "trap": "서울시 허가 제1호 노포이자 백년가게·미쉐린 가이드 등재점. 다만 가격 대비 고기 양과 국물 온도가 펄펄 끓는 편은 아니라는 평이 함께 있음.",
+    "rating": "구글 4/5 (2677건)",
+    "verdict": "백년가게 · 미쉐린 가이드 서울 등재 (공식 확인)",
+    "hours": "월~토 08:00~15:00 / 16:30~21:00 · 일 20:00 마감",
+    "menu": "설농탕 15,000원 · 도가니탕 18,000원 · 머리탕 17,000원",
+    "tel": "02-733-6526",
+    "mapUrl": "https://place.map.kakao.com/24725293",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/imun-seolnongtang",
+        "label": "미쉐린 가이드 ↗"
+      },
+      {
+        "url": "https://map.ddoyong.com/store/%EC%9D%B4%EB%AC%B8%EC%84%A4%EB%86%8D%ED%83%95-%EC%A2%85%EB%A1%9C%EA%B5%AC/",
+        "label": "백년가게(또가게) ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "1904년 노포 · 백년가게",
+    "badgeKind": "gap",
+    "kind": "설렁탕",
+    "dong": "공평동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_jongno_1",
+    "name": "청진옥",
+    "sub": "해장국 · 청진동 · 서울 종로구 종로3길 32",
+    "price": 12000,
+    "priceText": "한우 해장국 12,000원 (특 15,000원)",
+    "trap": "1937년 개업 · 서울미래유산(2013)·오래가게(2024). 선지가 기본으로 들어가니 부담스러우면 주문 시 빼 달라고 요청하면 됨. 특해장국은 3,000원 차이.",
+    "rating": "구글 3.9/5 (3804건)",
+    "verdict": "서울미래유산 · 오래가게 · 모범음식점 (공식 확인)",
+    "hours": "매일 06:00~22:00 (라스트오더 21:30)",
+    "menu": "한우 해장국 12,000원 · 특 15,000원 · 모듬수육 35,000원",
+    "tel": "02-735-1690",
+    "mapUrl": "https://place.map.kakao.com/27540102",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://www.cheongjinok.com/menu",
+        "label": "공식 홈페이지 ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "1937년 · 서울미래유산",
+    "badgeKind": "gap",
+    "kind": "해장국",
+    "dong": "청진동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_jongno_2",
+    "name": "복코돼지",
+    "sub": "황태해장국 · 종로4가 · 서울 종로구 종로 232",
+    "price": 8000,
+    "priceText": "황태해장국 8,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 황태해장국 8,000원 확인.",
+    "rating": "구글 4.3/5 (8건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "황태해장국 8,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-2271-5989",
+    "mapUrl": "https://place.map.kakao.com/1012369166",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/종로구/",
+        "label": "착한가격(종로구) ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "황태해장국",
+    "dong": "종로4가",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_jongno_3",
+    "name": "이모네감자탕",
+    "sub": "뼈해장국 · 당주동 · 서울 종로구 새문안로9길 29-3",
+    "price": 10000,
+    "priceText": "뼈해장국 10,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 뼈해장국 10,000원 확인.",
+    "rating": "구글 4.1/5 (50건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "뼈해장국 10,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-733-7314",
+    "mapUrl": "https://place.map.kakao.com/16041769",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/종로구/",
+        "label": "착한가격(종로구) ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "착한가격 · 10,000원",
+    "badgeKind": "warn",
+    "kind": "뼈해장국",
+    "dong": "당주동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_jongno_4",
+    "name": "장원식당",
+    "sub": "우거지뼈해장국 · 창신동 · 서울 서대문구 모래내로 352",
+    "price": 9000,
+    "priceText": "우거지뼈해장국 9,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 우거지뼈해장국 9,000원 확인.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 오전 8:00 ~ 오후 5:00; 화요일: 오전 8:00 ~ 오후 5:00 …",
+    "menu": "우거지뼈해장국 9,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-394-2164",
+    "mapUrl": "https://place.map.kakao.com/27340288",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/종로구/",
+        "label": "착한가격(종로구) ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "착한가격 · 토 휴무",
+    "badgeKind": "warn",
+    "kind": "우거지뼈해장국",
+    "dong": "창신동",
+    "closedDays": [
+      "sat",
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "off_jongno_5",
+    "name": "전주콩나물국밥",
+    "sub": "콩나물국밥 · 종로1가 · 서울 종로구 자하문로 3",
+    "price": 7000,
+    "priceText": "콩나물국밥 7,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 콩나물국밥 7,000원 확인.",
+    "rating": "구글 4.6/5 (13건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 오전 6:00 ~ 오후 9:00; 화요일: 오전 6:00 ~ 오후 9:00 …",
+    "menu": "콩나물국밥 7,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "010-4108-0160",
+    "mapUrl": "https://place.map.kakao.com/15754965",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/종로구/",
+        "label": "착한가격(종로구) ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "착한가격 · 7,000원",
+    "badgeKind": "warn",
+    "kind": "콩나물국밥",
+    "dong": "종로1가",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_jongno_6",
+    "name": "흥진옥",
+    "sub": "뼈해장국 · 종로1가 · 서울 종로구 종로5길 19-12",
+    "price": 10000,
+    "priceText": "뼈해장국 10,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 뼈해장국 10,000원 확인.",
+    "rating": "구글 3.8/5 (113건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 오전 9:00 ~ 오후 3:00, 오후 5:00~10:00; 화요일: 오전 9:00 ~ 오후 3:00, 오후 5:00~10:00 …",
+    "menu": "뼈해장국 10,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-732-2214",
+    "mapUrl": "https://place.map.kakao.com/16445173",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/종로구/",
+        "label": "착한가격(종로구) ↗"
+      }
+    ],
+    "gu": "종로구",
+    "guKey": "jongno",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "뼈해장국",
+    "dong": "종로1가",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "off_junggu_7",
+    "name": "신한양 식당",
+    "sub": "해장국 · 중림동 · 서울 중구 청파로 453",
+    "price": 9000,
+    "priceText": "선지해장국 9,000원 (양선지 11,000원)",
+    "trap": "중기부 백년가게 공식 지정 · 선지해장국 9,000원. 뽈레 표본은 적음(2건: 좋음 1·별로 1 — 뼈해장국 비추천 의견 있음).",
+    "rating": "구글 5/5 (2건)",
+    "verdict": "백년가게 공식 지정 · 표본 적음 주의 (2명 중 좋다 1명, 뽈레)",
+    "hours": "월 10~14 · 화~금 10:30~21(15~17 브레이크) · 토 ~20 · 일 휴무",
+    "menu": "선지해장국 9,000원 · 양선지 11,000원 · 김치찌개 9,000원",
+    "tel": "02-364-6879",
+    "mapUrl": "https://place.map.kakao.com/15525329",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://polle.com/place/3u1o7b",
+        "label": "뽈레 원문 ↗"
+      },
+      {
+        "url": "https://map.ddoyong.com/store/%EC%8B%A0%ED%95%9C%EC%96%91-%EC%8B%9D%EB%8B%B9-%EC%A4%91%EA%B5%AC/",
+        "label": "백년가게(또가게) ↗"
+      }
+    ],
+    "gu": "중구",
+    "guKey": "junggu",
+    "badge": "백년가게 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "해장국",
+    "dong": "중림동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_mapo_8",
+    "name": "외양간",
+    "sub": "곰탕 · 상수동 · 서울 마포구 독막로18길 12",
+    "price": 11000,
+    "priceText": "곰탕 11,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 곰탕 11,000원 확인.",
+    "rating": "구글 4.4/5 (118건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 오후 12:00~11:00; 화요일: 오후 12:00~11:00 …",
+    "menu": "곰탕 11,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-3144-1888",
+    "mapUrl": "https://place.map.kakao.com/2131726669",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/마포구/",
+        "label": "착한가격(마포구) ↗"
+      }
+    ],
+    "gu": "마포구",
+    "guKey": "mapo",
+    "badge": "착한가격 · 11,000원",
+    "badgeKind": "warn",
+    "kind": "곰탕",
+    "dong": "상수동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_mapo_9",
+    "name": "참맛 닭곰탕",
+    "sub": "닭곰탕 · 망원동 · 서울 마포구 망원로8길 36",
+    "price": 8000,
+    "priceText": "닭곰탕 8,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 닭곰탕 8,000원 확인.",
+    "rating": "구글 4.9/5 (15건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 오전 10:30 ~ 오후 8:00; 화요일: 오전 10:30 ~ 오후 8:00 …",
+    "menu": "닭곰탕 8,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-336-9945",
+    "mapUrl": "https://place.map.kakao.com/20195980",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/마포구/",
+        "label": "착한가격(마포구) ↗"
+      }
+    ],
+    "gu": "마포구",
+    "guKey": "mapo",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "닭곰탕",
+    "dong": "망원동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_yongsan_10",
+    "name": "영광정육식당",
+    "sub": "곰탕 · 보광동 · 서울 용산구 서빙고로91나길 104",
+    "price": 9000,
+    "priceText": "곰탕 9,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 곰탕 9,000원 확인.",
+    "rating": "구글 4.3/5 (53건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "곰탕 9,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-798-2423",
+    "mapUrl": "https://place.map.kakao.com/16586939",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/용산구/",
+        "label": "착한가격(용산구) ↗"
+      }
+    ],
+    "gu": "용산구",
+    "guKey": "yongsan",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "곰탕",
+    "dong": "보광동",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "off_yongsan_11",
+    "name": "용대박",
+    "sub": "순대국 · 원효로 · 서울특별시 용산구 원효로41길 62 1 층",
+    "price": 8000,
+    "priceText": "순대국 8,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 순대국 8,000원 확인. (구글 지도에선 ‘용산대박집’으로 표기)",
+    "rating": "구글 4.5/5 (2건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 오전 11:00 ~ 오전 12:00; 화요일: 오전 11:00 ~ 오전 12:00 …",
+    "menu": "순대국 8,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-702-3008",
+    "mapUrl": "https://maps.google.com/?cid=10634253740020031455&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/용산구/",
+        "label": "착한가격(용산구) ↗"
+      }
+    ],
+    "gu": "용산구",
+    "guKey": "yongsan",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "원효로",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_yongsan_12",
+    "name": "콩양황군",
+    "sub": "황태콩나물해장국 · 청파동 · 서울특별시 용산구 서계동 223 11번지 1층",
+    "price": 9000,
+    "priceText": "황태콩나물해장국 9,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 황태콩나물해장국 9,000원 확인.",
+    "rating": "구글 4.9/5 (8건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "황태콩나물해장국 9,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-6369-4023",
+    "mapUrl": "https://maps.google.com/?cid=13431125915872195318&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/용산구/",
+        "label": "착한가격(용산구) ↗"
+      }
+    ],
+    "gu": "용산구",
+    "guKey": "yongsan",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "황태콩나물해장국",
+    "dong": "청파동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_seongdong_13",
+    "name": "소문난순대국왕족발",
+    "sub": "순대국 · 마장동 · 서울특별시 용답동 47-1번지 1층 성동구 서울특별시 KR",
+    "price": 8000,
+    "priceText": "순대국 8,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 순대국 8,000원 확인.",
+    "rating": "구글 4.2/5 (109건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 오전 10:30 ~ 오후 10:30; 화요일: 오전 10:30 ~ 오후 10:30 …",
+    "menu": "순대국 8,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-2244-0207",
+    "mapUrl": "https://maps.google.com/?cid=17446460841210856097&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/성동구/",
+        "label": "착한가격(성동구) ↗"
+      }
+    ],
+    "gu": "성동구",
+    "guKey": "seongdong",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "마장동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_gwangjin_14",
+    "name": "곰곰탕",
+    "sub": "돼지곰탕 · 중곡동 · 서울특별시 광진구 용마산로 128 1 층",
+    "price": 8500,
+    "priceText": "돼지곰탕 8,500원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 돼지곰탕 8,500원 확인.",
+    "rating": "구글 4.8/5 (14건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 오전 11:00 ~ 오후 8:00; 화요일: 오전 11:00 ~ 오후 8:00 …",
+    "menu": "돼지곰탕 8,500원 (공공데이터 기준 · 변동 가능)",
+    "tel": "050-71487-1216",
+    "mapUrl": "https://maps.google.com/?cid=6427216786811638457&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/광진구/",
+        "label": "착한가격(광진구) ↗"
+      }
+    ],
+    "gu": "광진구",
+    "guKey": "gwangjin",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "돼지곰탕",
+    "dong": "중곡동",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "off_ddm_15",
+    "name": "다옴감자탕양평해장국",
+    "sub": "뼈해장국 · 답십리동 · 서울특별시 동대문구 전농로 91",
+    "price": 9000,
+    "priceText": "뼈해장국 9,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 뼈해장국 9,000원 확인.",
+    "rating": "구글 4/5 (2건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "뼈해장국 9,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-2244-8500",
+    "mapUrl": "https://maps.google.com/?cid=13216229386840653005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동대문구/",
+        "label": "착한가격(동대문구) ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "뼈해장국",
+    "dong": "답십리동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_ddm_16",
+    "name": "버드나무순대국",
+    "sub": "순대국밥 · 이문동 · 서울특별시 동대문구 이문동 325-48",
+    "price": 9000,
+    "priceText": "순대국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 순대국밥 9,000원 확인.",
+    "rating": "구글 4/5 (34건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "순대국밥 9,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=10382873829918529166&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동대문구/",
+        "label": "착한가격(동대문구) ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "순대국밥",
+    "dong": "이문동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_ddm_17",
+    "name": "선이네순대국",
+    "sub": "순대국 · 이문동 · 서울특별시 동대문구 이문로28길 16호 1층",
+    "price": 9000,
+    "priceText": "순대국 9,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 순대국 9,000원 확인.",
+    "rating": "구글 5/5 (1건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 오전 10:00 ~ 오후 9:30; 화요일: 오전 10:00 ~ 오후 9:30 …",
+    "menu": "순대국 9,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-968-9168",
+    "mapUrl": "https://maps.google.com/?cid=14042393788758996959&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동대문구/",
+        "label": "착한가격(동대문구) ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "이문동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_ddm_18",
+    "name": "옛고을닭한마리",
+    "sub": "닭곰탕 · 용신동 · 서울특별시 동대문구 답십리동 465-5 1층",
+    "price": 9000,
+    "priceText": "닭곰탕 9,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 닭곰탕 9,000원 확인.",
+    "rating": "구글 4.7/5 (20건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "닭곰탕 9,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-2215-1316",
+    "mapUrl": "https://maps.google.com/?cid=3853976512827468845&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동대문구/",
+        "label": "착한가격(동대문구) ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "닭곰탕",
+    "dong": "용신동",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "off_ddm_19",
+    "name": "전주곰탕",
+    "sub": "소머리국밥 · 답십리동 · 서울특별시 답십리동 243-31번지 동대문구 서울특별시 KR",
+    "price": 10000,
+    "priceText": "소머리국밥 10,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 소머리국밥 10,000원 확인.",
+    "rating": "구글 4.5/5 (2건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "소머리국밥 10,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-2249-3399",
+    "mapUrl": "https://maps.google.com/?cid=12618689264707057029&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동대문구/",
+        "label": "착한가격(동대문구) ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "착한가격 · 10,000원",
+    "badgeKind": "warn",
+    "kind": "소머리국밥",
+    "dong": "답십리동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_ddm_20",
+    "name": "휘경할매순대국",
+    "sub": "순대국 · 휘경동 · 서울특별시 동대문구 휘경동 269-20",
+    "price": 9000,
+    "priceText": "순대국 9,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 순대국 9,000원 확인.",
+    "rating": "구글 3.5/5 (135건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "순대국 9,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-2247-1213",
+    "mapUrl": "https://maps.google.com/?cid=14830029702804870646&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동대문구/",
+        "label": "착한가격(동대문구) ↗"
+      }
+    ],
+    "gu": "동대문구",
+    "guKey": "ddm",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "휘경동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_jr_21",
+    "name": "뜨끈시원 국밥 엔 밀면",
+    "sub": "콩나물국밥 · 상봉동 · 서울특별시 중랑구 상봉로11길 31 KR 서울특별시 중랑구 면목동 74-18",
+    "price": 5500,
+    "priceText": "콩나물국밥 5,500원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 콩나물국밥 5,500원 확인. (구글 지도에선 ‘서울가야밀면’으로 표기 — 현장 간판·가격 사전 확인 권장)",
+    "rating": "구글 4.3/5 (7건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 오전 10:30 ~ 오후 8:30; 화요일: 오전 10:30 ~ 오후 8:30 …",
+    "menu": "콩나물국밥 5,500원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-433-4992",
+    "mapUrl": "https://maps.google.com/?cid=17935179817158455910&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/중랑구/",
+        "label": "착한가격(중랑구) ↗"
+      }
+    ],
+    "gu": "중랑구",
+    "guKey": "jr",
+    "badge": "착한가격 · 5,500원",
+    "badgeKind": "warn",
+    "kind": "콩나물국밥",
+    "dong": "상봉동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "off_jr_22",
+    "name": "소문난 황칠 순대국 왕족발",
+    "sub": "순대국밥 · 상봉동 · 서울특별시 중랑구 면목동 겸재로 217 1층",
+    "price": 9000,
+    "priceText": "순대국밥 9,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 순대국밥 9,000원 확인.",
+    "rating": "구글 4/5 (1건)",
+    "verdict": "착한가격 공식 지정 (구글 영업 중 확인)",
+    "hours": "월요일: 오전 10:30 ~ 오후 10:30; 화요일: 오전 10:30 ~ 오후 10:30 …",
+    "menu": "순대국밥 9,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-2138-0908",
+    "mapUrl": "https://maps.google.com/?cid=13520574357934262680&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/중랑구/",
+        "label": "착한가격(중랑구) ↗"
+      }
+    ],
+    "gu": "중랑구",
+    "guKey": "jr",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "순대국밥",
+    "dong": "상봉동",
+    "closedDays": [],
+    "cautionDays": []
   }
 ]
