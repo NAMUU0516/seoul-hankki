@@ -210,7 +210,7 @@
     document.getElementById('dayBtn').addEventListener('click', () => { dayIdx = (dayIdx+1)%DAYS.length; render(); });
     document.getElementById('backdrop').addEventListener('click', e => { if (e.target.id==='backdrop') document.getElementById('backdrop').classList.remove('open'); });
 
-    fetch('data.json').then(r => r.json()).then(d => { ALL_SHOPS = d; buildGuNav(); render(); });
+    fetch('data.json?v=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(d => { ALL_SHOPS = d; buildGuNav(); render(); });
   </script>
 </body>
 </html>
