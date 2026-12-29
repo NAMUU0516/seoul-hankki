@@ -3571,5 +3571,360 @@
     "dong": "창동",
     "closedDays": [],
     "cautionDays": []
+  },
+  {
+    "id": "sw4_yeongdeungpo_0",
+    "name": "삼거리먼지막순대국",
+    "sub": "순대국 · 서울특별시 영등포구 시흥대로185길 11 1층",
+    "price": 8000,
+    "priceText": "순대국 보통 8,000원 (따로 9,000 · 특 10,000)",
+    "trap": "1959년 개업 · 중기부 백년가게 + 모범음식점! 보통은 토렴(밥 말아 나옴), 따로는 밥 별도(+1,000원). 브레이크타임 없음, 매주 화요일 휴무.",
+    "rating": "구글 4.3/5 (1066건)",
+    "verdict": "백년가게 · 모범음식점 · 구글 4.3/5 (1,066건)",
+    "hours": "수~월 08:00~19:00 · 매주 화요일 휴무",
+    "menu": "순대국 보통 8,000원 · 따로 9,000원 · 특 10,000원 · 술국 10,000원",
+    "tel": "02-848-2469",
+    "mapUrl": "https://maps.google.com/?cid=3401758685642233254&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/store/%EB%8C%80%EB%A6%BC%EB%8F%99%EC%82%BC%EA%B1%B0%EB%A6%AC%EB%A8%BC%EC%A7%80%EB%A7%89%EC%88%9C%EB%8C%80%EA%B5%AD-%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC/",
+        "label": "백년가게(또가게) ↗"
+      }
+    ],
+    "gu": "영등포구",
+    "guKey": "yeongdeungpo",
+    "badge": "백년가게 · 화 휴무",
+    "badgeKind": "gap",
+    "kind": "순대국",
+    "dong": "시흥대로185길",
+    "closedDays": [
+      "tue"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "sw4_yeongdeungpo_2",
+    "name": "백진닭곰탕",
+    "sub": "닭곰탕 · 서울특별시 영등포구 의사당대로 38 101동 115호",
+    "price": 9500,
+    "priceText": "닭곰탕 9,500원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 닭곰탕 9,500원 확인. 구글 영업 중.",
+    "rating": "구글 4.8/5 (5건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 8:00 ~ 오후 2:50, 오후 5:00~7:30; 화요일: 오전 8:00 ~ 오후 3:00, 오후 5:00~7:30 …",
+    "menu": "닭곰탕 9,500원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-782-1022",
+    "mapUrl": "https://maps.google.com/?cid=9116295296449644640&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/영등포구/",
+        "label": "공식명단(영등포구) ↗"
+      }
+    ],
+    "gu": "영등포구",
+    "guKey": "yeongdeungpo",
+    "badge": "착한가격 · 토 휴무",
+    "badgeKind": "warn",
+    "kind": "닭곰탕",
+    "dong": "의사당대로",
+    "closedDays": [
+      "sat",
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "sw4_yeongdeungpo_3",
+    "name": "진국설렁탕",
+    "sub": "설렁탕 · 서울특별시 영등포구 당산동6가 당산로46길 1",
+    "price": 10000,
+    "priceText": "설렁탕 10,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 설렁탕 10,000원 확인. 구글 영업 중.",
+    "rating": "구글 3.9/5 (190건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 10:00; 화요일: 오전 9:00 ~ 오후 10:00 …",
+    "menu": "설렁탕 10,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-2672-1666",
+    "mapUrl": "https://maps.google.com/?cid=4129199366742544697&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/영등포구/",
+        "label": "공식명단(영등포구) ↗"
+      }
+    ],
+    "gu": "영등포구",
+    "guKey": "yeongdeungpo",
+    "badge": "착한가격 · 10,000원",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "당산동6가",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "sw4_dongjak_5",
+    "name": "대가설렁탕",
+    "sub": "설렁탕 · 서울특별시 마포구 아현동 번지 1호 331-6 2층",
+    "price": 9000,
+    "priceText": "설렁탕 9,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 설렁탕 9,000원 확인. 구글 영업 중.",
+    "rating": "구글 4.2/5 (19건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "설렁탕 9,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=5604810773658600852&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동작구/",
+        "label": "공식명단(동작구) ↗"
+      }
+    ],
+    "gu": "동작구",
+    "guKey": "dongjak",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "아현동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "sw4_dongjak_6",
+    "name": "부자국밥",
+    "sub": "국밥 · 서울특별시 동작구 신대방제1동 685-7",
+    "price": 7000,
+    "priceText": "국밥 7,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 국밥 7,000원 확인. 구글 영업 중.",
+    "rating": "구글 4.7/5 (3건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 9:00; 화요일: 오전 10:00 ~ 오후 9:00 …",
+    "menu": "국밥 7,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "050-71330-2570",
+    "mapUrl": "https://maps.google.com/?cid=1719416353149163896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동작구/",
+        "label": "공식명단(동작구) ↗"
+      }
+    ],
+    "gu": "동작구",
+    "guKey": "dongjak",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "국밥",
+    "dong": "신대방제1동",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "sw4_dongjak_8",
+    "name": "정식당",
+    "sub": "콩나물국밥 · 서울특별시 동작구 흑석동 190-31",
+    "price": 7000,
+    "priceText": "콩나물국밥 7,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 콩나물국밥 7,000원 확인. 구글 영업 중.",
+    "rating": "구글 3.7/5 (3건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "콩나물국밥 7,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=11371412461128642928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동작구/",
+        "label": "공식명단(동작구) ↗"
+      }
+    ],
+    "gu": "동작구",
+    "guKey": "dongjak",
+    "badge": "착한가격 · 7,000원",
+    "badgeKind": "warn",
+    "kind": "콩나물국밥",
+    "dong": "흑석동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "sw4_dongjak_9",
+    "name": "홍가네 양평해장국",
+    "sub": "황태해장국 · 충청북도 충주시 목행동 610-6",
+    "price": 9000,
+    "priceText": "황태해장국 9,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 황태해장국 9,000원 확인. 구글 영업 중.",
+    "rating": "구글 4.5/5 (33건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "황태해장국 9,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=7665100132527764576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/동작구/",
+        "label": "공식명단(동작구) ↗"
+      }
+    ],
+    "gu": "동작구",
+    "guKey": "dongjak",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "황태해장국",
+    "dong": "목행동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "sw4_gwanak_11",
+    "name": "복숙이순대국",
+    "sub": "순대국 · 서울특별시 관악구 신림동 1410-15",
+    "price": 9000,
+    "priceText": "순대국 9,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 순대국 9,000원 확인. 구글 영업 중.",
+    "rating": "구글 4.8/5 (9건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "순대국 9,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-885-2731",
+    "mapUrl": "https://maps.google.com/?cid=101997838279090637&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/관악구/",
+        "label": "공식명단(관악구) ↗"
+      }
+    ],
+    "gu": "관악구",
+    "guKey": "gwanak",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "신림동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "sw4_gwanak_13",
+    "name": "전주식당",
+    "sub": "내장탕 · 서울특별시 관악구 신림동 신림로66길 20",
+    "price": 7000,
+    "priceText": "내장탕 7,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 내장탕 7,000원 확인. 구글 영업 중.",
+    "rating": "구글 4/5 (264건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 8:00 ~ 오후 10:30; 화요일: 오전 8:00 ~ 오후 10:30 …",
+    "menu": "내장탕 7,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-887-5284",
+    "mapUrl": "https://maps.google.com/?cid=6297969778785998551&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/관악구/",
+        "label": "공식명단(관악구) ↗"
+      }
+    ],
+    "gu": "관악구",
+    "guKey": "gwanak",
+    "badge": "착한가격 · 7,000원",
+    "badgeKind": "warn",
+    "kind": "내장탕",
+    "dong": "신림동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "sw4_geumcheon_16",
+    "name": "송가네밥상",
+    "sub": "육개장 · 서울특별시 독산동 1014-11번지 금천구 서울특별시 KR",
+    "price": 7000,
+    "priceText": "육개장 7,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 육개장 7,000원 확인. 구글 영업 중.",
+    "rating": "구글 4.4/5 (8건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "육개장 7,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-861-0453",
+    "mapUrl": "https://maps.google.com/?cid=16653702224688182193&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/금천구/",
+        "label": "공식명단(금천구) ↗"
+      }
+    ],
+    "gu": "금천구",
+    "guKey": "geumcheon",
+    "badge": "착한가격 · 7,000원",
+    "badgeKind": "warn",
+    "kind": "육개장",
+    "dong": "1014-11번지",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "sw4_geumcheon_17",
+    "name": "오천집",
+    "sub": "콩나물국밥 · 서울특별시 금천구 벚꽃로 244",
+    "price": 5000,
+    "priceText": "콩나물국밥 5,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 콩나물국밥 5,000원 확인. 구글 영업 중.",
+    "rating": "구글 4.9/5 (42건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "콩나물국밥 5,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-6952-5025",
+    "mapUrl": "https://maps.google.com/?cid=13671514340695392733&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/금천구/",
+        "label": "공식명단(금천구) ↗"
+      }
+    ],
+    "gu": "금천구",
+    "guKey": "geumcheon",
+    "badge": "착한가격 · 5,000원",
+    "badgeKind": "warn",
+    "kind": "콩나물국밥",
+    "dong": "벚꽃로",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "sw4_geumcheon_18",
+    "name": "조여사네집",
+    "sub": "순댓국 · 서울특별시 금천구 독산동 1001-14",
+    "price": 6000,
+    "priceText": "순댓국 6,000원",
+    "trap": "공식 지정(착한가격) · 공공데이터 기준 순댓국 6,000원 확인. 구글 영업 중.",
+    "rating": "구글 4.1/5 (13건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "순댓국 6,000원 (공공데이터 기준 · 변동 가능)",
+    "tel": "02-859-7418",
+    "mapUrl": "https://maps.google.com/?cid=4246813021023809395&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/금천구/",
+        "label": "공식명단(금천구) ↗"
+      }
+    ],
+    "gu": "금천구",
+    "guKey": "geumcheon",
+    "badge": "착한가격 · 6,000원",
+    "badgeKind": "warn",
+    "kind": "순댓국",
+    "dong": "독산동",
+    "closedDays": [],
+    "cautionDays": []
   }
 ]
