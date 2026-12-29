@@ -95,16 +95,22 @@
     .tile-marks { display:inline-flex; gap:3px; margin-left:auto; font-size:12px; }
     .chip-btn.saved-chip.active { background:#fff0c7; border-color:#b57b00; color:#6b4600; }
     .chip-btn.visited-chip.active { background:#dcf0e3; border-color:#2b6e44; color:#1c4d2f; }
+
+    .lang-btn { appearance:none; border:1.5px solid var(--ink); background:#fffdf9; color:var(--ink); border-radius:999px; padding:4px 9px; font-size:11px; font-weight:800; cursor:pointer; }
+    .lang-btn.en { background:var(--ink); color:#fff; }
   </style>
 </head>
 <body>
   <main class="app">
     <header class="receipt-head">
       <div class="head-top">
-        <h1 class="title">국밥값 · 서울 한끼</h1>
-        <div class="count-pill mono" id="countPill">25개 구 · 162곳</div>
+        <h1 class="title" id="appTitle">국밥값 · 서울 한끼</h1>
+        <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
+          <div class="count-pill mono" id="countPill">25개 구 · 162곳</div>
+          <button class="lang-btn" id="langBtn" type="button" aria-label="Toggle language">EN</button>
+        </div>
       </div>
-      <div class="tagline">국밥값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.</div>
+      <div class="tagline" id="appTagline">국밥값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.</div>
       <div class="controls">
         <input class="search-box" id="searchInput" type="search" placeholder="상호·동네·메뉴 검색" />
         <button class="chip-btn rare" id="under10Btn" type="button">만원 아래만</button>
@@ -119,23 +125,49 @@
       <button class="day-btn" id="dayBtn" type="button">수</button>
     </div>
     <section class="grid" id="grid" aria-label="국밥 목록"></section>
-    <footer class="foot">
+    <footer class="foot" id="appFoot">
       <b>기준 안내</b> · 첫 화면 배지는 휴무·영업시간·가격·온도차 등 객관적 사실만 표기하고, 주관적 호불호는 상세창 안에 호평과 함께 균형 있게 담았습니다.<br />
       행안부 <b>착한가격업소</b> · 중기부 <b>백년가게</b> · 서울시 <b>서울미래유산</b> 전수 대조분까지 <b>서울 25개 구 전체</b>를 담았습니다. <b>📌 찜 · 👣 가봤어요</b>는 로그인 없이 내 폰에만 저장돼요. (오픈 직전 <b>피클☆</b> 확인 예정)
     </footer>
   </main>
   <div class="backdrop" id="backdrop" role="dialog" aria-modal="true"><div class="sheet" id="sheetBody"></div></div>
   <script>
-    const DAYS = [{key:'mon',label:'월'},{key:'tue',label:'화'},{key:'wed',label:'수'},{key:'thu',label:'목'},{key:'fri',label:'금'},{key:'sat',label:'토'},{key:'sun',label:'일'}];
+    const DAYS = [{key:'mon',label:'월',en:'Mon'},{key:'tue',label:'화',en:'Tue'},{key:'wed',label:'수',en:'Wed'},{key:'thu',label:'목',en:'Thu'},{key:'fri',label:'금',en:'Fri'},{key:'sat',label:'토',en:'Sat'},{key:'sun',label:'일',en:'Sun'}];
+    const GU_EN = {'종로구':'Jongno','중구':'Jung','마포구':'Mapo','용산구':'Yongsan','성동구':'Seongdong','광진구':'Gwangjin','동대문구':'Dongdaemun','중랑구':'Jungnang','성북구':'Seongbuk','강북구':'Gangbuk','노원구':'Nowon','도봉구':'Dobong','영등포구':'Yeongdeungpo','동작구':'Dongjak','관악구':'Gwanak','금천구':'Geumcheon','강남구':'Gangnam','서초구':'Seocho','송파구':'Songpa','강동구':'Gangdong','은평구':'Eunpyeong','서대문구':'Seodaemun','강서구':'Gangseo','양천구':'Yangcheon','구로구':'Guro'};
+    const guLabel = g => (LANG==='en' ? (GU_EN[g]||g) : g);
+    function kindEn(k) {
+      if (!k) return 'Gukbap';
+      const pairs = [['수구레','Beef Tendon Soup'],['콩나물','Bean Sprout Soup'],['북어','Dried Pollock Soup'],['북엇','Dried Pollock Soup'],['돼지국밥','Pork Soup'],['돼지곰탕','Pork Gomtang'],['닭곰탕','Chicken Soup'],['뼈해장','Pork Spine Soup'],['감자탕','Pork Bone Stew'],['선지','Ox Blood Soup'],['내장탕','Tripe Soup'],['소머리','Beef Head Soup'],['육개장','Spicy Beef Soup'],['순대','Blood Sausage Soup'],['순댓','Blood Sausage Soup'],['설렁','Ox Bone Soup'],['설농','Ox Bone Soup'],['곰탕','Beef Bone Soup'],['해장','Hangover Soup'],['아침국밥','Morning Gukbap']];
+      for (const [ko, en] of pairs) if (k.includes(ko)) return en;
+      return 'Gukbap';
+    }
+    let LANG = 'ko';
+    try { if (localStorage.getItem('gukbap_lang') === 'en') LANG = 'en'; } catch(_) {}
     let ALL_SHOPS = [], activeGu = 'all', onlyUnder10 = false, onlyOfficial = false, onlySaved = false, onlyVisited = false, query = '', dayIdx = 2;
     const loadSet = k => { try { return new Set(JSON.parse(localStorage.getItem(k) || '[]')); } catch(_) { return new Set(); } };
     const saveSet = (k, s) => { try { localStorage.setItem(k, JSON.stringify([...s])); } catch(_) {} };
     const SAVED = loadSet('gukbap_saved');
     const VISITED = loadSet('gukbap_visited');
+    function syncLangUI() {
+      const en = LANG === 'en';
+      document.documentElement.lang = en ? 'en' : 'ko';
+      const lb = document.getElementById('langBtn');
+      if (lb) { lb.textContent = en ? '한국어' : 'EN'; lb.classList.toggle('en', en); }
+      document.getElementById('appTitle').textContent = en ? 'Seoul Gukbap Guide' : '국밥값 · 서울 한끼';
+      document.getElementById('appTagline').textContent = en ? 'Real prices & honest notes across all 25 Seoul districts — no hype.' : '국밥값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.';
+      document.getElementById('searchInput').placeholder = en ? 'Search name, district, menu' : '상호·동네·메뉴 검색';
+      document.getElementById('under10Btn').textContent = en ? 'Under ₩10k' : '만원 아래만';
+      document.getElementById('officialBtn').textContent = en ? 'Official' : '공식 지정만';
+      document.getElementById('stripNote').textContent = en ? 'Cheapest first · Closed at bottom' : '싼 순서 정렬 · 휴무는 맨 아래';
+      document.getElementById('appFoot').innerHTML = en
+        ? '<b>Note</b> · Front badges show objective facts only (hours, holidays, price). <b>📌 Save · 👣 Visited</b> stay privately on your phone with no login required. Tap <b>Google Maps ↗</b> for English directions &amp; reviews.'
+        : '<b>기준 안내</b> · 첫 화면 배지는 휴무·영업시간·가격·온도차 등 객관적 사실만 표기하고, 주관적 호불호는 상세창 안에 호평과 함께 균형 있게 담았습니다.<br />행안부 <b>착한가격업소</b> · 중기부 <b>백년가게</b> · 서울시 <b>서울미래유산</b> 전수 대조분까지 <b>서울 25개 구 전체</b>를 담았습니다. <b>📌 찜 · 👣 가봤어요</b>는 로그인 없이 내 폰에만 저장돼요. (오픈 직전 <b>피클☆</b> 확인 예정)';
+    }
     function syncMarkChips() {
+      const en = LANG === 'en';
       const sb = document.getElementById('savedFilterBtn'), vb = document.getElementById('visitedFilterBtn');
-      if (sb) { sb.textContent = `📌 찜 ${SAVED.size}`; sb.classList.toggle('active', onlySaved); }
-      if (vb) { vb.textContent = `👣 다녀옴 ${VISITED.size}`; vb.classList.toggle('active', onlyVisited); }
+      if (sb) { sb.textContent = en ? `📌 Saved ${SAVED.size}` : `📌 찜 ${SAVED.size}`; sb.classList.toggle('active', onlySaved); }
+      if (vb) { vb.textContent = en ? `👣 Visited ${VISITED.size}` : `👣 다녀옴 ${VISITED.size}`; vb.classList.toggle('active', onlyVisited); }
     }
     try { const wd = new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',weekday:'short'}).format(new Date()); const m={Mon:0,Tue:1,Wed:2,Thu:3,Fri:4,Sat:5,Sun:6}; if(wd in m) dayIdx=m[wd]; } catch(_){}
 
@@ -144,8 +176,8 @@
     function buildGuNav() {
       const gus = [...new Set(ALL_SHOPS.map(s => s.gu))];
       const nav = document.getElementById('guNav');
-      nav.innerHTML = `<button class="d-btn active" data-gu="all" type="button">전체 · ${ALL_SHOPS.length}</button>` +
-        gus.map(g => `<button class="d-btn" data-gu="${g}" type="button">${g} · ${ALL_SHOPS.filter(x=>x.gu===g).length}</button>`).join('');
+      nav.innerHTML = `<button class="d-btn ${activeGu==='all'?'active':''}" data-gu="all" type="button">${LANG==='en'?'All':'전체'} · ${ALL_SHOPS.length}</button>` +
+        gus.map(g => `<button class="d-btn ${activeGu===g?'active':''}" data-gu="${g}" type="button">${guLabel(g)} · ${ALL_SHOPS.filter(x=>x.gu===g).length}</button>`).join('');
       nav.querySelectorAll('.d-btn').forEach(b => b.addEventListener('click', () => {
         nav.querySelectorAll('.d-btn').forEach(x=>x.classList.remove('active'));
         b.classList.add('active');
@@ -156,7 +188,7 @@
 
     function render() {
       const day = DAYS[dayIdx];
-      document.getElementById('dayBtn').textContent = day.label;
+      const en = LANG === 'en'; syncLangUI(); document.getElementById('dayBtn').textContent = en ? day.en : day.label;
       let list = ALL_SHOPS.filter(s => {
         if (activeGu !== 'all' && s.gu !== activeGu) return false;
         if (onlyUnder10 && !(s.price > 0 && s.price < 10000)) return false;
@@ -170,24 +202,24 @@
         return true;
       });
       list.sort((a,b) => ((a.closedDays.includes(day.key)?1:0)-(b.closedDays.includes(day.key)?1:0)) || ((a.price||999999)-(b.price||999999)));
-      document.getElementById('countPill').textContent = `${activeGu==='all' ? '서울 25개 구' : activeGu} · ${list.length}곳`;
+      document.getElementById('countPill').textContent = en ? `${activeGu==='all' ? '25 Districts' : guLabel(activeGu)} · ${list.length}` : `${activeGu==='all' ? '서울 25개 구' : activeGu} · ${list.length}곳`;
       syncMarkChips();
       document.getElementById('grid').innerHTML = list.map(p => {
         const isClosed = p.closedDays.includes(day.key), isC = !isClosed && p.cautionDays.includes(day.key);
         let b = p.badge, bc = p.badgeKind;
-        if (isClosed) { b = day.label + ' 휴무! 헛걸음'; bc = 'closed'; }
+        if (isClosed) { b = en ? `Closed ${day.en}` : day.label + ' 휴무! 헛걸음'; bc = 'closed'; }
         else if (isC) { b = day.label + ' 주의 · ' + p.badge; }
-        const off = isOfficial(p) ? '<span class="official-dot">공식</span>' : '';
+        const off = isOfficial(p) ? `<span class="official-dot">${en?'Official':'공식'}</span>` : '';
         return `<button class="tile ${isClosed?'closed-today':''}" type="button" data-id="${p.id}">
           <div>
-            <div class="gu-row"><span class="gu-chip">${p.gu}</span>${off}<span class="tile-marks">${SAVED.has(p.id)?'📌':''}${VISITED.has(p.id)?'👣':''}</span></div>
-            <div class="price-main mono">${p.price.toLocaleString('ko-KR')}<span class="price-unit">원</span></div>
-            <div class="tile-sub">${p.kind} · ${p.dong}</div>
+            <div class="gu-row"><span class="gu-chip">${guLabel(p.gu)}</span>${off}<span class="tile-marks">${SAVED.has(p.id)?'📌':''}${VISITED.has(p.id)?'👣':''}</span></div>
+            <div class="price-main mono">${en ? '₩'+p.price.toLocaleString('en-US') : p.price.toLocaleString('ko-KR')+'<span class="price-unit">원</span>'}</div>
+            <div class="tile-sub">${en ? kindEn(p.kind) : p.kind+' · '+p.dong}</div>
             <div class="trap-pill ${bc}">${b}</div>
           </div>
           <div class="tile-bottom"><div class="tile-name">${p.name}</div></div>
         </button>`;
-      }).join('') || '<div style="grid-column:1/-1;text-align:center;padding:36px 12px;color:#6b6357;font-weight:700;">조건에 맞는 국밥집이 없어요.</div>';
+      }).join('') || '<div style="grid-column:1/-1;text-align:center;padding:36px 12px;color:#6b6357;font-weight:700;">${en?"No matching spots found.":"조건에 맞는 국밥집이 없어요."}</div>';
       document.querySelectorAll('.tile').forEach(btn => btn.addEventListener('click', () => openDetail(btn.dataset.id)));
     }
 
@@ -196,42 +228,42 @@
       const isKakaoDirect = p.mapUrl && p.mapUrl.includes('kakao.com');
       const kakaoUrl = isKakaoDirect ? p.mapUrl : `https://map.kakao.com/?q=${encodeURIComponent(p.gu + ' ' + p.name)}`;
       const naverUrl = `https://map.naver.com/p/search/${encodeURIComponent(p.gu + ' ' + p.name)}`;
-      const gmapUrl = (p.mapUrl && p.mapUrl.includes('google.com')) ? p.mapUrl : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.gu + ' ' + p.name)}`;
+      const en = LANG === 'en'; const gmapBase = (p.mapUrl && p.mapUrl.includes('google.com')) ? p.mapUrl : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.gu + ' ' + p.name)}`; const gmapUrl = en ? (gmapBase + (gmapBase.includes('?')?'&':'?') + 'hl=en') : gmapBase;
       const hasPolle = (p.sources||[]).some(s => (s.url||'').includes('polle.com'));
       const srcHtml = (p.sources||[]).map((s,i) => `<a class="src-link ${i>0?'badge':''}" target="_blank" rel="noopener" href="${s.url}">${s.label}</a>`).join('');
-      const callBtn = p.tel ? `<a class="act-btn" href="tel:${p.tel}">전화</a>` : `<span class="act-btn off">전화 미등록</span>`;
+      const callBtn = p.tel ? `<a class="act-btn" href="tel:${p.tel}">${en?"Call":"전화"}</a>` : `<span class="act-btn off">${en?"No Phone":"전화 미등록"}</span>`;
       document.getElementById('sheetBody').innerHTML = `
         <div class="sheet-head">
           <div style="min-width:0;flex:1 1 auto;"><h2 class="sheet-title">${p.name}</h2><div class="sheet-sub">${p.gu} · ${p.sub}</div></div>
           <button class="close-btn" type="button" id="closeSheet" aria-label="닫기">×</button>
         </div>
-        <div class="warn-hero"><div class="warn-k">이 집의 배신 / 현실 포인트</div><div class="warn-v">${p.trap}</div></div>
+        <div class="warn-hero"><div class="warn-k">${en?"Heads-up / Reality Check":"이 집의 배신 / 현실 포인트"}</div><div class="warn-v">${p.trap}</div></div>
         <div class="ledger">
-          <div class="l-row"><span class="l-k">대표 가격</span><span class="l-v mono">${p.priceText}</span></div>
-          <div class="l-row"><span class="l-k">별점 온도차</span><span class="l-v">${p.rating}</span></div>
-          <div class="l-row"><span class="l-k">현실 반응</span><span class="l-v">${p.verdict}</span></div>
-          <div class="l-row"><span class="l-k">영업시간</span><span class="l-v">${p.hours}</span></div>
-          <div class="l-row"><span class="l-k">메뉴·참고</span><span class="l-v">${p.menu}</span></div>
+          <div class="l-row"><span class="l-k">${en?"Price":"대표 가격"}</span><span class="l-v mono">${p.priceText}</span></div>
+          <div class="l-row"><span class="l-k">${en?"Rating":"별점 온도차"}</span><span class="l-v">${p.rating}</span></div>
+          <div class="l-row"><span class="l-k">${en?"Status":"현실 반응"}</span><span class="l-v">${p.verdict}</span></div>
+          <div class="l-row"><span class="l-k">${en?"Hours":"영업시간"}</span><span class="l-v">${p.hours}</span></div>
+          <div class="l-row"><span class="l-k">${en?"Menu / Note":"메뉴·참고"}</span><span class="l-v">${p.menu}</span></div>
         </div>
         <div class="mark-row">
-          <button class="mark-btn saved ${SAVED.has(p.id)?'on':''}" type="button" id="toggleSaveBtn">${SAVED.has(p.id)?'📌 찜해 둠':'📌 찜하기'}</button>
-          <button class="mark-btn visited ${VISITED.has(p.id)?'on':''}" type="button" id="toggleVisitBtn">${VISITED.has(p.id)?'👣 다녀왔어요':'👣 가봤어요'}</button>
+          <button class="mark-btn saved ${SAVED.has(p.id)?'on':''}" type="button" id="toggleSaveBtn">${SAVED.has(p.id)?(en?'📌 Saved':'📌 찜해 둠'):(en?'📌 Save':'📌 찜하기')}</button>
+          <button class="mark-btn visited ${VISITED.has(p.id)?'on':''}" type="button" id="toggleVisitBtn">${VISITED.has(p.id)?(en?'👣 Visited':'👣 다녀왔어요'):(en?'👣 Check-in':'👣 가봤어요')}</button>
         </div>
         <div class="verify-row">
-          <a class="act-btn kakao" target="_blank" rel="noopener" href="${kakaoUrl}">카카오맵</a>
-          <a class="act-btn naver" target="_blank" rel="noopener" href="${naverUrl}">네이버</a>
+          <a class="act-btn kakao" target="_blank" rel="noopener" href="${kakaoUrl}">${en?"Kakao Map":"카카오맵"}</a>
+          <a class="act-btn naver" target="_blank" rel="noopener" href="${naverUrl}">${en?"Naver":"네이버"}</a>
           ${callBtn}
         </div>
         <div class="source-box">
-          <div class="source-links"><span class="source-label">출처</span>${srcHtml}<a class="src-link badge" target="_blank" rel="noopener" href="${gmapUrl}">구글맵 ↗</a></div>
-          ${hasPolle ? '<div class="polle-note">뽈레 앱이 없으면 웹에선 사진이 제한돼요</div>' : ''}
+          <div class="source-links"><span class="source-label">${en?"Sources":"출처"}</span>${srcHtml}<a class="src-link badge" target="_blank" rel="noopener" href="${gmapUrl}">${en?"Google Maps ↗":"구글맵 ↗"}</a></div>
+          ${hasPolle ? '<div class="polle-note">${en?"Polle app needed for full photos on mobile":"뽈레 앱이 없으면 웹에선 사진이 제한돼요"}</div>' : ''}
         </div>`;
       document.getElementById('toggleSaveBtn').addEventListener('click', e => {
         if (SAVED.has(p.id)) SAVED.delete(p.id); else SAVED.add(p.id);
         saveSet('gukbap_saved', SAVED);
         const on = SAVED.has(p.id);
         e.currentTarget.classList.toggle('on', on);
-        e.currentTarget.textContent = on ? '📌 찜해 둠' : '📌 찜하기';
+        e.currentTarget.textContent = on ? (en?'📌 Saved':'📌 찜해 둠') : (en?'📌 Save':'📌 찜하기');
         render();
       });
       document.getElementById('toggleVisitBtn').addEventListener('click', e => {
@@ -239,7 +271,7 @@
         saveSet('gukbap_visited', VISITED);
         const on = VISITED.has(p.id);
         e.currentTarget.classList.toggle('on', on);
-        e.currentTarget.textContent = on ? '👣 다녀왔어요' : '👣 가봤어요';
+        e.currentTarget.textContent = on ? (en?'👣 Visited':'👣 다녀왔어요') : (en?'👣 Check-in':'👣 가봤어요');
         render();
       });
       document.getElementById('closeSheet').addEventListener('click', () => document.getElementById('backdrop').classList.remove('open'));
@@ -251,6 +283,7 @@
     document.getElementById('officialBtn').addEventListener('click', e => { onlyOfficial = !onlyOfficial; e.target.classList.toggle('active', onlyOfficial); render(); });
     document.getElementById('savedFilterBtn').addEventListener('click', () => { onlySaved = !onlySaved; render(); });
     document.getElementById('visitedFilterBtn').addEventListener('click', () => { onlyVisited = !onlyVisited; render(); });
+    document.getElementById('langBtn').addEventListener('click', () => { LANG = LANG==='en'?'ko':'en'; try{localStorage.setItem('gukbap_lang',LANG);}catch(_){} buildGuNav(); render(); });
     document.getElementById('dayBtn').addEventListener('click', () => { dayIdx = (dayIdx+1)%DAYS.length; render(); });
     document.getElementById('backdrop').addEventListener('click', e => { if (e.target.id==='backdrop') document.getElementById('backdrop').classList.remove('open'); });
 
