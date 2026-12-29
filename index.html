@@ -237,13 +237,13 @@
           <div style="min-width:0;flex:1 1 auto;"><h2 class="sheet-title">${p.name}</h2><div class="sheet-sub">${p.gu} · ${p.sub}</div></div>
           <button class="close-btn" type="button" id="closeSheet" aria-label="닫기">×</button>
         </div>
-        <div class="warn-hero"><div class="warn-k">${en?"Heads-up / Reality Check":"이 집의 배신 / 현실 포인트"}</div><div class="warn-v">${p.trap}</div></div>
+        <div class="warn-hero"><div class="warn-k">${en?"Heads-up / Reality Check":"이 집의 배신 / 현실 포인트"}</div><div class="warn-v">${en ? (p.enSummary||p.trap) : p.trap}</div></div>
         <div class="ledger">
-          <div class="l-row"><span class="l-k">${en?"Price":"대표 가격"}</span><span class="l-v mono">${p.priceText}</span></div>
-          <div class="l-row"><span class="l-k">${en?"Rating":"별점 온도차"}</span><span class="l-v">${p.rating}</span></div>
-          <div class="l-row"><span class="l-k">${en?"Status":"현실 반응"}</span><span class="l-v">${p.verdict}</span></div>
-          <div class="l-row"><span class="l-k">${en?"Hours":"영업시간"}</span><span class="l-v">${p.hours}</span></div>
-          <div class="l-row"><span class="l-k">${en?"Menu / Note":"메뉴·참고"}</span><span class="l-v">${p.menu}</span></div>
+          <div class="l-row"><span class="l-k">${en?"Price":"대표 가격"}</span><span class="l-v mono">${en ? `${kindEn(p.kind)} ₩${(p.price||0).toLocaleString("en-US")}` : p.priceText}</span></div>
+          <div class="l-row"><span class="l-k">${en?"Rating":"별점 온도차"}</span><span class="l-v">${en ? (p.enRating||p.rating) : p.rating}</span></div>
+          <div class="l-row"><span class="l-k">${en?"Status":"현실 반응"}</span><span class="l-v">${en ? (p.enStatus||p.verdict) : p.verdict}</span></div>
+          <div class="l-row"><span class="l-k">${en?"Hours":"영업시간"}</span><span class="l-v">${en ? (p.enHours||p.hours) : p.hours}</span></div>
+          <div class="l-row"><span class="l-k">${en?"Menu / Note":"메뉴·참고"}</span><span class="l-v">${en ? `Exact Korean name: ${p.name} (${guLabel(p.gu)}). Tap Google Maps below for full English reviews &amp; menu.` : p.menu}</span></div>
         </div>
         <div class="mark-row">
           <button class="mark-btn saved ${SAVED.has(p.id)?'on':''}" type="button" id="toggleSaveBtn">${SAVED.has(p.id)?(en?'📌 Saved':'📌 찜해 둠'):(en?'📌 Save':'📌 찜하기')}</button>
