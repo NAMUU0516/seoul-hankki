@@ -20,6 +20,7 @@
       --warn:#8a4300; --warn-bg:#fff2dc; --rare:#066a47; --rare-bg:#e7f6ef;
     }
     * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+    *, *::before, *::after { box-sizing: border-box; }
     html, body { margin:0; padding:0; width:100%; max-width:100%; overflow-x:hidden; background:var(--paper); color:var(--ink); font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif; font-size:15px; line-height:1.45; }
     .mono { font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace; font-variant-numeric:tabular-nums; }
     .app { width:100%; max-width:960px; margin:0 auto; padding:18px 14px 64px; }
@@ -99,7 +100,7 @@
     .lang-btn { appearance:none; border:1.5px solid var(--ink); background:#fffdf9; color:var(--ink); border-radius:999px; padding:4px 9px; font-size:11px; font-weight:800; cursor:pointer; }
     .lang-btn.en { background:var(--ink); color:#fff; }
     .city-row { display:flex; gap:6px; margin-bottom:8px; overflow-x:auto; scrollbar-width:none; } .city-row::-webkit-scrollbar{display:none;}
-    .city-btn { appearance:none; border:1.5px solid var(--ink); background:#fffdf9; color:var(--ink); border-radius:999px; padding:5px 12px; font-size:12px; font-weight:800; cursor:pointer; }
+    .city-btn { appearance:none; border:1.5px solid var(--ink); background:#fffdf9; color:var(--ink); border-radius:999px; padding:6px 12px; font-size:12px; font-weight:800; cursor:pointer; white-space:nowrap; flex-shrink:0; }
     .city-btn.active { background:var(--ink); color:#fff; }
   </style>
 </head>
@@ -186,7 +187,7 @@
     function buildCityNav() {
       const cities = [...new Set(ALL_SHOPS.map(s => s.city || '서울'))];
       const cn = document.getElementById('cityNav');
-      cn.innerHTML = cities.map(c => `<button class="city-btn ${activeCity===c?'active':''}" data-city="${c}" type="button">${cityLabel(c)} · ${ALL_SHOPS.filter(x=>(x.city||'서울')===c).length}</button>`).join('');
+      cn.innerHTML = cities.map(c => `<button class="city-btn ${activeCity===c?'active':''}" data-city="${c}" type="button">${cityLabel(c)} ${ALL_SHOPS.filter(x=>(x.city||'서울')===c).length}</button>`).join('');
       cn.querySelectorAll('.city-btn').forEach(b => b.addEventListener('click', () => {
         activeCity = b.dataset.city; activeGu = 'all';
         buildCityNav(); buildCityNav(); buildGuNav(); render();
@@ -196,7 +197,7 @@
       const cityShops = ALL_SHOPS.filter(s => (s.city || '서울') === activeCity);
       const gus = [...new Set(cityShops.map(s => s.gu))];
       const nav = document.getElementById('guNav');
-      nav.innerHTML = `<button class="d-btn ${activeGu==='all'?'active':''}" data-gu="all" type="button">${LANG==='en'?'All':'전체'} · ${cityShops.length}</button>` +
+      nav.innerHTML = `<button class="d-btn ${activeGu==='all'?'active':''}" data-gu="all" type="button">${LANG==='en'?cityLabel(activeCity)+' All':activeCity+' 전체'} · ${cityShops.length}</button>` +
         gus.map(g => `<button class="d-btn ${activeGu===g?'active':''}" data-gu="${g}" type="button">${guLabel(g)} · ${cityShops.filter(x=>x.gu===g).length}</button>`).join('');
       nav.querySelectorAll('.d-btn').forEach(b => b.addEventListener('click', () => {
         nav.querySelectorAll('.d-btn').forEach(x=>x.classList.remove('active'));
@@ -223,7 +224,7 @@
         return true;
       });
       list.sort((a,b) => ((a.closedDays.includes(day.key)?1:0)-(b.closedDays.includes(day.key)?1:0)) || ((a.price||999999)-(b.price||999999)));
-      document.getElementById('countPill').textContent = en ? `${activeGu==='all' ? cityLabel(activeCity) : guLabel(activeGu)} · ${list.length}` : `${activeGu==='all' ? activeCity+' 전체' : activeGu} · ${list.length}곳`;
+      document.getElementById('countPill').textContent = en ? `Total ${ALL_SHOPS.length} · ${list.length} shown` : `전국 ${ALL_SHOPS.length} · ${activeGu==='all'?activeCity:activeGu} ${list.length}곳`;
       syncMarkChips();
       document.getElementById('grid').innerHTML = list.map(p => {
         const isClosed = p.closedDays.includes(day.key), isC = !isClosed && p.cautionDays.includes(day.key);
