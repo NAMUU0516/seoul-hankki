@@ -2,7 +2,7 @@
   "name": "국밥값 · 서울 한끼",
   "short_name": "국밥값",
   "description": "국밥값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.",
-  "start_url": "/seoul-hankki/",
+  "start_url": "/seoul-hankki/?v=3",
   "scope": "/seoul-hankki/",
   "display": "standalone",
   "background_color": "#f3efe6",
