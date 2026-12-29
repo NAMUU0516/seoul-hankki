@@ -87,6 +87,14 @@
     .src-link { display:inline-block; color:var(--ink); text-decoration:none; border-bottom:1px solid var(--muted); padding-bottom:1px; }
     .src-link.badge { background:#efeae0; border:1px solid var(--rule); border-radius:4px; padding:2px 6px; font-size:11px; font-weight:800; }
     .polle-note { margin-top:6px; font-size:11px; color:var(--muted); }
+
+    .mark-row { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px; }
+    .mark-btn { appearance:none; border:1.5px solid var(--ink); background:#fffdf9; color:var(--ink); border-radius:10px; padding:10px 8px; font-size:13px; font-weight:800; cursor:pointer; }
+    .mark-btn.saved.on { background:#fff0c7; border-color:#b57b00; color:#6b4600; }
+    .mark-btn.visited.on { background:#dcf0e3; border-color:#2b6e44; color:#1c4d2f; }
+    .tile-marks { display:inline-flex; gap:3px; margin-left:auto; font-size:12px; }
+    .chip-btn.saved-chip.active { background:#fff0c7; border-color:#b57b00; color:#6b4600; }
+    .chip-btn.visited-chip.active { background:#dcf0e3; border-color:#2b6e44; color:#1c4d2f; }
   </style>
 </head>
 <body>
@@ -101,6 +109,8 @@
         <input class="search-box" id="searchInput" type="search" placeholder="상호·동네·메뉴 검색" />
         <button class="chip-btn rare" id="under10Btn" type="button">만원 아래만</button>
         <button class="chip-btn" id="officialBtn" type="button">공식 지정만</button>
+        <button class="chip-btn saved-chip" id="savedFilterBtn" type="button">📌 찜 0</button>
+        <button class="chip-btn visited-chip" id="visitedFilterBtn" type="button">👣 다녀옴 0</button>
       </div>
       <nav class="districts" id="guNav" aria-label="자치구 선택"></nav>
     </header>
@@ -111,13 +121,22 @@
     <section class="grid" id="grid" aria-label="국밥 목록"></section>
     <footer class="foot">
       <b>기준 안내</b> · 첫 화면 배지는 휴무·영업시간·가격·온도차 등 객관적 사실만 표기하고, 주관적 호불호는 상세창 안에 호평과 함께 균형 있게 담았습니다.<br />
-      행안부 <b>착한가격업소</b> · 중기부 <b>백년가게</b> · 서울시 <b>서울미래유산</b> 전수 대조분까지 <b>서울 25개 구 전체</b>를 담았습니다. 오픈 직전 <b>피클☆</b> 핀셋 전화 확인이 이어집니다.
+      행안부 <b>착한가격업소</b> · 중기부 <b>백년가게</b> · 서울시 <b>서울미래유산</b> 전수 대조분까지 <b>서울 25개 구 전체</b>를 담았습니다. <b>📌 찜 · 👣 가봤어요</b>는 로그인 없이 내 폰에만 저장돼요. (오픈 직전 <b>피클☆</b> 확인 예정)
     </footer>
   </main>
   <div class="backdrop" id="backdrop" role="dialog" aria-modal="true"><div class="sheet" id="sheetBody"></div></div>
   <script>
     const DAYS = [{key:'mon',label:'월'},{key:'tue',label:'화'},{key:'wed',label:'수'},{key:'thu',label:'목'},{key:'fri',label:'금'},{key:'sat',label:'토'},{key:'sun',label:'일'}];
-    let ALL_SHOPS = [], activeGu = 'all', onlyUnder10 = false, onlyOfficial = false, query = '', dayIdx = 2;
+    let ALL_SHOPS = [], activeGu = 'all', onlyUnder10 = false, onlyOfficial = false, onlySaved = false, onlyVisited = false, query = '', dayIdx = 2;
+    const loadSet = k => { try { return new Set(JSON.parse(localStorage.getItem(k) || '[]')); } catch(_) { return new Set(); } };
+    const saveSet = (k, s) => { try { localStorage.setItem(k, JSON.stringify([...s])); } catch(_) {} };
+    const SAVED = loadSet('gukbap_saved');
+    const VISITED = loadSet('gukbap_visited');
+    function syncMarkChips() {
+      const sb = document.getElementById('savedFilterBtn'), vb = document.getElementById('visitedFilterBtn');
+      if (sb) { sb.textContent = `📌 찜 ${SAVED.size}`; sb.classList.toggle('active', onlySaved); }
+      if (vb) { vb.textContent = `👣 다녀옴 ${VISITED.size}`; vb.classList.toggle('active', onlyVisited); }
+    }
     try { const wd = new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',weekday:'short'}).format(new Date()); const m={Mon:0,Tue:1,Wed:2,Thu:3,Fri:4,Sat:5,Sun:6}; if(wd in m) dayIdx=m[wd]; } catch(_){}
 
     const isOfficial = s => /미쉐린|백반기행|착한가격|백년가게|미래유산|모범음식점/.test((s.badge||'') + ' ' + (s.verdict||'') + ' ' + (s.sources||[]).map(x=>x.label).join(' '));
@@ -142,6 +161,8 @@
         if (activeGu !== 'all' && s.gu !== activeGu) return false;
         if (onlyUnder10 && !(s.price > 0 && s.price < 10000)) return false;
         if (onlyOfficial && !isOfficial(s)) return false;
+        if (onlySaved && !SAVED.has(s.id)) return false;
+        if (onlyVisited && !VISITED.has(s.id)) return false;
         if (query) {
           const hay = `${s.name} ${s.gu} ${s.dong} ${s.kind} ${s.menu} ${s.sub}`.toLowerCase();
           if (!hay.includes(query)) return false;
@@ -150,6 +171,7 @@
       });
       list.sort((a,b) => ((a.closedDays.includes(day.key)?1:0)-(b.closedDays.includes(day.key)?1:0)) || ((a.price||999999)-(b.price||999999)));
       document.getElementById('countPill').textContent = `${activeGu==='all' ? '서울 25개 구' : activeGu} · ${list.length}곳`;
+      syncMarkChips();
       document.getElementById('grid').innerHTML = list.map(p => {
         const isClosed = p.closedDays.includes(day.key), isC = !isClosed && p.cautionDays.includes(day.key);
         let b = p.badge, bc = p.badgeKind;
@@ -158,7 +180,7 @@
         const off = isOfficial(p) ? '<span class="official-dot">공식</span>' : '';
         return `<button class="tile ${isClosed?'closed-today':''}" type="button" data-id="${p.id}">
           <div>
-            <div class="gu-row"><span class="gu-chip">${p.gu}</span>${off}</div>
+            <div class="gu-row"><span class="gu-chip">${p.gu}</span>${off}<span class="tile-marks">${SAVED.has(p.id)?'📌':''}${VISITED.has(p.id)?'👣':''}</span></div>
             <div class="price-main mono">${p.price.toLocaleString('ko-KR')}<span class="price-unit">원</span></div>
             <div class="tile-sub">${p.kind} · ${p.dong}</div>
             <div class="trap-pill ${bc}">${b}</div>
@@ -191,6 +213,10 @@
           <div class="l-row"><span class="l-k">영업시간</span><span class="l-v">${p.hours}</span></div>
           <div class="l-row"><span class="l-k">메뉴·참고</span><span class="l-v">${p.menu}</span></div>
         </div>
+        <div class="mark-row">
+          <button class="mark-btn saved ${SAVED.has(p.id)?'on':''}" type="button" id="toggleSaveBtn">${SAVED.has(p.id)?'📌 찜해 둠':'📌 찜하기'}</button>
+          <button class="mark-btn visited ${VISITED.has(p.id)?'on':''}" type="button" id="toggleVisitBtn">${VISITED.has(p.id)?'👣 다녀왔어요':'👣 가봤어요'}</button>
+        </div>
         <div class="verify-row">
           <a class="act-btn kakao" target="_blank" rel="noopener" href="${kakaoUrl}">카카오맵</a>
           <a class="act-btn naver" target="_blank" rel="noopener" href="${naverUrl}">네이버</a>
@@ -200,6 +226,22 @@
           <div class="source-links"><span class="source-label">출처</span>${srcHtml}<a class="src-link badge" target="_blank" rel="noopener" href="${gmapUrl}">구글맵 ↗</a></div>
           ${hasPolle ? '<div class="polle-note">뽈레 앱이 없으면 웹에선 사진이 제한돼요</div>' : ''}
         </div>`;
+      document.getElementById('toggleSaveBtn').addEventListener('click', e => {
+        if (SAVED.has(p.id)) SAVED.delete(p.id); else SAVED.add(p.id);
+        saveSet('gukbap_saved', SAVED);
+        const on = SAVED.has(p.id);
+        e.currentTarget.classList.toggle('on', on);
+        e.currentTarget.textContent = on ? '📌 찜해 둠' : '📌 찜하기';
+        render();
+      });
+      document.getElementById('toggleVisitBtn').addEventListener('click', e => {
+        if (VISITED.has(p.id)) VISITED.delete(p.id); else VISITED.add(p.id);
+        saveSet('gukbap_visited', VISITED);
+        const on = VISITED.has(p.id);
+        e.currentTarget.classList.toggle('on', on);
+        e.currentTarget.textContent = on ? '👣 다녀왔어요' : '👣 가봤어요';
+        render();
+      });
       document.getElementById('closeSheet').addEventListener('click', () => document.getElementById('backdrop').classList.remove('open'));
       document.getElementById('backdrop').classList.add('open');
     }
@@ -207,6 +249,8 @@
     document.getElementById('searchInput').addEventListener('input', e => { query = e.target.value.trim().toLowerCase(); render(); });
     document.getElementById('under10Btn').addEventListener('click', e => { onlyUnder10 = !onlyUnder10; e.target.classList.toggle('active', onlyUnder10); render(); });
     document.getElementById('officialBtn').addEventListener('click', e => { onlyOfficial = !onlyOfficial; e.target.classList.toggle('active', onlyOfficial); render(); });
+    document.getElementById('savedFilterBtn').addEventListener('click', () => { onlySaved = !onlySaved; render(); });
+    document.getElementById('visitedFilterBtn').addEventListener('click', () => { onlyVisited = !onlyVisited; render(); });
     document.getElementById('dayBtn').addEventListener('click', () => { dayIdx = (dayIdx+1)%DAYS.length; render(); });
     document.getElementById('backdrop').addEventListener('click', e => { if (e.target.id==='backdrop') document.getElementById('backdrop').classList.remove('open'); });
 
