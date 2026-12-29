@@ -20,7 +20,7 @@
       --warn:#8a4300; --warn-bg:#fff2dc; --rare:#066a47; --rare-bg:#e7f6ef;
     }
     * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
-    html, body { margin:0; padding:0; width:100%; background:var(--paper); color:var(--ink); font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif; font-size:15px; line-height:1.45; }
+    html, body { margin:0; padding:0; width:100%; max-width:100%; overflow-x:hidden; background:var(--paper); color:var(--ink); font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif; font-size:15px; line-height:1.45; }
     .mono { font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace; font-variant-numeric:tabular-nums; }
     .app { width:100%; max-width:960px; margin:0 auto; padding:18px 14px 64px; }
     .receipt-head { background:var(--slip); border:1.5px solid var(--ink); border-radius:8px; padding:18px 16px 14px; margin-bottom:14px; }
@@ -63,10 +63,10 @@
     .backdrop { position:fixed; inset:0; background:rgba(20,18,15,0.52); display:none; align-items:flex-end; justify-content:center; z-index:50; }
     @media (min-width:640px) { .backdrop { align-items:center; padding:16px; } .sheet { border-radius:14px !important; border:2px solid var(--ink) !important; } }
     .backdrop.open { display:flex; }
-    .sheet { width:100%; max-width:540px; max-height:88vh; overflow-y:auto; background:var(--slip); border-top:2px solid var(--ink); border-radius:14px 14px 0 0; padding:18px 18px 26px; }
-    .sheet-head { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; padding-bottom:10px; border-bottom:1.5px dashed var(--dash); margin-bottom:12px; }
-    .sheet-title { font-size:21px; font-weight:900; margin:0; }
-    .sheet-sub { font-size:12px; color:var(--muted); margin-top:3px; }
+    .sheet { width:100%; max-width:540px; max-height:88vh; overflow-y:auto; overflow-x:hidden; box-sizing:border-box; background:var(--slip); border-top:2px solid var(--ink); border-radius:14px 14px 0 0; padding:18px 18px 26px; }
+    .sheet-head { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; min-width:0; padding-bottom:10px; border-bottom:1.5px dashed var(--dash); margin-bottom:12px; }
+    .sheet-title { font-size:21px; font-weight:900; margin:0; word-break:keep-all; overflow-wrap:anywhere; }
+    .sheet-sub { font-size:12px; color:var(--muted); margin-top:3px; word-break:keep-all; overflow-wrap:anywhere; }
     .close-btn { border:1.5px solid var(--ink); background:var(--paper); color:var(--ink); width:34px; height:34px; border-radius:6px; font-size:19px; font-weight:700; cursor:pointer; flex:0 0 auto; }
     .warn-hero { background:var(--short-bg); border:1.5px solid var(--short); border-radius:6px; padding:11px 12px; margin-bottom:10px; }
     .warn-k { font-size:11px; font-weight:900; color:var(--short); }
@@ -171,13 +171,16 @@
 
     function openDetail(id) {
       const p = ALL_SHOPS.find(x => x.id === id); if (!p) return;
+      const isKakaoDirect = p.mapUrl && p.mapUrl.includes('kakao.com');
+      const kakaoUrl = isKakaoDirect ? p.mapUrl : `https://map.kakao.com/?q=${encodeURIComponent(p.gu + ' ' + p.name)}`;
       const naverUrl = `https://map.naver.com/p/search/${encodeURIComponent(p.gu + ' ' + p.name)}`;
-      const gmapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.gu + ' ' + p.name)}`;
+      const gmapUrl = (p.mapUrl && p.mapUrl.includes('google.com')) ? p.mapUrl : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.gu + ' ' + p.name)}`;
+      const hasPolle = (p.sources||[]).some(s => (s.url||'').includes('polle.com'));
       const srcHtml = (p.sources||[]).map((s,i) => `<a class="src-link ${i>0?'badge':''}" target="_blank" rel="noopener" href="${s.url}">${s.label}</a>`).join('');
       const callBtn = p.tel ? `<a class="act-btn" href="tel:${p.tel}">전화</a>` : `<span class="act-btn off">전화 미등록</span>`;
       document.getElementById('sheetBody').innerHTML = `
         <div class="sheet-head">
-          <div><h2 class="sheet-title">${p.name}</h2><div class="sheet-sub">${p.gu} · ${p.sub}</div></div>
+          <div style="min-width:0;flex:1 1 auto;"><h2 class="sheet-title">${p.name}</h2><div class="sheet-sub">${p.gu} · ${p.sub}</div></div>
           <button class="close-btn" type="button" id="closeSheet" aria-label="닫기">×</button>
         </div>
         <div class="warn-hero"><div class="warn-k">이 집의 배신 / 현실 포인트</div><div class="warn-v">${p.trap}</div></div>
@@ -189,13 +192,13 @@
           <div class="l-row"><span class="l-k">메뉴·참고</span><span class="l-v">${p.menu}</span></div>
         </div>
         <div class="verify-row">
-          <a class="act-btn kakao" target="_blank" rel="noopener" href="${p.mapUrl}">${p.mapLabel}</a>
+          <a class="act-btn kakao" target="_blank" rel="noopener" href="${kakaoUrl}">카카오맵</a>
           <a class="act-btn naver" target="_blank" rel="noopener" href="${naverUrl}">네이버</a>
           ${callBtn}
         </div>
         <div class="source-box">
           <div class="source-links"><span class="source-label">출처</span>${srcHtml}<a class="src-link badge" target="_blank" rel="noopener" href="${gmapUrl}">구글맵 ↗</a></div>
-          <div class="polle-note">뽈레 앱이 없으면 웹에선 사진이 제한돼요</div>
+          ${hasPolle ? '<div class="polle-note">뽈레 앱이 없으면 웹에선 사진이 제한돼요</div>' : ''}
         </div>`;
       document.getElementById('closeSheet').addEventListener('click', () => document.getElementById('backdrop').classList.remove('open'));
       document.getElementById('backdrop').classList.add('open');
