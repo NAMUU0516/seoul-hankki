@@ -195,7 +195,7 @@
       const cityShops = ALL_SHOPS.filter(s => (s.city || '서울') === activeCity);
       const gus = [...new Set(cityShops.map(s => s.gu))];
       const nav = document.getElementById('guNav');
-      nav.innerHTML = `<button class="d-btn ${activeGu==='all'?'active':''}" data-gu="all" type="button">${LANG==='en'?cityLabel(activeCity)+' All':activeCity+' 전체'} · ${cityShops.length}</button>` +
+      nav.innerHTML = `<button class="d-btn ${activeGu==='all'?'active':''}" data-gu="all" type="button">${LANG==='en'?gus.length+' districts':gus.length+'개 구·군'} · ${cityShops.length}</button>` +
         gus.map(g => `<button class="d-btn ${activeGu===g?'active':''}" data-gu="${g}" type="button">${guLabel(g)} · ${cityShops.filter(x=>x.gu===g).length}</button>`).join('');
       nav.querySelectorAll('.d-btn').forEach(b => b.addEventListener('click', () => {
         nav.querySelectorAll('.d-btn').forEach(x=>x.classList.remove('active'));
