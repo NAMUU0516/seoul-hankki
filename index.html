@@ -94,7 +94,7 @@
     <header class="receipt-head">
       <div class="head-top">
         <h1 class="title">국밥값 · 서울 한끼</h1>
-        <div class="count-pill mono" id="countPill">8개 구 · 103곳</div>
+        <div class="count-pill mono" id="countPill">12개 구 · 117곳</div>
       </div>
       <div class="tagline">국밥값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.</div>
       <div class="controls">
@@ -149,7 +149,7 @@
         return true;
       });
       list.sort((a,b) => ((a.closedDays.includes(day.key)?1:0)-(b.closedDays.includes(day.key)?1:0)) || ((a.price||999999)-(b.price||999999)));
-      document.getElementById('countPill').textContent = `${activeGu==='all' ? '서울 8개 구' : activeGu} · ${list.length}곳`;
+      document.getElementById('countPill').textContent = `${activeGu==='all' ? '서울 12개 구' : activeGu} · ${list.length}곳`;
       document.getElementById('grid').innerHTML = list.map(p => {
         const isClosed = p.closedDays.includes(day.key), isC = !isClosed && p.cautionDays.includes(day.key);
         let b = p.badge, bc = p.badgeKind;

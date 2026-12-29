@@ -3163,5 +3163,413 @@
     "dong": "상봉동",
     "closedDays": [],
     "cautionDays": []
+  },
+  {
+    "id": "ne4_seongbuk_0",
+    "name": "아리랑 수미감자탕",
+    "sub": "뼈해장국 · 동선동 · 서울특별시 성북구 동선동 아리랑로 54",
+    "price": 8000,
+    "priceText": "뼈해장국 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 뼈해장국 8,000원(공공데이터 기준).",
+    "rating": "구글 4.5/5 (117건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:30; 화요일: 오전 11:00 ~ 오후 9:30 …",
+    "menu": "뼈해장국 8,000원 (공공데이터 기준)",
+    "tel": "02-925-9255",
+    "mapUrl": "https://maps.google.com/?cid=5837303963902574469&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/성북구/",
+        "label": "공식명단(성북구) ↗"
+      }
+    ],
+    "gu": "성북구",
+    "guKey": "seongbuk",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "뼈해장국",
+    "dong": "동선동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "ne4_seongbuk_1",
+    "name": "밀밭손칼국수",
+    "sub": "육개장·설렁탕 · 보문동 · 서울특별시 성북구 삼선동5가 보문로 156-3",
+    "price": 8000,
+    "priceText": "육개장·설렁탕 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 육개장·설렁탕 8,000원(공공데이터 기준).",
+    "rating": "구글 3.9/5 (15건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "육개장·설렁탕 8,000원 (공공데이터 기준)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=8852673280603994994&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/성북구/",
+        "label": "공식명단(성북구) ↗"
+      }
+    ],
+    "gu": "성북구",
+    "guKey": "seongbuk",
+    "badge": "착한가격 · 8,000원",
+    "badgeKind": "warn",
+    "kind": "육개장·설렁탕",
+    "dong": "보문동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "ne4_seongbuk_2",
+    "name": "전통설렁탕",
+    "sub": "설렁탕 · 성북동 · 서울특별시 성북구 성북동 성북로 105",
+    "price": 11000,
+    "priceText": "설렁탕 11,000원 (추정)",
+    "trap": "공식 지정(모범) · 구글 영업 중 확인. 설렁탕 11,000원(대표가 추정 · 방문 전 확인).",
+    "rating": "구글 3.7/5 (182건)",
+    "verdict": "모범 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 10:00; 화요일: 오전 10:00 ~ 오후 10:00 …",
+    "menu": "설렁탕 11,000원 (대표가 추정 · 방문 전 확인)",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=2845841080589844995&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/성북구/",
+        "label": "공식명단(성북구) ↗"
+      }
+    ],
+    "gu": "성북구",
+    "guKey": "seongbuk",
+    "badge": "모범음식점 · 성북동",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "성북동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "ne4_gangbuk_5",
+    "name": "대중집",
+    "sub": "순대국 · 수유동 · 서울특별시 수유재래시장 가-12 13 KR 서울특별시 강북구 도봉로 259",
+    "price": 9000,
+    "priceText": "순대국 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 순대국 9,000원(공공데이터 기준).",
+    "rating": "구글 4.2/5 (57건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 8:30; 화요일: 오전 11:00 ~ 오후 8:30 …",
+    "menu": "순대국 9,000원 (공공데이터 기준)",
+    "tel": "02-980-1565",
+    "mapUrl": "https://maps.google.com/?cid=13031362569863073793&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강북구/",
+        "label": "공식명단(강북구) ↗"
+      }
+    ],
+    "gu": "강북구",
+    "guKey": "gangbuk",
+    "badge": "착한가격 · 일 휴무",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "수유동",
+    "closedDays": [
+      "sun"
+    ],
+    "cautionDays": []
+  },
+  {
+    "id": "ne4_gangbuk_6",
+    "name": "엄마손맛 꼬리곰탕",
+    "sub": "꼬리곰탕 · 수유동 · 서울특별시 강북구 수유동 도봉로95길 57",
+    "price": 13000,
+    "priceText": "꼬리곰탕 13,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 꼬리곰탕 13,000원(공공데이터 기준).",
+    "rating": "구글 4.1/5 (18건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 8:00 ~ 오후 10:00; 화요일: 오전 8:00 ~ 오후 10:00 …",
+    "menu": "꼬리곰탕 13,000원 (공공데이터 기준)",
+    "tel": "02-999-4527",
+    "mapUrl": "https://maps.google.com/?cid=14450590304725627139&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강북구/",
+        "label": "공식명단(강북구) ↗"
+      }
+    ],
+    "gu": "강북구",
+    "guKey": "gangbuk",
+    "badge": "착한가격 · 13,000원",
+    "badgeKind": "warn",
+    "kind": "꼬리곰탕",
+    "dong": "수유동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "ne4_gangbuk_7",
+    "name": "부잣집설렁탕",
+    "sub": "설렁탕 · 미아동 · 서울특별시 강북구 도봉로8길 9",
+    "price": 11000,
+    "priceText": "설렁탕 11,000원 (추정)",
+    "trap": "공식 지정(모범) · 구글 영업 중 확인. 설렁탕 11,000원(대표가 추정 · 방문 전 확인).",
+    "rating": "구글 4.1/5 (84건)",
+    "verdict": "모범 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "설렁탕 11,000원 (대표가 추정 · 방문 전 확인)",
+    "tel": "02-945-3755",
+    "mapUrl": "https://maps.google.com/?cid=13296481365367566506&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강북구/",
+        "label": "공식명단(강북구) ↗"
+      }
+    ],
+    "gu": "강북구",
+    "guKey": "gangbuk",
+    "badge": "모범음식점 · 미아동",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "미아동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "ne4_gangbuk_8",
+    "name": "선정설렁탕",
+    "sub": "설렁탕 · 수유동 · 서울특별시 강북구 미아동 310-42",
+    "price": 11000,
+    "priceText": "설렁탕 11,000원 (추정)",
+    "trap": "공식 지정(모범) · 구글 영업 중 확인. 설렁탕 11,000원(대표가 추정 · 방문 전 확인).",
+    "rating": "구글 3.8/5 (140건)",
+    "verdict": "모범 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 8:00 ~ 오후 9:00; 화요일: 오전 8:00 ~ 오후 9:00 …",
+    "menu": "설렁탕 11,000원 (대표가 추정 · 방문 전 확인)",
+    "tel": "02-987-9879",
+    "mapUrl": "https://maps.google.com/?cid=11647319837918998832&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/강북구/",
+        "label": "공식명단(강북구) ↗"
+      }
+    ],
+    "gu": "강북구",
+    "guKey": "gangbuk",
+    "badge": "모범음식점 · 수유동",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "수유동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "ne4_nowon_9",
+    "name": "엄나무닭곰탕",
+    "sub": "닭곰탕 · 공릉동 · 서울특별시 중계동 143번지 우암에이스타워빌딩 111호 노원구 서울특별시 KR",
+    "price": 6000,
+    "priceText": "닭곰탕 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 닭곰탕 6,000원(공공데이터 기준). 구글 평점 3.4/5(12건)로 호불호 참고.",
+    "rating": "구글 3.4/5 (12건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 10:00; 화요일: 오전 9:30 ~ 오후 10:00 …",
+    "menu": "닭곰탕 6,000원 (공공데이터 기준)",
+    "tel": "02-951-9293",
+    "mapUrl": "https://maps.google.com/?cid=2450372075530533343&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/노원구/",
+        "label": "공식명단(노원구) ↗"
+      }
+    ],
+    "gu": "노원구",
+    "guKey": "nowon",
+    "badge": "착한가격 · 6,000원",
+    "badgeKind": "warn",
+    "kind": "닭곰탕",
+    "dong": "공릉동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "ne4_nowon_10",
+    "name": "대원아구찜칼국수",
+    "sub": "육개장 · 상계동 · 서울특별시 노원구 상계로27길 48",
+    "price": 9000,
+    "priceText": "육개장 9,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 육개장 9,000원(공공데이터 기준).",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 8:00; 화요일: 오전 11:00 ~ 오후 8:00 …",
+    "menu": "육개장 9,000원 (공공데이터 기준)",
+    "tel": "02-936-2242",
+    "mapUrl": "https://maps.google.com/?cid=14714740465538760555&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/노원구/",
+        "label": "공식명단(노원구) ↗"
+      }
+    ],
+    "gu": "노원구",
+    "guKey": "nowon",
+    "badge": "착한가격 · 9,000원",
+    "badgeKind": "warn",
+    "kind": "육개장",
+    "dong": "상계동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "ne4_nowon_11",
+    "name": "명가순대국 만덕이가",
+    "sub": "순대국 · 상계동 · 서울특별시 상계동 1267번지 101 102 103호 토마토파르코 노원구 서울특별시 KR",
+    "price": 10000,
+    "priceText": "순대국 10,000원 (추정)",
+    "trap": "공식 지정(모범) · 구글 영업 중 확인. 순대국 10,000원(대표가 추정 · 방문 전 확인). 구글 평점 2.7/5(3건)로 호불호 참고.",
+    "rating": "구글 2.7/5 (3건)",
+    "verdict": "모범 공식 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "순대국 10,000원 (대표가 추정 · 방문 전 확인)",
+    "tel": "02-931-7141",
+    "mapUrl": "https://maps.google.com/?cid=17024066676151917778&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/노원구/",
+        "label": "공식명단(노원구) ↗"
+      }
+    ],
+    "gu": "노원구",
+    "guKey": "nowon",
+    "badge": "모범음식점 · 상계동",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "상계동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "ne4_nowon_12",
+    "name": "수북희 감자탕",
+    "sub": "뼈해장국 · 공릉동 · 서울특별시 노원구 공릉로70길 8-3",
+    "price": 10000,
+    "priceText": "뼈해장국 10,000원 (추정)",
+    "trap": "공식 지정(모범) · 구글 영업 중 확인. 뼈해장국 10,000원(대표가 추정 · 방문 전 확인).",
+    "rating": "구글 4.1/5 (91건)",
+    "verdict": "모범 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:30; 화요일: 오전 11:00 ~ 오후 10:30 …",
+    "menu": "뼈해장국 10,000원 (대표가 추정 · 방문 전 확인)",
+    "tel": "02-973-5913",
+    "mapUrl": "https://maps.google.com/?cid=16850706930004607350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/노원구/",
+        "label": "공식명단(노원구) ↗"
+      }
+    ],
+    "gu": "노원구",
+    "guKey": "nowon",
+    "badge": "모범음식점 · 공릉동",
+    "badgeKind": "warn",
+    "kind": "뼈해장국",
+    "dong": "공릉동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "ne4_dobong_13",
+    "name": "도봉산콩나물국밥",
+    "sub": "콩나물국밥 · 도봉동 · 대한민국 서울특별시",
+    "price": 6000,
+    "priceText": "콩나물국밥 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 콩나물국밥 6,000원(공공데이터 기준).",
+    "rating": "구글 4.1/5 (32건)",
+    "verdict": "착한가격 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "콩나물국밥 6,000원 (공공데이터 기준)",
+    "tel": "02-955-9335",
+    "mapUrl": "https://maps.google.com/?cid=17535614438270782846&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/도봉구/",
+        "label": "공식명단(도봉구) ↗"
+      }
+    ],
+    "gu": "도봉구",
+    "guKey": "dobong",
+    "badge": "착한가격 · 6,000원",
+    "badgeKind": "warn",
+    "kind": "콩나물국밥",
+    "dong": "도봉동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "ne4_dobong_15",
+    "name": "설담재 설렁탕",
+    "sub": "설렁탕 · 쌍문동 · 서울특별시 도봉구 도봉로 562",
+    "price": 11000,
+    "priceText": "설렁탕 11,000원 (추정)",
+    "trap": "공식 지정(모범) · 구글 영업 중 확인. 설렁탕 11,000원(대표가 추정 · 방문 전 확인).",
+    "rating": "구글 3.8/5 (703건)",
+    "verdict": "모범 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 8:30 ~ 오후 10:00; 화요일: 오전 8:30 ~ 오후 10:00 …",
+    "menu": "설렁탕 11,000원 (대표가 추정 · 방문 전 확인)",
+    "tel": "02-998-0202",
+    "mapUrl": "https://maps.google.com/?cid=10272295427858811739&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/도봉구/",
+        "label": "공식명단(도봉구) ↗"
+      }
+    ],
+    "gu": "도봉구",
+    "guKey": "dobong",
+    "badge": "모범음식점 · 쌍문동",
+    "badgeKind": "warn",
+    "kind": "설렁탕",
+    "dong": "쌍문동",
+    "closedDays": [],
+    "cautionDays": []
+  },
+  {
+    "id": "ne4_dobong_16",
+    "name": "양주큰집전통순대국",
+    "sub": "순대국 · 창동 · 대한민국 서울특별시",
+    "price": 10000,
+    "priceText": "순대국 10,000원 (추정)",
+    "trap": "공식 지정(모범) · 구글 영업 중 확인. 순대국 10,000원(대표가 추정 · 방문 전 확인).",
+    "rating": "구글 4.3/5 (114건)",
+    "verdict": "모범 공식 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "순대국 10,000원 (대표가 추정 · 방문 전 확인)",
+    "tel": "02-3493-1110",
+    "mapUrl": "https://maps.google.com/?cid=1760684812535097940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [
+      {
+        "url": "https://map.ddoyong.com/region/%EC%84%9C%EC%9A%B8/도봉구/",
+        "label": "공식명단(도봉구) ↗"
+      }
+    ],
+    "gu": "도봉구",
+    "guKey": "dobong",
+    "badge": "모범음식점 · 창동",
+    "badgeKind": "warn",
+    "kind": "순대국",
+    "dong": "창동",
+    "closedDays": [],
+    "cautionDays": []
   }
 ]
