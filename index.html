@@ -94,7 +94,7 @@
     <header class="receipt-head">
       <div class="head-top">
         <h1 class="title">국밥값 · 서울 한끼</h1>
-        <div class="count-pill mono" id="countPill">16개 구 · 129곳</div>
+        <div class="count-pill mono" id="countPill">25개 구 · 162곳</div>
       </div>
       <div class="tagline">국밥값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.</div>
       <div class="controls">
@@ -111,7 +111,7 @@
     <section class="grid" id="grid" aria-label="국밥 목록"></section>
     <footer class="foot">
       <b>기준 안내</b> · 첫 화면 배지는 휴무·영업시간·가격·온도차 등 객관적 사실만 표기하고, 주관적 호불호는 상세창 안에 호평과 함께 균형 있게 담았습니다.<br />
-      행안부 <b>착한가격업소</b> · 중기부 <b>백년가게</b> · 서울시 <b>서울미래유산</b> 전수 대조분을 순차 편입 중이며, 서울 25개 구 완성 후 오픈 직전 <b>피클☆</b> 핀셋 전화 확인이 추가됩니다.
+      행안부 <b>착한가격업소</b> · 중기부 <b>백년가게</b> · 서울시 <b>서울미래유산</b> 전수 대조분까지 <b>서울 25개 구 전체</b>를 담았습니다. 오픈 직전 <b>피클☆</b> 핀셋 전화 확인이 이어집니다.
     </footer>
   </main>
   <div class="backdrop" id="backdrop" role="dialog" aria-modal="true"><div class="sheet" id="sheetBody"></div></div>
@@ -149,7 +149,7 @@
         return true;
       });
       list.sort((a,b) => ((a.closedDays.includes(day.key)?1:0)-(b.closedDays.includes(day.key)?1:0)) || ((a.price||999999)-(b.price||999999)));
-      document.getElementById('countPill').textContent = `${activeGu==='all' ? '서울 16개 구' : activeGu} · ${list.length}곳`;
+      document.getElementById('countPill').textContent = `${activeGu==='all' ? '서울 25개 구' : activeGu} · ${list.length}곳`;
       document.getElementById('grid').innerHTML = list.map(p => {
         const isClosed = p.closedDays.includes(day.key), isC = !isClosed && p.cautionDays.includes(day.key);
         let b = p.badge, bc = p.badgeKind;
