@@ -222,8 +222,9 @@
     const DAYS = [{key:'mon',label:'월',en:'Mon'},{key:'tue',label:'화',en:'Tue'},{key:'wed',label:'수',en:'Wed'},{key:'thu',label:'목',en:'Thu'},{key:'fri',label:'금',en:'Fri'},{key:'sat',label:'토',en:'Sat'},{key:'sun',label:'일',en:'Sun'}];
     const GU_EN = {'종로구':'Jongno','중구':'Jung','마포구':'Mapo','용산구':'Yongsan','성동구':'Seongdong','광진구':'Gwangjin','동대문구':'Dongdaemun','중랑구':'Jungnang','성북구':'Seongbuk','강북구':'Gangbuk','노원구':'Nowon','도봉구':'Dobong','영등포구':'Yeongdeungpo','동작구':'Dongjak','관악구':'Gwanak','금천구':'Geumcheon','강남구':'Gangnam','서초구':'Seocho','송파구':'Songpa','강동구':'Gangdong','은평구':'Eunpyeong','서대문구':'Seodaemun','강서구':'Gangseo','양천구':'Yangcheon','구로구':'Guro'};
     const BS_EN = {'중구':'Jung-gu','서구':'Seo-gu','동구':'Dong-gu','영도구':'Yeongdo','부산진구':'Busanjin','동래구':'Dongnae','남구':'Nam-gu','북구':'Buk-gu','해운대구':'Haeundae','사하구':'Saha','금정구':'Geumjeong','강서구':'Gangseo','연제구':'Yeonje','수영구':'Suyeong','사상구':'Sasang','기장군':'Gijang'};
-    const CITY_EN = {'서울':'Seoul','부산':'Busan','대구':'Daegu','전주':'Jeonju','인천':'Incheon','대전':'Daejeon','광주':'Gwangju','고양·일산':'Goyang','제주':'Jeju','울산':'Ulsan','수원':'Suwon','성남':'Seongnam','청주':'Cheongju','천안':'Cheonan','춘천':'Chuncheon','강릉':'Gangneung','창원':'Changwon','경주':'Gyeongju'};
-    const EXTRA_EN = {'중구':'Jung-gu','동구':'Dong-gu','서구':'Seo-gu','남구':'Nam-gu','북구':'Buk-gu','미추홀구':'Michuhol','연수구':'Yeonsu','남동구':'Namdong','부평구':'Bupyeong','계양구':'Gyeyang','강화군':'Ganghwa','옹진군':'Ongjin','유성구':'Yuseong','대덕구':'Daedeok','광산구':'Gwangsan'};
+    const PROVINCE_ORDER = ['서울','부산','대구','인천','광주','대전','울산','세종','경기','강원','충북','충남','전북','전남','경북','경남','제주'];
+    const CITY_EN = {'서울':'Seoul','부산':'Busan','대구':'Daegu','인천':'Incheon','광주':'Gwangju','대전':'Daejeon','울산':'Ulsan','세종':'Sejong','경기':'Gyeonggi','강원':'Gangwon','충북':'Chungbuk','충남':'Chungnam','전북':'Jeonbuk','전남':'Jeonnam','경북':'Gyeongbuk','경남':'Gyeongnam','제주':'Jeju'};
+    const EXTRA_EN = {'중구':'Jung-gu','동구':'Dong-gu','서구':'Seo-gu','남구':'Nam-gu','북구':'Buk-gu','울주군':'Ulju','미추홀구':'Michuhol','연수구':'Yeonsu','남동구':'Namdong','부평구':'Bupyeong','계양구':'Gyeyang','강화군':'Ganghwa','옹진군':'Ongjin','유성구':'Yuseong','대덕구':'Daedeok','광산구':'Gwangsan','세종시':'Sejong','고양·일산':'Goyang','수원시':'Suwon','성남시':'Seongnam','춘천시':'Chuncheon','강릉시':'Gangneung','청주시':'Cheongju','천안시':'Cheonan','전주시':'Jeonju','나주시':'Naju','목포시':'Mokpo','순천시':'Suncheon','여수시':'Yeosu','경주시':'Gyeongju','창원시':'Changwon','제주시':'Jeju-si','서귀포시':'Seogwipo'};
     const DG_EN = {'중구':'Jung-gu','동구':'Dong-gu','서구':'Seo-gu','남구':'Nam-gu','북구':'Buk-gu','수성구':'Suseong','달서구':'Dalseo','달성군':'Dalseong','군위군':'Gunwi'};
     const JJ_EN = {'완산구':'Wansan','덕진구':'Deokjin'};
     const cityLabel = c => (LANG==='en' ? (CITY_EN[c]||c) : c);
@@ -341,7 +342,7 @@
       const lb = document.getElementById('langBtn');
       if (lb) { lb.textContent = en ? '한국어' : 'EN'; lb.classList.toggle('en', en); }
       document.getElementById('appTitle').textContent = en ? 'Korea Gukbap Guide' : '국밥값 · 전국 한끼';
-      document.getElementById('appTagline').textContent = en ? 'Real prices & honest notes across 7 cities across Korea — no hype.' : '국밥값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.';
+      document.getElementById('appTagline').textContent = en ? 'Real prices & honest notes across all 17 regions of Korea.' : '국밥값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.';
       document.getElementById('searchInput').placeholder = en ? 'Search name, district, menu' : '상호·동네·메뉴 검색';
       document.getElementById('under10Btn').textContent = en ? 'Under ₩10k' : '만원 아래만';
       document.getElementById('stripNote').textContent = en ? 'Cheapest first · Closed at bottom' : '싼 순서 정렬 · 휴무는 맨 아래';
@@ -361,19 +362,21 @@
     const isOfficial = s => /미쉐린|백반기행|착한가격|백년가게|미래유산|모범음식점/.test((s.badge||'') + ' ' + (s.verdict||'') + ' ' + (s.sources||[]).map(x=>x.label).join(' '));
 
     function buildCityNav() {
-      const cities = [...new Set(ALL_SHOPS.map(s => s.city || '서울'))];
+      const present = new Set(ALL_SHOPS.map(s => s.city || '서울'));
+      const cities = PROVINCE_ORDER.filter(c => present.has(c)).concat([...present].filter(c => !PROVINCE_ORDER.includes(c)));
       const cn = document.getElementById('cityNav');
       cn.innerHTML = cities.map(c => `<button class="city-btn ${activeCity===c?'active':''}" data-city="${c}" type="button">${cityLabel(c)} ${ALL_SHOPS.filter(x=>(x.city||'서울')===c).length}</button>`).join('');
       cn.querySelectorAll('.city-btn').forEach(b => b.addEventListener('click', () => {
         activeCity = b.dataset.city; activeGu = 'all';
-        buildCityNav(); buildCityNav(); buildGuNav(); render();
+        buildCityNav(); buildGuNav(); render();
       }));
     }
     function buildGuNav() {
       const cityShops = ALL_SHOPS.filter(s => (s.city || '서울') === activeCity);
       const gus = [...new Set(cityShops.map(s => s.gu))];
+      const isProv = ['경기','강원','충북','충남','전북','전남','경북','경남','제주','세종'].includes(activeCity);
       const nav = document.getElementById('guNav');
-      nav.innerHTML = `<button class="d-btn ${activeGu==='all'?'active':''}" data-gu="all" type="button">${LANG==='en'?gus.length+' districts':gus.length+'개 구·군'} · ${cityShops.length}</button>` +
+      nav.innerHTML = `<button class="d-btn ${activeGu==='all'?'active':''}" data-gu="all" type="button">${LANG==='en'?(isProv?gus.length+' cities':gus.length+' districts'):(isProv?gus.length+'개 시·군':gus.length+'개 구·군')} · ${cityShops.length}</button>` +
         gus.map(g => `<button class="d-btn ${activeGu===g?'active':''}" data-gu="${g}" type="button">${guLabel(g)} · ${cityShops.filter(x=>x.gu===g).length}</button>`).join('');
       nav.querySelectorAll('.d-btn').forEach(b => b.addEventListener('click', () => {
         nav.querySelectorAll('.d-btn').forEach(x=>x.classList.remove('active'));
